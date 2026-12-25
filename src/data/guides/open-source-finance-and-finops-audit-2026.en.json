@@ -1,0 +1,263 @@
+{
+  "slug": "open-source-finance-and-finops-audit-2026",
+  "title": "2026 Open-Source Finance, Invoicing & FinOps Software Audit",
+  "subtitle": "Complete license, star-count, maintenance, and self-hosted planning-cost audit of 19 verified open-source and source-available finance, billing, asset, and cloud cost repositories.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software comparison only. GitHub star counts and SPDX license identifiers reflect verified repository snapshots at the time of review and may change upstream. Nothing in this guide constitutes software-licensing legal opinion, financial, banking, tax, accounting, audit, or legal advice. Self-hosted infrastructure figures are clearly labeled illustrative planning estimates, not vendor quotes. Consult qualified legal counsel before redistributing, embedding, modifying, or offering any copyleft or source-available repository as a hosted commercial service.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Free License Fees Do Not Mean Zero Operating Cost",
+      "paragraphs": [
+        "Open-source finance, invoicing, asset, and cloud FinOps repositories eliminate per-seat commercial SaaS licensing fees, which makes them attractive for engineering-led companies, strict data-residency teams, and cost-conscious CFOs. Yet license choice and infrastructure ownership introduce two obligations that commercial pricing pages hide: legal obligations when you modify or resell network-accessible software, and ongoing engineering responsibility for backups, security patches, TLS, monitoring, and tax-rule updates.",
+        "This audit reviews all 19 verified repositories from our 2026 catalog verbatim—covering exact repository names, assigned spend categories, SPDX license identifiers, verified GitHub star counts, and canonical GitHub URLs. Across those 19 projects, the combined star footprint spans 379,143 stars, led by apache/superset (76,116), odoo/odoo (56,670), metabase/metabase (51,106), paperless-ngx/paperless-ngx (49,657), and actualbudget/actual (31,035). More importantly for buyers, 11 of the 19 repositories carry strong or weak copyleft or source-available terms (7 AGPL-3.0, 2 GPL-3.0, 1 LGPL-3.0, and 1 Elastic-2.0), leaving 8 under permissive MIT or Apache-2.0 licenses.",
+        "Two practical due-diligence findings deserve attention up front. First, not every finance repo suits multi-entity corporate accounting: actual (31,035 stars) and firefly-iii (25,575 stars) are explicitly personal finance tools rather than double-entry corporate ERPs like bigcapital, odoo, or dolibarr. Second, repository governance matters as much as license text: Mayan-EDMS explicitly carries a mirror warning (mirror, no pull request or issues), meaning teams must locate the true upstream host before assuming community responsiveness."
+      ],
+      "bullets": [
+        "License distribution across all 19 verified repos: Apache-2.0 (6), AGPL-3.0 (7), GPL-3.0 (2), MIT (2), LGPL-3.0 (1), and Elastic-2.0 (1 — source-available, not OSI-approved open source).",
+        "Category breakdown: ap-automation (7 repos), saas-spend (7 repos), spend-expense (3 repos), and procurement-po (2 repos).",
+        "Highest-adoption permissive (MIT/Apache-2.0) options: superset (76,116), actual (31,035), infracost (12,658), opencost (6,868), and killbill (5,916).",
+        "Highest-adoption copyleft options: odoo (56,670, LGPL-3.0), metabase (51,106, AGPL-3.0), paperless-ngx (49,657, GPL-3.0), firefly-iii (25,575, AGPL-3.0), and snipe-it (15,426, AGPL-3.0).",
+        "Planning-estimate reality check: an illustrative single-node self-hosted finance utility often runs roughly $25–$85/mo in cloud infrastructure alone before counting internal DevOps maintenance hours—meaning very low-cost SaaS tools like Vantage Pro ($30/mo), Hubdoc ($12/mo), or Plooto starter ($9/mo) can cost less on total cash outflow for lean teams."
+      ]
+    },
+    {
+      "heading": "Complete Verbatim Audit: All 19 Verified Finance & FinOps Repositories",
+      "paragraphs": [
+        "The master audit table below lists every single one of the 19 verified repositories verbatim, sorted by verified GitHub star count descending so adoption concentration is immediately visible. Exact repository names, assigned spend categories, SPDX license identifiers, star counts, and official GitHub URLs match our verified snapshot without alteration.",
+        "Treat GitHub star counts strictly as a directional signal of community visibility rather than a guarantee of security posture, accounting-standard accuracy, or release cadence. An invoicing or tax-calculation repository with 4,000 stars maintained by active commercial sponsors can outperform a 25,000-star personal tool for B2B finance controls."
+      ],
+      "table": {
+        "headers": [
+          "Repository Name",
+          "Category",
+          "SPDX License",
+          "GitHub Stars",
+          "Repository URL",
+          "Verified Scope Note"
+        ],
+        "rows": [
+          ["superset", "saas-spend", "Apache-2.0", "76,116", "https://github.com/apache/superset", "Data visualization and exploration platform"],
+          ["odoo", "procurement-po", "LGPL-3.0", "56,670", "https://github.com/odoo/odoo", "Broad open-source business app suite / ERP"],
+          ["metabase", "saas-spend", "AGPL-3.0", "51,106", "https://github.com/metabase/metabase", "Business intelligence and embedded analytics"],
+          ["paperless-ngx", "ap-automation", "GPL-3.0", "49,657", "https://github.com/paperless-ngx/paperless-ngx", "Document management: scan, index, archive"],
+          ["actual", "spend-expense", "MIT", "31,035", "https://github.com/actualbudget/actual", "Local-first personal finance app"],
+          ["firefly-iii", "spend-expense", "AGPL-3.0", "25,575", "https://github.com/firefly-iii/firefly-iii", "Personal finances manager"],
+          ["snipe-it", "saas-spend", "AGPL-3.0", "15,426", "https://github.com/grokability/snipe-it", "IT asset and license management system"],
+          ["infracost", "saas-spend", "Apache-2.0", "12,658", "https://github.com/infracost/infracost", "Cloud cost intelligence for CI/CD and engineers"],
+          ["lago", "ap-automation", "AGPL-3.0", "11,026", "https://github.com/getlago/lago", "Real-time metering, pricing, billing, invoicing"],
+          ["invoiceninja", "ap-automation", "Elastic-2.0", "10,786", "https://github.com/invoiceninja/invoiceninja", "Source-available Laravel invoicing, quotes, time tracking"],
+          ["dolibarr", "procurement-po", "GPL-3.0", "8,011", "https://github.com/Dolibarr/dolibarr", "ERP/CRM for contacts, suppliers, and invoices"],
+          ["opencost", "saas-spend", "Apache-2.0", "6,868", "https://github.com/opencost/opencost", "Kubernetes workload and cloud cost monitoring"],
+          ["killbill", "ap-automation", "Apache-2.0", "5,916", "https://github.com/killbill/killbill", "Subscription billing and payments platform"],
+          ["kimai", "spend-expense", "AGPL-3.0", "5,230", "https://github.com/kimai/kimai", "Time-tracking application for teams and freelancers"],
+          ["bigcapital", "ap-automation", "AGPL-3.0", "4,352", "https://github.com/bigcapitalhq/bigcapital", "Financial accounting alternative to QuickBooks/Xero"],
+          ["shelf.nu", "saas-spend", "AGPL-3.0", "3,076", "https://github.com/Shelf-nu/shelf.nu", "IT asset, equipment management, and scheduling"],
+          ["openmeter", "saas-spend", "Apache-2.0", "2,508", "https://github.com/openmeterio/openmeter", "Usage metering and billing for AI, API, DevOps"],
+          ["invoice2data", "ap-automation", "MIT", "2,272", "https://github.com/invoice-x/invoice2data", "Extract structured data from PDF invoices"],
+          ["Mayan-EDMS", "ap-automation", "Apache-2.0", "855", "https://github.com/mayan-edms/Mayan-EDMS", "Document management mirror (no PRs or issues on mirror)"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License-Obligation Matrix: MIT, Apache-2.0, LGPL-3.0, GPL-3.0, AGPL-3.0 & Elastic-2.0",
+      "paragraphs": [
+        "Most license mistakes happen when teams assume 'free on GitHub' means 'build anything and resell it privately.' For purely internal back-office deployment with unmodified binaries, all six licenses appearing across these 19 repositories generally permit business operation without paying upstream seat fees. The legal differences sharpen dramatically the moment your engineers patch the code, embed it inside a proprietary product, or expose it to paying external customers over a network.",
+        "Elastic-2.0 (used by invoiceninja) requires special care: it is a source-available license, not an OSI-approved open-source license. In practical terms, Elastic-2.0 allows internal self-hosting and source inspection, while restricting offering the software to third parties as a managed service competing directly with the vendor. Always note that this matrix provides high-level informational orientation only—it is not a software-licensing legal opinion, and counsel must review the exact LICENSE file inside each repository commit you deploy."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Repos in This Audit",
+          "Internal Business Use",
+          "Modify & Keep Private Internally",
+          "Offer Modified Code as SaaS",
+          "Key Legal / Practical Watchout"
+        ],
+        "rows": [
+          ["MIT", "actual, invoice2data (2)", "Permitted", "Permitted", "Permitted with notice", "Retain copyright notice and license text; no express patent grant"],
+          ["Apache-2.0", "superset, infracost, opencost, killbill, openmeter, Mayan-EDMS (6)", "Permitted", "Permitted", "Permitted with notice", "Includes express patent grant and NOTICE-file preservation duties"],
+          ["LGPL-3.0", "odoo (1)", "Permitted", "Permitted for internal use", "Generally requires disclosing modified LGPL library", "Watch boundary between core LGPL modules and proprietary/Enterprise addons"],
+          ["GPL-3.0", "paperless-ngx, dolibarr (2)", "Permitted", "Permitted if not distributed", "Distribution triggers source disclosure (SaaS nuance needs counsel)", "Redistributing modified builds or bundled appliances requires GPL-3.0 source"],
+          ["AGPL-3.0", "metabase, firefly-iii, snipe-it, lago, kimai, bigcapital, shelf.nu (7)", "Permitted", "Permitted if strictly internal (verify remote-user scope)", "Triggers network source-disclosure obligation for modified builds", "Highest risk if embedding into customer-facing or white-labeled SaaS"],
+          ["Elastic-2.0", "invoiceninja (1)", "Permitted (subject to terms)", "Check exact license text", "Restricted against competing managed service resale", "Source-available, NOT OSI open source; read managed-service & trademark clauses"]
+        ]
+      },
+      "bullets": [
+        "Safe engineering baseline for embedding inside a commercial SaaS product: favor MIT and Apache-2.0 components (actual, invoice2data, superset, infracost, opencost, killbill, openmeter, Mayan-EDMS after checking upstream) to avoid copyleft contagion.",
+        "For internal back-office apps accessed only by employees: AGPL-3.0 tools like snipe-it, metabase, bigcapital, and kimai are widely self-hosted, though counsel should confirm policy if external contractors, vendors, or clients log in to modified forks.",
+        "Before choosing invoiceninja (Elastic-2.0), explicitly decide whether you are purely invoicing your own customers (standard internal use) or building a hosted invoicing platform for third-party tenants (restricted territory)."
+      ]
+    },
+    {
+      "heading": "Category Deep Dive: Spend, Procurement, AP Automation & FinOps Fit",
+      "paragraphs": [
+        "Grouping the 19 repositories by operational workflow exposes clear coverage gaps. Open-source coverage is remarkably strong in BI analytics, cloud FinOps monitoring, IT asset tracking, PDF archival, and subscription metering. By contrast, turnkey corporate expense-card issuing, global bank-rail ACH/wire disbursement, and multi-jurisdiction statutory tax compliance still largely require commercial SaaS or regulated banking partners.",
+        "Look closely at category mismatches before spinning up Docker containers. In spend-expense, actual (31,035 stars, MIT) and firefly-iii (25,575 stars, AGPL-3.0) are built for personal finance—great for solo consultants or privacy-minded founders tracking household and cash-basis accounts, yet missing employee card policies, receipt-approval hierarchies, and corporate ERP journals. kimai (5,230 stars, AGPL-3.0) solves project time-tracking and billable hours rather than corporate card expense reimbursement.",
+        "In procurement-po, odoo (56,670 stars, LGPL-3.0) and dolibarr (8,011 stars, GPL-3.0) deliver true multi-module ERP workflows covering suppliers, purchase orders, stock, and invoicing. The trade-off is scope weight: odoo offers unmatched breadth across business apps, though advanced accounting and enterprise features in the commercial ecosystem sit outside the open-source core, whereas dolibarr provides a lighter PHP-based ERP/CRM footprint for smaller companies.",
+        "In ap-automation, projects split neatly into four sub-jobs: accounting ledger (bigcapital, AGPL-3.0), invoicing and quotes (invoiceninja, Elastic-2.0), subscription/usage billing (lago, AGPL-3.0; killbill, Apache-2.0), and document archival/extraction (paperless-ngx, GPL-3.0; invoice2data, MIT; Mayan-EDMS, Apache-2.0 mirror). Notice that Mayan-EDMS specifically notes 'mirror, no pull request or issues'—confirm active upstream issue tracking before selecting it over paperless-ngx (49,657 stars)."
+      ],
+      "table": {
+        "headers": [
+          "Workflow Domain",
+          "Verified OSS Repos",
+          "Best Internal Use Case",
+          "Critical Gap vs. Commercial SaaS",
+          "Verified Commercial Benchmark (Rate Card)"
+        ],
+        "rows": [
+          ["Personal / Micro Spend & Time", "actual (MIT), firefly-iii (AGPL-3.0), kimai (AGPL-3.0)", "Solo budget tracking, privacy-first ledger, billable hours", "No corporate card issuing, approval chains, or bank rails", "Zoho Expense Std $3/user/mo; Expensify Collect $5/user/mo; Ramp Free $0"],
+          ["ERP, Suppliers & Purchase Orders", "odoo (LGPL-3.0), dolibarr (GPL-3.0)", "Full supplier, PO, inventory, and invoice back office", "Setup complexity; no built-in vendor punchout catalog", "Tradogram $79.20/mo annual; ControlHub $249 promo/$549 list; Precoro $499/mo"],
+          ["Accounting & Client Invoicing", "bigcapital (AGPL-3.0), invoiceninja (Elastic-2.0)", "Self-hosted double-entry books or client quoting/invoicing", "Self-managed tax rules, payroll, bank feed fragility", "Melio Core $25/mo; Plooto $9–$99/mo; Tipalti from $99/mo"],
+          ["Usage / Subscription Billing", "lago (AGPL-3.0), killbill (Apache-2.0), openmeter (Apache-2.0)", "API/AI metering, event billing, custom subscription engines", "Heavy engineering lift; payment gateway PCI compliance separate", "No flat SMB substitute; complements commercial AP tools"],
+          ["Document Archiving & PDF OCR", "paperless-ngx (GPL-3.0), invoice2data (MIT), Mayan-EDMS (Apache-2.0 mirror)", "Local invoice scanning, OCR indexing, template PDF parsing", "Template maintenance for messy PDFs; no auto 3-way AP pay", "Hubdoc $12/mo; Nanonets $0.02–$0.30/page; Veryfi $0.08/rcpt ($500 min)"],
+          ["IT Assets & Software Inventory", "snipe-it (AGPL-3.0), shelf.nu (AGPL-3.0)", "Hardware checkout, serial tracking, manual license records", "Limited automated shadow-SaaS banking/SSO discovery", "Substly $105/mo annual; Binadox $99/mo; Setyl from $300/mo"],
+          ["Cloud FinOps & Finance BI", "infracost (Apache-2.0), opencost (Apache-2.0), superset (Apache-2.0), metabase (AGPL-3.0)", "CI/CD Terraform cost checks, Kubernetes allocation, SQL dashboards", "Requires clean cloud tagging and data warehouse pipelines", "Vantage Free (<= $2.5k cloud), Pro $30/mo, Business $200/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Illustrative Self-Hosted Cost Model: VPS, Backups, Security & Maintenance (Planning Estimates)",
+      "paragraphs": [
+        "Every dollar figure in this section is strictly an illustrative planning estimate—NOT a verified vendor quote or rate card. Cloud infrastructure bills vary widely by region, provider, reserved-instance commitments, egress traffic, storage durability, and internal engineering salaries. Finance teams should replace these placeholder bands with live quotes from their preferred cloud provider and real loaded hourly labor rates.",
+        "Three operating footprints cover most self-hosted finance deployments. Tier A (Compact Single-Node) fits 5 to 25 staff running one lightweight container app such as snipe-it, kimai, paperless-ngx, or invoice2data on a single VPS with automated off-site encrypted snapshots. Tier B (Hardened Mid-Size Stack) adds managed Postgres/MySQL, separate staging server, uptime alerts, transactional SMTP, and off-site object-storage backups for business-critical systems like odoo, dolibarr, bigcapital, or metabase. Tier C (Multi-Service Finance & FinOps Cluster) supports high-volume event ingestion or warehouse analytics combining tools like lago, openmeter, killbill, opencost, and superset with high availability, reverse proxies, SSO integration, and formal patch windows.",
+        "The largest hidden line item in almost every open-source rollout is internal maintenance labor—not the $40 VPS bill. Even four hours per month spent upgrading Docker images, renewing certificates, debugging failed PDF OCR queues, testing backup restores, and rotating secrets equals roughly $300–$600/mo in fully loaded engineering time at typical $75–$150/hr internal assumptions. Forgetting that labor line makes self-hosting look far cheaper on paper than it is on the P&L."
+      ],
+      "table": {
+        "headers": [
+          "Cost Component (Illustrative Planning Estimate)",
+          "Tier A: Single-Node App",
+          "Tier B: Hardened Mid-Size",
+          "Tier C: Multi-Service HA / FinOps",
+          "Operational Purpose"
+        ],
+        "rows": [
+          ["Compute VPS / Nodes", "$15–$40/mo", "$80–$180/mo", "$350–$900/mo", "App containers, workers, CI runners, reverse proxy"],
+          ["Database & Storage", "$0–$20/mo (co-located)", "$40–$120/mo (managed DB)", "$200–$600/mo (HA + replica)", "Transactional integrity for books, POs, metering events"],
+          ["Off-Site Backups & Snapshots", "$5–$15/mo", "$20–$60/mo", "$80–$250/mo", "Encrypted daily dumps + 30–90 day object retention"],
+          ["Security, TLS, DNS, Monitoring & SMTP", "$5–$20/mo", "$30–$90/mo", "$100–$300/mo", "Alerting, log retention, WAF, transactional invoice emails"],
+          ["Subtotal: Infrastructure Cash Only", "$25–$95/mo", "$170–$450/mo", "$730–$2,050/mo", "Direct cloud/ops invoices (illustrative estimate)"],
+          ["Internal Engineering Maintenance (Hours)", "2–4 hrs/mo", "6–12 hrs/mo", "20–40 hrs/mo", "Patching, major upgrades, restore drills, user access"],
+          ["Loaded Labor Estimate ($75–$150/hr assumed)", "$150–$600/mo", "$450–$1,800/mo", "$1,500–$6,000/mo", "Illustrative opportunity cost — substitute own rate"],
+          ["Total Illustrative Monthly Range", "$175–$695/mo", "$620–$2,250/mo", "$2,230–$8,050/mo", "Compare honestly against commercial SaaS annual contracts"]
+        ]
+      }
+    },
+    {
+      "heading": "Break-Even Comparison: Self-Hosted Planning Estimates vs. Verified Commercial Rates",
+      "paragraphs": [
+        "When does self-hosting genuinely save money versus paying a verified SaaS vendor? The answer turns on two levers: seat count (flat-fee SaaS resists per-user compounding, whereas per-user SaaS gets expensive fast past 50 employees) and data-control value (strict residency, air-gapped networks, or proprietary billing engines justify paying internal ops engineers regardless of small SaaS savings).",
+        "The table below pairs illustrative Tier A/B/C infrastructure planning estimates alongside exact verified 2026 commercial rate-card benchmarks. Notice an immediate pattern: for sub-$100/mo SaaS tools such as Hubdoc ($12/mo), Vantage Pro ($30/mo), Plooto starter ($9/mo), or Tradogram annual ($79.20/mo), building and securing a dedicated VPS stack purely to save license fees rarely breaks even once even 3 hours of engineering time are counted. By contrast, when replacing high-seat BI dashboards, multi-entity PO suites above $499–$830/mo, or API-metering engines where commercial alternatives charge steep usage fees, self-hosted OSS can yield durable cost control and zero vendor lock-in."
+      ],
+      "table": {
+        "headers": [
+          "Function",
+          "OSS Candidate(s)",
+          "Illustrative Infra Cash/Mo",
+          "Verified Commercial Benchmark",
+          "Likely Cash-Only Winner",
+          "Likely Total-Cost Winner (Incl. Labor)"
+        ],
+        "rows": [
+          ["PDF Receipt / Invoice Capture", "paperless-ngx, invoice2data", "$25–$95/mo (est.)", "Hubdoc $12/mo; Nanonets $0.02–$0.30/pg", "Commercial SaaS (<300 docs/mo)", "Commercial SaaS unless privacy/volume mandates local OCR"],
+          ["Cloud Cost Visibility", "opencost, infracost", "$25–$95/mo (est.)", "Vantage Free (<= $2.5k), Pro $30, Biz $200/mo", "Tie at small scale; OSS >$200/mo SaaS", "Vantage Pro for lean teams; Infracost in CI/CD always high ROI"],
+          ["IT Asset & License Inventory", "snipe-it, shelf.nu", "$25–$95/mo (est.)", "Substly $105/mo; Binadox $99/mo; Setyl $300/mo+", "OSS vs. Setyl ($300/mo+)", "Tie vs. Substly/Binadox; OSS wins strongly past 100+ seats"],
+          ["Purchase Orders & Basic ERP", "dolibarr, odoo", "$170–$450/mo (est.)", "Tradogram $79.20/mo; Precoro $499–$999/mo", "Tradogram vs. OSS; OSS vs. $499+", "Tradogram for simple POs; Odoo/Dolibarr when ERP replaces 3+ apps"],
+          ["Accounting & Client Invoicing", "bigcapital, invoiceninja", "$170–$450/mo (est.)", "Melio Core $25/mo; Dokka $400/mo annual", "SaaS for AP payments; OSS vs. Dokka", "Verify tax & bank-feed labor before dropping commercial ledgers"],
+          ["Usage / AI Metering Engine", "lago, killbill, openmeter", "$730–$2,050/mo (est.)", "Custom/high-volume SaaS (varies)", "OSS when avoiding % of GMV fees", "OSS wins strongly at high event volumes with dedicated infra team"]
+        ]
+      }
+    },
+    {
+      "heading": "Operational Security, Backup & Governance Requirements for Self-Hosted Finance Apps",
+      "paragraphs": [
+        "Financial software holds bank details, vendor tax IDs, customer billing histories, employee salaries, and supplier invoices—some of the highest-value targets inside any organization. Running an unpatched PHP, Laravel, Node, or Python accounting container directly on the public internet with default credentials creates far larger financial exposure than any annual SaaS license fee.",
+        "Before storing a single live invoice or tax ID in a self-hosted instance, enforce five non-negotiable operational baselines: private-network or VPN-gated access with MFA/SSO rather than bare public login pages; automated encrypted off-site backups stored in an account separate from the primary VPS; quarterly restore drills proving backups actually boot cleanly into an empty database; pinned container digests paired with scheduled monthly security patching; and strict role-based separation so engineers who manage infrastructure do not automatically possess unlogged invoice-approval privileges."
+      ],
+      "bullets": [
+        "Mirror verification rule: never deploy an abandoned mirror blindly. For Mayan-EDMS (855 stars, Apache-2.0), verify active upstream commits, security advisories, and CVE response channels outside the GitHub mirror that explicitly disables pull requests and issues.",
+        "Segregation of duties: keep production database credentials inside a secret manager with audit logging; export monthly immutable PDF ledgers to independent cold storage for external accountants and auditors.",
+        "Patch SLA: subscribe to upstream GitHub Security Advisories for high-exposure web apps (odoo, dolibarr, snipe-it, metabase, superset, invoiceninja, kimai) and target critical CVE patching within 48 hours.",
+        "Restore testing: an untested backup is an assumption, not a backup. Schedule a documented dry-run restore into an isolated staging node at least once per quarter and record recovery time."
+      ]
+    },
+    {
+      "heading": "Self-Hosted Migration & Evaluation Checklist (8 Structured Steps)",
+      "paragraphs": [
+        "Teams migrating off commercial SaaS or introducing an open-source finance tool for the first time succeed fastest when they treat deployment like a staged engineering pilot rather than a weekend cutover. Use the eight-step checklist below to verify legal suitability, real operational labor, accounting accuracy, and exit portability before cancelling any commercial subscription."
+      ],
+      "table": {
+        "headers": [
+          "Phase",
+          "Key Action Items",
+          "Acceptance Criteria",
+          "Primary Owner"
+        ],
+        "rows": [
+          ["1. Legal & License Review", "Confirm exact SPDX license at pinned commit; check internal vs. external SaaS access; review Elastic-2.0/AGPL-3.0 clauses", "Signed written sign-off from legal counsel if code is modified or exposed externally", "Legal / Security"],
+          ["2. Scope & Fit Check", "Verify repo matches B2B vs. personal finance need (avoid actual/firefly-iii for multi-entity ERP)", "Written gap list covering tax rules, approvals, bank feeds, and SSO", "Finance Lead"],
+          ["3. Upstream Health Audit", "Check latest commit date, release cadence, CVE policy, and active issue tracker (note Mayan-EDMS mirror)", "Confirmed active maintainer channel and upgrade documentation", "Engineering"],
+          ["4. Sandbox Proof of Concept", "Deploy pinned Docker version on isolated staging VPS with synthetic data only", "Core workflow (PO, invoice, OCR, or cost report) runs cleanly with zero errors", "DevOps / IT"],
+          ["5. Backup & Security Hardening", "Configure VPN/SSO, MFA, TLS, least-privilege DB users, off-site encrypted snapshots, alert hooks", "Successful dry-run backup restore to a blank test instance", "Security / DevOps"],
+          ["6. Parallel Run (30–60 Days)", "Mirror live invoices, POs, or cloud cost reports alongside existing SaaS or spreadsheets", "Totals reconcile within penny/rounding tolerance across one full month-end close", "Accounting / FinOps"],
+          ["7. Labor & Cost Checkpoint", "Log real weekly admin hours, infra bills, and bug fixes during parallel run", "Actual run-rate remains favorable vs. verified commercial benchmarks", "CFO / VP Eng"],
+          ["8. Cutover & Exit Readiness", "Document admin runbook, archive legacy SaaS exports, confirm CSV/SQL export portability", "Named primary + backup maintainer assigned; rollback snapshot verified", "Finance + IT"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which of the 19 verified finance and FinOps repositories are safe for embedding in commercial SaaS?",
+      "a": "From a license structure standpoint, the eight permissive repositories are MIT (actual, invoice2data) and Apache-2.0 (superset, infracost, opencost, killbill, openmeter, Mayan-EDMS). They generally allow commercial redistribution and SaaS hosting subject to copyright and NOTICE-file preservation. Always verify upstream source status (especially for the Mayan-EDMS mirror) and consult legal counsel before shipping."
+    },
+    {
+      "q": "Is Invoice Ninja truly open source under OSI rules?",
+      "a": "No. The verified invoiceninja repository uses the Elastic-2.0 license, which is classified as source-available rather than OSI-approved open source. You can inspect source code and typically self-host for internal business invoicing, but Elastic-2.0 restricts offering it to third parties as a competing managed service. Check the exact LICENSE file and consult counsel for hosted multi-tenant plans."
+    },
+    {
+      "q": "What is the biggest practical difference between AGPL-3.0 and GPL-3.0 for finance apps?",
+      "a": "Both are strong copyleft licenses. Under GPL-3.0 (paperless-ngx, dolibarr), source-disclosure obligations typically trigger upon distributing the software binary. Under AGPL-3.0 (metabase, firefly-iii, snipe-it, lago, kimai, bigcapital, shelf.nu), modifying the software and allowing users to interact with it over a network also triggers source-disclosure obligations. That makes AGPL-3.0 far riskier than MIT/Apache-2.0 when building customer-facing platforms."
+    },
+    {
+      "q": "Can actual or firefly-iii replace QuickBooks or Xero for a corporation?",
+      "a": "Neither is designed for that job. Both verified descriptions identify actual (31,035 stars, MIT) and firefly-iii (25,575 stars, AGPL-3.0) as personal finance managers. Businesses seeking corporate accounting, supplier invoices, or purchase orders should evaluate dedicated commercial-workflow repositories such as bigcapital (AGPL-3.0), dolibarr (GPL-3.0), or odoo (LGPL-3.0)—alongside verified cloud ledgers and tax advice."
+    },
+    {
+      "q": "Why does this audit flag Mayan-EDMS separately from paperless-ngx?",
+      "a": "The verified GitHub description for Mayan-EDMS (855 stars, Apache-2.0) explicitly states it is a mirror with no pull requests or issues enabled. That means you cannot judge maintainer responsiveness, bug triage, or patch cadence from that GitHub repository alone. paperless-ngx (49,657 stars, GPL-3.0) offers far broader visible community scale—just account for its GPL-3.0 terms."
+    },
+    {
+      "q": "How much does self-hosting actually cost per month?",
+      "a": "Upstream software licenses are $0, but infrastructure and maintenance are not. As clearly labeled illustrative planning estimates (not vendor quotes), a compact single-node app typically runs $25–$95/mo in cloud infrastructure cash, a hardened mid-size stack runs $170–$450/mo, and a multi-service HA/FinOps cluster runs $730–$2,050/mo. Adding 2 to 40 hours/mo of internal engineering maintenance often multiplies true total monthly cost by 3x to 6x."
+    },
+    {
+      "q": "When is paying a commercial SaaS vendor smarter than self-hosting OSS?",
+      "a": "Whenever the commercial benchmark costs less than a single hour or two of engineering time—such as Hubdoc ($12/mo), Plooto starter ($9/mo), Vantage Pro ($30/mo), or Tradogram annual ($79.20/mo)—or when you need regulated bank-rail disbursements, automated card issuing, and external SOC-audited uptime without staffing internal DevOps."
+    },
+    {
+      "q": "Do these star counts or license summaries guarantee legal compliance or audit readiness?",
+      "a": "No. GitHub stars measure community visibility only, SPDX tags summarize upstream metadata at snapshot time, and self-hosted infrastructure figures are illustrative planning estimates. This audit provides informational software comparison only and does not constitute software-licensing legal opinion, financial, banking, tax, accounting, audit, or legal advice."
+    }
+  ],
+  "sources": [
+    { "label": "apache/superset (Apache-2.0)", "url": "https://github.com/apache/superset" },
+    { "label": "odoo/odoo (LGPL-3.0)", "url": "https://github.com/odoo/odoo" },
+    { "label": "metabase/metabase (AGPL-3.0)", "url": "https://github.com/metabase/metabase" },
+    { "label": "paperless-ngx/paperless-ngx (GPL-3.0)", "url": "https://github.com/paperless-ngx/paperless-ngx" },
+    { "label": "actualbudget/actual (MIT)", "url": "https://github.com/actualbudget/actual" },
+    { "label": "firefly-iii/firefly-iii (AGPL-3.0)", "url": "https://github.com/firefly-iii/firefly-iii" },
+    { "label": "grokability/snipe-it (AGPL-3.0)", "url": "https://github.com/grokability/snipe-it" },
+    { "label": "infracost/infracost (Apache-2.0)", "url": "https://github.com/infracost/infracost" },
+    { "label": "getlago/lago (AGPL-3.0)", "url": "https://github.com/getlago/lago" },
+    { "label": "invoiceninja/invoiceninja (Elastic-2.0)", "url": "https://github.com/invoiceninja/invoiceninja" },
+    { "label": "Dolibarr/dolibarr (GPL-3.0)", "url": "https://github.com/Dolibarr/dolibarr" },
+    { "label": "opencost/opencost (Apache-2.0)", "url": "https://github.com/opencost/opencost" },
+    { "label": "killbill/killbill (Apache-2.0)", "url": "https://github.com/killbill/killbill" },
+    { "label": "kimai/kimai (AGPL-3.0)", "url": "https://github.com/kimai/kimai" },
+    { "label": "bigcapitalhq/bigcapital (AGPL-3.0)", "url": "https://github.com/bigcapitalhq/bigcapital" },
+    { "label": "Shelf-nu/shelf.nu (AGPL-3.0)", "url": "https://github.com/Shelf-nu/shelf.nu" },
+    { "label": "openmeterio/openmeter (Apache-2.0)", "url": "https://github.com/openmeterio/openmeter" },
+    { "label": "invoice-x/invoice2data (MIT)", "url": "https://github.com/invoice-x/invoice2data" },
+    { "label": "mayan-edms/Mayan-EDMS (Apache-2.0)", "url": "https://github.com/mayan-edms/Mayan-EDMS" }
+  ]
+}

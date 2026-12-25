@@ -1,0 +1,633 @@
+{
+  "slug": "corporate-spend-and-expense-pricing-2026",
+  "title": "2026 Corporate Spend & Expense Management Pricing Benchmark",
+  "subtitle": "Verified USD rate cards, 10-to-500-user cost ladders, break-even thresholds, and pre-signature checks across Ramp, Brex, Expensify, Zoho Expense, Navan, Coast, Payhawk, and Mercury.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing comparison only. All dollar figures reflect publicly listed USD rate cards verified on December 25, 2026 and are subject to change by vendors at any time. This benchmark does NOT constitute financial, banking, credit-card underwriting, tax, accounting, audit, or legal advice. Always verify current fee schedules, seat caps, FX rates, and contract terms directly with each vendor before signing.",
+  "sections": [
+    {
+      "heading": "1. Executive Benchmark: Four Pricing Structures Behind 2026 Spend Software",
+      "paragraphs": [
+        "Finance leaders evaluating corporate card and expense management software in 2026 face a misleading headline: several flagship platforms advertise $0 per user per month. While those free plans genuinely let small teams issue cards and collect basic receipts, upgrading into multi-level approvals, stricter policy controls, or international subsidiary workflows moves teams quickly onto paid tiers priced under four distinct commercial formulas.",
+        "First, classic per-user subscriptions charge a flat monthly fee for each seat: Ramp Plus ($15/user/mo monthly or $12/user/mo billed annually), Brex Premium ($12/user/mo), Expensify Collect ($5/member/mo) and Control (from $9/member/mo), Zoho Expense Standard ($3/user/mo annual, $4/user/mo monthly) and Premium ($5/user/mo annual), and Navan Expense (free for the first 5 monthly expensing users, then $15/user/mo). Second, base-plus-seat pricing starts with a fixed allowance: Coast Start charges $50/mo covering 10 active users, plus $4 for each additional active user per month.",
+        "Third, flat starter bands anchor mid-market budgets without publishing a linear per-seat price: Payhawk publishes Core starting from $299/mo and Scale starting from $449/mo. Fourth, banking-first bundles anchor spend tools to business accounts: Mercury offers core business banking at $0/mo and Mercury Plus starting from $35/mo. Comparing these models side by side without normalizing headcount and billing cycle routinely leads buyers to underestimate three-year software commitments by tens of thousands of dollars.",
+        "Note on scope: this guide separates base subscription prices from variable payment economics. Merchant interchange, credit limits, card underwriting, foreign-exchange markups, wire fees, and custom ERP connectors are not standardized across public pricing pages and are therefore never estimated or fabricated here. Section 5 details every unpublished item finance teams should request in writing before approving a vendor."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Pricing Model",
+          "Free Tier / Allowance",
+          "Verified Paid Tier(s)",
+          "Annual Monthly Rate",
+          "Monthly Rate",
+          "Scope & Notes"
+        ],
+        "rows": [
+          [
+            "Ramp",
+            "Per user",
+            "Free ($0/user/mo)",
+            "Plus",
+            "$12/user/mo",
+            "$15/user/mo",
+            "20% discount for annual billing on Plus."
+          ],
+          [
+            "Brex",
+            "Per user",
+            "Essentials ($0/user/mo)",
+            "Premium",
+            "$12/user/mo",
+            "$12/user/mo",
+            "Same $12/user/mo published rate listed for both cycles."
+          ],
+          [
+            "Expensify",
+            "Per member",
+            "Submit Free ($0)",
+            "Collect; Control (from)",
+            "$5 / from $9/member/mo",
+            "$5 / from $9/member/mo",
+            "Control starts from $9/member/mo; verify exact plan tier."
+          ],
+          [
+            "Zoho Expense",
+            "Per user",
+            "Free ($0)",
+            "Standard; Premium",
+            "$3 (Std) / $5 (Prem)",
+            "$4 (Std); verify Prem",
+            "Standard shows $1/user/mo annual savings vs monthly."
+          ],
+          [
+            "Navan",
+            "Per user (threshold)",
+            "First 5 monthly expensing users free",
+            "Expense",
+            "$15/user/mo (>5 users)",
+            "$15/user/mo (>5 users)",
+            "Categorized under business travel; frequent Ramp/Brex alternative."
+          ],
+          [
+            "Coast",
+            "Base + per extra user",
+            "No $0 tier (10 users inside base)",
+            "Start",
+            "$50 base + $4/extra user",
+            "$50 base + $4/extra user",
+            "$50/mo covers first 10 active users; extra seats add $4/mo each."
+          ],
+          [
+            "Payhawk",
+            "Flat starter bands",
+            "No public $0 tier",
+            "Core; Scale",
+            "From $299 / $449/mo",
+            "From $299 / $449/mo",
+            "Published starting bands; confirm user and entity caps."
+          ],
+          [
+            "Mercury",
+            "Banking tier",
+            "Core banking ($0/mo)",
+            "Plus",
+            "From $35/mo",
+            "From $35/mo",
+            "Banking-first foundation rather than seat-priced expense suite."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Employee Cost Ladders: 10 to 500 Active Users",
+      "paragraphs": [
+        "Scaling headcount exposes the real slope of each pricing card. At 10 active users, nearly every platform looks affordable—ranging from $0/mo on free tiers to $150/mo on Ramp Plus billed monthly. By 100 users, however, the spread between the lowest paid expense tier ($300/mo on Zoho Expense Standard annual) and the highest linear paid tier ($1,500/mo on Ramp Plus monthly) reaches $1,200 every month, or $14,400 per year. At 500 users, that annual gap widens to $72,000 per year purely on published subscription fees.",
+        "In both ladder tables below, an asterisk (*) marks flat or banking-tier starting bands (Payhawk Core at $299/mo and Mercury Plus at $35/mo). Those figures represent verified published starting floors, NOT guarantees of unlimited seats at 100, 250, or 500 users. Buyers evaluating Payhawk above 25–50 employees should request written confirmation of active-user thresholds before projecting flat $299/mo or $449/mo budgets.",
+        "Monthly cost figures assume every employee counted in the ladder holds an active paid seat on the stated plan. If a vendor permits a mix of free cardholders and paid policy administrators, actual invoices will land below the all-paid ceiling—confirm whether partial-seat upgrades are permitted in writing, as many vendors enforce workspace-wide upgrades once specific controls are switched on."
+      ],
+      "table": {
+        "headers": [
+          "Active Users",
+          "Ramp Plus (Ann)",
+          "Ramp Plus (Mo)",
+          "Brex Premium",
+          "Expensify Collect",
+          "Expensify Control*",
+          "Zoho Std (Ann)",
+          "Zoho Prem (Ann)",
+          "Navan Expense",
+          "Coast Start",
+          "Payhawk Core*",
+          "Mercury Plus*"
+        ],
+        "rows": [
+          [
+            "10",
+            "$120",
+            "$150",
+            "$120",
+            "$50",
+            "$90",
+            "$30",
+            "$50",
+            "$75",
+            "$50",
+            "$299*",
+            "$35*"
+          ],
+          [
+            "25",
+            "$300",
+            "$375",
+            "$300",
+            "$125",
+            "$225",
+            "$75",
+            "$125",
+            "$300",
+            "$110",
+            "$299*",
+            "$35*"
+          ],
+          [
+            "50",
+            "$600",
+            "$750",
+            "$600",
+            "$250",
+            "$450",
+            "$150",
+            "$250",
+            "$675",
+            "$210",
+            "$299*",
+            "$35*"
+          ],
+          [
+            "100",
+            "$1,200",
+            "$1,500",
+            "$1,200",
+            "$500",
+            "$900",
+            "$300",
+            "$500",
+            "$1,425",
+            "$410",
+            "$299*",
+            "$35*"
+          ],
+          [
+            "250",
+            "$3,000",
+            "$3,750",
+            "$3,000",
+            "$1,250",
+            "$2,250",
+            "$750",
+            "$1,250",
+            "$3,675",
+            "$1,010",
+            "$299*",
+            "$35*"
+          ],
+          [
+            "500",
+            "$6,000",
+            "$7,500",
+            "$6,000",
+            "$2,500",
+            "$4,500",
+            "$1,500",
+            "$2,500",
+            "$7,425",
+            "$2,010",
+            "$299*",
+            "$35*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Annualized Spend & Billing-Cycle Discount Impact",
+      "paragraphs": [
+        "Because software budgets are reviewed annually, translating monthly per-seat rates into 12-month totals makes billing-cycle discipline immediately visible. Ramp Plus offers the clearest verified annual discount in this category: committing annually reduces the seat rate from $15/user/mo to $12/user/mo, a 20% cut equal to $3/user/mo or $36/user/year saved on every seat.",
+        "Zoho Expense Standard similarly rewards annual billing by dropping from $4/user/mo monthly to $3/user/mo annually—a 25% discount equal to $12/user/year. Even when monthly dollar amounts look small per employee, multiplying across a multi-year budget captures real savings: a 100-user team on Ramp Plus saves $3,600 per year by switching to annual billing, while a 500-user team saves $18,000 per year—enough to fund a separate small-team AP subscription or compliance review.",
+        "Before signing an annual commitment to capture a 20%–25% discount, verify true-down flexibility. If your headcount declines seasonally or a business unit spins down, an annual seat commitment can erase the discount if unused seats cannot be reassigned or credited at renewal. Always read renewal notice periods and mid-year true-up rules alongside the unit rate."
+      ],
+      "bullets": [
+        "At 25 users, Ramp Plus annual billing cuts annual outlay from $4,500 to $3,600 (saving $900/yr).",
+        "At 100 users, Ramp Plus annual billing cuts annual outlay from $18,000 to $14,400 (saving $3,600/yr).",
+        "At 500 users, Ramp Plus annual billing cuts annual outlay from $90,000 to $72,000 (saving $18,000/yr).",
+        "Zoho Expense Standard annual billing saves $120/yr at 10 users, $300/yr at 25 users, $1,200/yr at 100 users, and $6,000/yr at 500 users.",
+        "Brex Premium ($12/user/mo), Expensify Collect ($5/member/mo), Coast Start ($50 base + $4/extra user), and Navan Expense (first 5 free, then $15/user/mo) show no separate published annual discount inside the verified rate cards; ask sales whether multi-year or volume pricing exists."
+      ],
+      "table": {
+        "headers": [
+          "Active Users",
+          "Ramp Plus (Ann/yr)",
+          "Ramp Plus (Mo/yr)",
+          "Ramp Ann. Savings",
+          "Zoho Std (Ann/yr)",
+          "Zoho Std Ann. Savings",
+          "Expensify Control*/yr",
+          "Navan Expense/yr",
+          "Coast Start/yr",
+          "Payhawk Core*/yr"
+        ],
+        "rows": [
+          [
+            "10",
+            "$1,440",
+            "$1,800",
+            "$360",
+            "$360",
+            "$120",
+            "$1,080",
+            "$900",
+            "$600",
+            "$3,588*"
+          ],
+          [
+            "25",
+            "$3,600",
+            "$4,500",
+            "$900",
+            "$900",
+            "$300",
+            "$2,700",
+            "$3,600",
+            "$1,320",
+            "$3,588*"
+          ],
+          [
+            "50",
+            "$7,200",
+            "$9,000",
+            "$1,800",
+            "$1,800",
+            "$600",
+            "$5,400",
+            "$8,100",
+            "$2,520",
+            "$3,588*"
+          ],
+          [
+            "100",
+            "$14,400",
+            "$18,000",
+            "$3,600",
+            "$3,600",
+            "$1,200",
+            "$10,800",
+            "$17,100",
+            "$4,920",
+            "$3,588*"
+          ],
+          [
+            "250",
+            "$36,000",
+            "$45,000",
+            "$9,000",
+            "$9,000",
+            "$3,000",
+            "$27,000",
+            "$44,100",
+            "$12,120",
+            "$3,588*"
+          ],
+          [
+            "500",
+            "$72,000",
+            "$90,000",
+            "$18,000",
+            "$18,000",
+            "$6,000",
+            "$54,000",
+            "$89,100",
+            "$24,120",
+            "$3,588*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Exact Break-Even Thresholds & Free-Seat Nuances",
+      "paragraphs": [
+        "Two pricing formulas create counterintuitive crossover points that catch growing finance teams off guard: Navan's free-for-5-users threshold and Coast's $50 base for 10 active users. Looking only at the free allowance without computing the marginal rate beyond it leads buyers to pick the wrong winner as soon as hiring accelerates.",
+        "Navan Expense gives your first 5 monthly expensing users away at $0, then charges $15/user/mo for every additional user. At 10 users, Navan costs $75/mo—cheaper than Ramp Plus annual ($120/mo), Brex Premium ($120/mo), and Expensify Control ($90/mo). However, at exactly 25 users, Navan hits $300/mo ((25 − 5) × $15), tying Ramp Plus annual (25 × $12) and Brex Premium (25 × $12) to the dollar. Above 25 users, Navan climbs $3/user/mo steeper than Ramp Plus annual or Brex Premium, costing $1,425/mo versus $1,200/mo at 100 users—a $2,700/yr premium—and $7,425/mo versus $6,000/mo at 500 users—a $17,100/yr premium.",
+        "Coast Start works differently: $50/mo is mandatory even if you have 1 to 10 active users, and users 11 onward cost $4/user/mo. At exactly 10 users, Coast Start ($50/mo) ties Expensify Collect (10 × $5) and Zoho Expense Premium annual (10 × $5). Starting at user 11, Coast's lower $4 marginal price pulls ahead of both $5/user plans—at 25 users, Coast costs $110/mo versus $125/mo on Expensify Collect or Zoho Premium annual, and at 100 users Coast costs $410/mo versus $500/mo ($1,080/yr cheaper). Conversely, Coast is always $10/mo higher than Zoho Expense Standard monthly ($4/user/mo) above 10 users, because 50 + 4(u − 10) simplifies to 4u + 10.",
+        "Meanwhile, flat starter tiers like Payhawk Core ($299/mo floor) and Scale ($449/mo floor) cross linear per-user competitors quickly—at 25 users for Core versus Ramp Plus annual ($299 vs $300) and at 38 users for Scale versus Ramp Plus annual ($449 vs $456). Again, treat those intersections strictly as starting-band math until Payhawk confirms whether user counts above 25 or 38 trigger a higher quote."
+      ],
+      "table": {
+        "headers": [
+          "Comparison Pair",
+          "Formula A (USD/mo)",
+          "Formula B (USD/mo)",
+          "Exact Crossover",
+          "Winner Below Crossover",
+          "Winner Above Crossover & Caveat"
+        ],
+        "rows": [
+          [
+            "Navan vs Ramp Plus (Ann) / Brex Prem",
+            "15 × max(0, u − 5)",
+            "12 × u",
+            "25 users (tie at $300/mo)",
+            "Navan (cheaper at 1–24 users)",
+            "Ramp Ann / Brex ($3/extra user cheaper above 25)."
+          ],
+          [
+            "Navan vs Expensify Control*",
+            "15 × max(0, u − 5)",
+            "9 × u",
+            "12.5 users (at 13u: $120 vs $117)",
+            "Navan (cheaper at 1–12 users)",
+            "Expensify Control* ($6/extra user cheaper above 12)."
+          ],
+          [
+            "Coast Start vs Expensify Collect / Zoho Prem (Ann)",
+            "50 + 4 × max(0, u − 10)",
+            "5 × u",
+            "10 users (tie at $50/mo)",
+            "Collect / Zoho Prem (1–9 users)",
+            "Coast ($1/extra user cheaper above 10 users)."
+          ],
+          [
+            "Coast Start vs Zoho Std (Mo)",
+            "50 + 4 × max(0, u − 10)",
+            "4 × u",
+            "None (parallel above 10 users)",
+            "Zoho Std (Mo)",
+            "Coast always $10/mo higher above 10 users (4u + 10 vs 4u)."
+          ],
+          [
+            "Payhawk Core* vs Ramp Plus (Ann)",
+            "299 flat floor*",
+            "12 × u",
+            "24.92 users (at 25u: $299 vs $300)",
+            "Ramp Plus (Ann)",
+            "Payhawk Core* if seat cap allows ≥25 users; verify quote."
+          ],
+          [
+            "Payhawk Core* vs Ramp Plus (Mo)",
+            "299 flat floor*",
+            "15 × u",
+            "19.93 users (at 20u: $299 vs $300)",
+            "Ramp Plus (Mo)",
+            "Payhawk Core* if seat cap allows ≥20 users; verify quote."
+          ],
+          [
+            "Payhawk Scale* vs Ramp Plus (Ann)",
+            "449 flat floor*",
+            "12 × u",
+            "37.42 users (at 38u: $449 vs $456)",
+            "Ramp Plus (Ann)",
+            "Payhawk Scale* if seat cap allows ≥38 users; verify quote."
+          ],
+          [
+            "Payhawk Core* vs Expensify Control*",
+            "299 flat floor*",
+            "9 × u",
+            "33.22 users (at 34u: $299 vs $306)",
+            "Expensify Control*",
+            "Payhawk Core* if seat cap allows ≥34 users; verify quote."
+          ],
+          [
+            "Payhawk Core* vs Coast Start",
+            "299 flat floor*",
+            "50 + 4 × max(0, u − 10)",
+            "72.25 users (at 73u: $299 vs $302)",
+            "Coast Start",
+            "Payhawk Core* if seat cap allows ≥73 users; verify quote."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Three Worked Numerical Cases (1-Year and 3-Year Software Budgets)",
+      "paragraphs": [
+        "Worked Case 1 — 25-User Seed/Series A Company Evaluating Free vs Paid Spend Controls: Suppose a 25-person US software startup expects every employee to carry a card or submit reimbursements monthly. Staying on Ramp Free, Brex Essentials, or Mercury Core keeps recurring software spend at $0/mo ($0 over 3 years). Adding Mercury Plus as a banking upgrade adds $35/mo ($420/yr; $1,260 over 3 years). Stepping into structured paid expense tracking gives a tight progression: Zoho Expense Standard annual is $75/mo ($900/yr; $2,700 over 3 years); Coast Start is $50 + (25 − 10) × $4 = $110/mo ($1,320/yr; $3,960 over 3 years); Expensify Collect or Zoho Expense Premium annual is $125/mo ($1,500/yr; $4,500 over 3 years); Expensify Control starts at $225/mo ($2,700/yr; $8,100 over 3 years); Payhawk Core starts at $299/mo ($3,588/yr; $10,764 over 3 years); Ramp Plus annual, Brex Premium, and Navan Expense all land at exactly $300/mo ($3,600/yr; $10,800 over 3 years); and Ramp Plus billed monthly reaches $375/mo ($4,500/yr; $13,500 over 3 years). The 3-year delta between Ramp Plus monthly and Zoho Standard annual is $10,800 purely in subscription fees.",
+        "Worked Case 2 — Growing Mid-Market Firm Scaling 50 → 100 → 150 Users Over 3 Years: Consider a company averaging 50 active expense users in Year 1, 100 in Year 2, and 150 in Year 3 (100 average users across 36 months). Assuming every active user sits on a paid seat: Ramp Plus annual bills $7,200 (Y1) + $14,400 (Y2) + $21,600 (Y3) = $43,200 over 3 years; Ramp Plus monthly bills $9,000 + $18,000 + $27,000 = $54,000 (paying $10,800 extra for monthly flexibility). Navan Expense bills $8,100 (Y1: 45×$15×12) + $17,100 (Y2: 95×$15×12) + $26,100 (Y3: 145×$15×12) = $51,300—$8,100 above Ramp Plus annual despite the 5 free seats. Expensify Control bills $5,400 + $10,800 + $16,200 = $32,400. Zoho Expense Premium annual bills $3,000 + $6,000 + $9,000 = $18,000. Coast Start bills $2,520 (Y1: $210×12) + $4,920 (Y2: $410×12) + $7,320 (Y3: $610×12) = $14,760. Notice how Coast Start undercuts Zoho Premium annual by $3,240 across the 3-year ramp because every user above 10 saves $1/mo.",
+        "Worked Case 3 — 500-User Organization Benchmarking Annual Seat Inflation: At 500 active employees with full-paid seats, minor per-user differences become material board-level line items. Zoho Expense Standard annual totals $1,500/mo ($18,000/yr; $54,000 over 3 years). Coast Start reaches $50 + 490 × $4 = $2,010/mo ($24,120/yr; $72,360 over 3 years). Expensify Collect and Zoho Expense Premium annual hit $2,500/mo ($30,000/yr; $90,000 over 3 years). Expensify Control starts at $4,500/mo ($54,000/yr; $162,000 over 3 years). Ramp Plus annual and Brex Premium equal $6,000/mo ($72,000/yr; $216,000 over 3 years). Navan Expense reaches (500 − 5) × $15 = $7,425/mo ($89,100/yr; $267,300 over 3 years)—$17,100/yr above Ramp Plus annual. Ramp Plus monthly climbs to $7,500/mo ($90,000/yr; $270,000 over 3 years). Between Zoho Standard annual ($18,000/yr) and Ramp Plus monthly ($90,000/yr), the annual spread is $72,000/yr ($216,000 over 3 years). At 500 seats, Payhawk Core ($3,588/yr floor) and Scale ($5,388/yr floor) almost certainly require custom quotes—never drop a starter floor directly into a 500-seat board model without written vendor confirmation."
+      ],
+      "bullets": [
+        "Key takeaway from Case 1 (25 users): Free tiers can save $3,600–$4,500/yr at the start, so upgrade only when policy approvals, multi-entity workflows, or ERP automation actually require paid features.",
+        "Key takeaway from Case 2 (50→100→150 ramp): Switching Ramp Plus from monthly to annual billing saves $10,800 across 3 years; Navan's 5 free seats stop helping once you pass 25 users.",
+        "Key takeaway from Case 3 (500 users): Every $1/user/mo difference equals $6,000 per year across 500 paid seats, making seat-tier eligibility and inactive-user cleanup top procurement priorities."
+      ]
+    },
+    {
+      "heading": "6. Pre-Signature Verification Checklist: Unpublished Fees & Policy Terms",
+      "paragraphs": [
+        "Published subscription prices capture only the recurring seat or starter-band line item. In real corporate card and expense contracts, non-subscription economics—especially foreign-exchange spreads, out-of-network card fees, international wire charges, cash-back clawbacks, ERP connector add-ons, and credit-limit covenants—can outweigh monthly seat savings. Because vendors do not publish standardized flat add-on tables across all regions, we list these items as verification checks rather than guessing dollar numbers."
+      ],
+      "table": {
+        "headers": [
+          "Contract or Fee Item",
+          "Why It Changes Total Cost",
+          "Exact Question to Confirm in Writing",
+          "Affected Vendors",
+          "Public Rate Card Status"
+        ],
+        "rows": [
+          [
+            "Active vs total employee seat definition",
+            "Paying for dormant employees or contractors inflates annual invoices fast.",
+            "Are users billed only when they submit an expense, hold an active card, or simply exist in the directory?",
+            "Ramp, Brex, Expensify, Zoho, Navan, Coast",
+            "Varies by contract; confirm in order form."
+          ],
+          [
+            "Foreign-exchange (FX) markup & local currency cards",
+            "Cross-border card spend and reimbursements quickly surpass $12–$15/user/mo if FX fees apply.",
+            "What exact FX spread applies per currency, and which currencies settle directly without conversion?",
+            "All card platforms, especially Payhawk, Brex, Ramp, Navan",
+            "Not published in flat subscription card."
+          ],
+          [
+            "Domestic ACH, check & international wire fees",
+            "Sending reimbursements or vendor payouts via wire/check adds variable transaction fees.",
+            "Provide the full domestic and international payout fee schedule by payment method and speed.",
+            "Ramp, Brex, Mercury, Payhawk, Coast",
+            "Not standardized in base tier card."
+          ],
+          [
+            "ERP / accounting sync add-ons & multi-entity limits",
+            "Direct connectors to NetSuite, Sage, or multi-subsidiary consolidations often sit on higher tiers.",
+            "Which ERP integrations, custom dimensions, and legal entities are included in the quoted tier?",
+            "All paid tiers (especially Expensify Control, Payhawk, Ramp Plus, Brex Premium)",
+            "Tier-gated; confirm entity cap before signing."
+          ],
+          [
+            "Seat caps on flat starter bands",
+            "A $299/mo or $449/mo floor may only cover a starter seat band or limited entity count.",
+            "How many active users, cards, and entities are included inside Core ($299) and Scale ($449)?",
+            "Payhawk, Mercury Plus add-on features",
+            "Starting band only; confirm upper cap."
+          ],
+          [
+            "Annual commitment true-down & renewal cap",
+            "Headcount drops or renewal hikes can wipe out 20%–25% annual billing discounts.",
+            "Are unused seats refundable/convertible at renewal, and is there a maximum annual price uplift cap?",
+            "Ramp Plus (Ann), Zoho Std (Ann), annual contracts",
+            "Custom order-form term; not on public card."
+          ],
+          [
+            "Card underwriting, deposits & cash-back conditions",
+            "Credit-limit rules, personal guarantees, or rebate minimums directly affect working capital.",
+            "What balance, revenue, or deposit rules apply, and can rewards change with notice?",
+            "Ramp, Brex, Mercury, Coast, Payhawk",
+            "Subject to vendor underwriting; non-fixed."
+          ],
+          [
+            "Fleet / fuel / specialized merchant controls",
+            "Field teams buying fuel or supplies may face merchant restrictions or card-program fees.",
+            "Do out-of-network purchases, fuel rebates, or physical card replacements carry fees?",
+            "Coast and card-issuing expense suites",
+            "Check cardholder agreement before rollout."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Adjacent Open-Source Repositories: Honest Scope & Licensing Reality",
+      "paragraphs": [
+        "Finance and engineering teams occasionally ask whether open-source software can eliminate corporate spend subscriptions altogether. Examining the verified open-source repositories tracked alongside this category makes the scope boundary clear: none of them replaces a regulated corporate charge-card issuer, multi-currency bank account, or enterprise receipt-policy platform.",
+        "Actual Budget (MIT license, 31,035 GitHub stars) and Firefly III (AGPL-3.0, 25,575 stars) are strong local-first or self-hosted personal finance managers—valuable for household budgeting or very small owner-operator cash tracking, but not multi-department employee card programs. Kimai (AGPL-3.0, 5,230 stars) excels at open-source time tracking for agencies, contractors, and client-billed services, overlapping with expense tracking only as a complementary project-billing tool rather than a card-control suite. Teams considering AGPL-3.0 projects for modified customer-facing deployments should review copyleft source-sharing obligations with qualified legal counsel."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Primary Function",
+          "License",
+          "GitHub Stars",
+          "Corporate Card / Expense Fit",
+          "Key Self-Hosting Trade-Off"
+        ],
+        "rows": [
+          [
+            "Actual Budget",
+            "Local-first personal finance & envelope budgeting",
+            "MIT",
+            "31,035",
+            "Low — not built for corporate card issuing or multi-approver employee workflows",
+            "Permissive license; internal server upkeep, backups, and manual CSV/feed imports remain your responsibility."
+          ],
+          [
+            "Firefly III",
+            "Self-hosted personal finances manager",
+            "AGPL-3.0",
+            "25,575",
+            "Low — personal ledger focus; lacks card underwriting, employee policies, and ERP sync",
+            "Strong personal reporting; AGPL-3.0 triggers review if modified and exposed as a hosted service."
+          ],
+          [
+            "Kimai",
+            "Open-source time tracking for freelancers and agencies",
+            "AGPL-3.0",
+            "5,230",
+            "Adjacent — pairs with invoicing for billable hours; does not issue cards or reimburse receipts",
+            "Useful operational complement for service firms; requires hosting, updates, and user access management."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Selection Playbook by Company Stage and Buying Priority",
+      "paragraphs": [
+        "Choosing among these eight commercial vendors gets simpler when you match the pricing structure to your actual employee count, card usage pattern, and travel intensity rather than chasing brand hype. Use the staging checklist below to narrow to two finalists for side-by-side written fee quotes."
+      ],
+      "bullets": [
+        "1 to 5 active expense users: Start on Ramp Free ($0), Brex Essentials ($0), Zoho Expense Free ($0), Expensify Submit Free ($0), or Navan Expense (free for first 5 monthly expensing users). Add Mercury Core ($0) if you also need core US business banking.",
+        "6 to 10 active users: Stay free if basic cards and simple receipt collection suffice. When you need structured policies, Zoho Expense Standard annual costs $30/mo, Coast Start starts at $50/mo (includes 10 users), Expensify Collect costs $50/mo, Navan costs $75/mo, and Ramp Plus annual or Brex Premium costs $120/mo.",
+        "11 to 25 active users: Re-evaluate Navan immediately as headcount nears 25—its advantage disappears at 25 users ($300/mo, tied with Ramp Plus annual and Brex Premium). Coast Start ($50 base + $4/extra user) and Zoho Expense Standard ($3/user/mo annual) deliver the lowest linear paid-seat costs.",
+        "26 to 100 active users: Annual billing discipline saves $1,800 to $3,600/yr on Ramp Plus alone (50 to 100 users). Verify whether Payhawk Core ($299/mo starting floor) or Scale ($449/mo floor) includes your full seat count and subsidiary entities before comparing against per-seat quotes.",
+        "101 to 500+ active users: Negotiate written multi-year caps, clarify active-only billing rules, audit inactive cardholders quarterly, and benchmark linear per-user quotes against flat enterprise proposals. Never assume a starter flat floor scales unchanged to 500 users.",
+        "US banking-first teams: Compare Mercury Core ($0) and Plus (from $35/mo) as a lean banking foundation before layering separate paid expense seats—especially for early teams with minimal travel reimbursement complexity.",
+        "Field and vehicle-heavy teams: Benchmark Coast Start ($50 for 10 active users + $4/extra user) alongside general corporate cards, paying special attention to merchant-category controls and cardholder agreement terms."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Ramp really free in 2026, and when do teams pay $12 or $15 per user?",
+      "a": "Ramp lists a Free plan at $0/user/mo and Ramp Plus at $15/user/mo on monthly billing or $12/user/mo on annual billing (a 20% discount). Teams typically move to Plus when they need advanced controls, automation, or higher-tier workflow features—verify exact feature cutoffs on Ramp's current pricing page before projecting $0 indefinitely."
+    },
+    {
+      "q": "How do Ramp Plus and Brex Premium compare on pure list pricing?",
+      "a": "On annual billing, Ramp Plus ($12/user/mo) and Brex Premium ($12/user/mo) cost the exact same amount at every headcount—$300/mo at 25 users, $1,200/mo at 100 users, and $6,000/mo at 500 users. On monthly billing, Ramp Plus rises to $15/user/mo while Brex Premium's verified listing shows $12/user/mo. Both also offer $0 base plans (Ramp Free and Brex Essentials)."
+    },
+    {
+      "q": "At what employee count does Navan Expense stop being cheaper than Ramp Plus or Brex Premium?",
+      "a": "Navan Expense is free for the first 5 monthly expensing users and then charges $15/user/mo. It costs less than $12/user/mo plans from 1 to 24 users, ties Ramp Plus annual and Brex Premium at exactly 25 users ($300/mo), and costs $3/extra user more above 25 users—reaching $1,425/mo vs $1,200/mo at 100 users."
+    },
+    {
+      "q": "Does Coast cost $0 for 10 users like Navan's free-seat allowance?",
+      "a": "No—that is a common misread. Coast Start charges a $50/mo base that includes 10 active users, then $4/additional user/mo. So 10 active users cost $50/mo (not $0), 25 active users cost $110/mo, and 100 active users cost $410/mo."
+    },
+    {
+      "q": "Can I budget Payhawk at $299/mo flat for a 250-person company?",
+      "a": "Do not assume that. Payhawk's verified published tiers start from $299/mo (Core) and $449/mo (Scale). Flat starting bands typically carry seat, card, or entity thresholds that trigger higher custom quotes at 100, 250, or 500 employees. Confirm upper limits in writing before using $299/mo in a large-team forecast."
+    },
+    {
+      "q": "Which paid expense software is cheapest on verified public rates from 10 to 500 users?",
+      "a": "Among linear paid plans verified in this benchmark, Zoho Expense Standard billed annually ($3/user/mo) is lowest at every scale ($30/mo at 10 users, $300/mo at 100 users, $1,500/mo at 500 users). Coast Start ($50 base + $4/extra user) beats $5/user plans (Expensify Collect and Zoho Premium annual) starting at 11 users, costing $110/mo vs $125/mo at 25 users and $2,010/mo vs $2,500/mo at 500 users."
+    },
+    {
+      "q": "Is Mercury Plus ($35/mo) a full replacement for Ramp Plus, Brex Premium, or Expensify?",
+      "a": "Mercury is a core business banking platform ($0/mo Core, from $35/mo Plus) rather than a standalone seat-priced expense policy suite. Many lean startups pair Mercury banking with simple card controls at the start, then evaluate dedicated expense workflows as headcount, approvals, and reimbursement volume grow."
+    },
+    {
+      "q": "Why doesn't this benchmark include exact FX percentages or check/wire fee dollar figures?",
+      "a": "Because cross-border FX markups, international wire costs, card-program rules, and ERP add-on fees are not published as uniform flat rates inside the verified 2026 rate cards. Rather than inventing placeholder fees that could mislead a CFO's budget, Section 6 provides a written verification checklist so every finalist quotes its exact variable schedule before signature."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ramp Official Pricing",
+      "url": "https://ramp.com/pricing"
+    },
+    {
+      "label": "Brex Official Pricing",
+      "url": "https://www.brex.com/pricing"
+    },
+    {
+      "label": "Expensify Official Pricing",
+      "url": "https://www.expensify.com/pricing"
+    },
+    {
+      "label": "Zoho Expense US Official Pricing",
+      "url": "https://www.zoho.com/us/expense/pricing/"
+    },
+    {
+      "label": "Navan Official Pricing",
+      "url": "https://navan.com/pricing"
+    },
+    {
+      "label": "Coast Official Pricing",
+      "url": "https://coastpay.com/pricing"
+    },
+    {
+      "label": "Payhawk Official Pricing",
+      "url": "https://payhawk.com/pricing"
+    },
+    {
+      "label": "Mercury Official Pricing",
+      "url": "https://mercury.com/pricing"
+    },
+    {
+      "label": "Actual Budget (GitHub, MIT)",
+      "url": "https://github.com/actualbudget/actual"
+    },
+    {
+      "label": "Firefly III (GitHub, AGPL-3.0)",
+      "url": "https://github.com/firefly-iii/firefly-iii"
+    },
+    {
+      "label": "Kimai (GitHub, AGPL-3.0)",
+      "url": "https://github.com/kimai/kimai"
+    }
+  ]
+}

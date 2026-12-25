@@ -1,0 +1,671 @@
+{
+  "slug": "ap-automation-and-invoice-fees-2026",
+  "title": "2026 AP Automation, Bill Pay & Invoice OCR Fee Guide",
+  "subtitle": "Side-by-side verified USD rate cards, 1-to-60-seat BILL vs flat-tier crossovers, 50-to-5,000-invoice ladders, OCR minimum break-evens, and hidden-fee checklists across BILL, Tipalti, Melio, Routable, Plooto, Dokka, Hubdoc, Veryfi, and Nanonets.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing comparison only. Every figure in this guide reflects publicly verified USD pricing reviewed on December 25, 2026 and may change without notice. This guide does NOT constitute financial, banking, payment-processing, tax, accounting, audit, or legal advice. Always request written per-payment fee schedules, FX rates, user limits, and contract terms directly from each vendor before signing.",
+  "sections": [
+    {
+      "heading": "1. Three Distinct Pricing Architectures in 2026 AP Automation",
+      "paragraphs": [
+        "Accounts payable software pricing splits cleanly into three models, and mixing them together without normalizing both user seats and monthly invoice counts distorts vendor comparisons. Per-user AP suites tie cost directly to headcount: BILL charges $49/user/mo (Essentials AP/AR), $65/user/mo (Team), and $89/user/mo (Corporate). Adding department approvers, controllers, and external bookkeepers multiplies BILL's monthly subscription rapidly.",
+        "Flat-tier AP and bill-pay platforms decouple licensing from seat count (or group seats inside fixed tiers): Melio lists Go at $0/mo (1 user, 5 free ACH transfers), Core at $25/mo, Boost at $55/mo, and Unlimited at $80/mo; Plooto lists $9/mo (starter), $32/mo (mid), and $99/mo (expanded); Hubdoc charges $12 USD/mo after a 30-day free trial; Tipalti starts at $99/mo and $249/mo with unlimited users; Dokka charges $400/mo billed annually versus an $800/mo monthly list price; and Routable lists Growth at $1,250/mo.",
+        "Usage-based OCR APIs bill per page or receipt rather than per user: Veryfi starts from $0.08/receipt with a mandatory $500/mo platform minimum, while Nanonets offers pay-as-you-go OCR from $0.02 to $0.30 per page with $50 in free starter credits (benchmarked at $0.10/page in the verified baseline card). Because OCR engines extract data rather than execute bank payouts, buyers often combine them with a bill-pay platform or internal ERP rather than treating them as drop-in replacements for Tipalti, BILL, or Routable.",
+        "Critical scope rule: published base rates below cover software subscriptions and stated OCR unit prices only. Except for Melio Go's verified 5 free ACH transfers, per-transaction ACH, check, credit-card funding, international wire, and FX spreads are NOT published as uniform flat rates inside these verified cards. Never plug guessed rail fees into a comparison—use Section 5's written checklist to collect exact payment schedules from every finalist."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Primary Role in AP Stack",
+          "Pricing Unit",
+          "Published Tiers (USD)",
+          "Billing / Minimum Rule",
+          "Key Published Term"
+        ],
+        "rows": [
+          [
+            "BILL",
+            "Mid-market AP/AR & approvals",
+            "Per user",
+            "Essentials $49; Team $65; Corporate $89/user/mo",
+            "Per active user seat",
+            "No flat unlimited-user tier published."
+          ],
+          [
+            "Tipalti",
+            "Global AP & mass vendor payouts",
+            "Flat starter tiers",
+            "Starter $99/mo; expanded $249/mo",
+            "Starting plans; unlimited users",
+            "Verify payment-rail, FX & volume fees."
+          ],
+          [
+            "Melio",
+            "SMB bill pay (ACH & checks)",
+            "Flat tier",
+            "Go $0; Core $25; Boost $55; Unlimited $80/mo",
+            "Tiered monthly plans",
+            "Go covers 1 user & 5 free ACH transfers."
+          ],
+          [
+            "Routable",
+            "High-volume AP payout automation",
+            "Flat tier",
+            "Growth $1,250/mo",
+            "Listed flat Growth subscription",
+            "Confirm payout limits & rail charges."
+          ],
+          [
+            "Plooto",
+            "SMB AP/AR & payment approvals",
+            "Flat tier",
+            "Starter $9; mid $32; expanded $99/mo",
+            "Tiered monthly plans",
+            "Confirm domestic & cross-border rail fees."
+          ],
+          [
+            "Dokka",
+            "AI AP automation & ERP coding",
+            "Flat tier",
+            "$400/mo (annual); $800/mo (monthly list)",
+            "50% discount on annual billing",
+            "Annual billing saves $4,800/yr vs list."
+          ],
+          [
+            "Hubdoc",
+            "Receipt & bill fetching/capture",
+            "Flat tier",
+            "$12 USD/mo",
+            "30-day free trial",
+            "Document capture only; no payout rails."
+          ],
+          [
+            "Veryfi",
+            "High-speed OCR API (receipts/docs)",
+            "Per receipt / doc",
+            "From $0.08/receipt",
+            "$500/mo platform minimum",
+            "Minimum covers up to 6,250 docs at $0.08."
+          ],
+          [
+            "Nanonets",
+            "Pay-as-you-go OCR extraction",
+            "Per page",
+            "$0.02–$0.30/page ($0.10 baseline)",
+            "$50 free starter credits",
+            "Credit covers 166–2,500 pages by rate."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Seat Scaling: BILL Per-User Ladder vs Flat-Tier AP Platforms",
+      "paragraphs": [
+        "Per-user pricing works well when only a founder and one bookkeeper touch payables. The moment department heads, project managers, or finance reviewers need login access to approve bills, BILL's seat math crosses flat unlimited-user platforms surprisingly early.",
+        "On BILL Essentials ($49/user/mo), just 3 users ($147/mo) exceed Tipalti Starter ($99/mo); 6 users ($294/mo) exceed Tipalti's $249/mo tier; 9 users ($441/mo) exceed Dokka Annual ($400/mo); 17 users ($833/mo) exceed Dokka's $800/mo monthly list price; and 26 users ($1,274/mo) exceed Routable Growth ($1,250/mo). On BILL Team ($65/user/mo), the crossovers arrive earlier: 2 users ($130/mo) exceed Tipalti $99, 4 users ($260/mo) exceed Tipalti $249, 7 users ($455/mo) exceed Dokka Annual ($400/mo), 13 users ($845/mo) exceed Dokka Monthly ($800/mo), and 20 users ($1,300/mo) exceed Routable Growth ($1,250/mo). On BILL Corporate ($89/user/mo), those crossovers happen faster still: 2 users ($178/mo) surpass Tipalti $99, 3 users ($267/mo) surpass Tipalti $249, 5 users ($445/mo) surpass Dokka Annual ($400/mo), 9 users ($801/mo) surpass Dokka Monthly ($800/mo), and just 15 users ($1,335/mo) surpass Routable Growth ($1,250/mo).",
+        "Table 2 tracks BILL across 1 to 60 AP users alongside flat-tier reference bands. Keep one fairness caveat in mind: BILL tiers include AP/AR workflow seats while Tipalti's $99/$249/mo listings are starting bands and Routable Growth sits at $1,250/mo—verify feature parity, ERP connector inclusion, and transaction fee differences before switching solely on base subscription math."
+      ],
+      "table": {
+        "headers": [
+          "AP Users",
+          "BILL Essentials ($49)",
+          "BILL Team ($65)",
+          "BILL Corporate ($89)",
+          "Tipalti Starter / $249*",
+          "Dokka Ann / Mo*",
+          "Routable Growth*",
+          "Melio Unlimited*"
+        ],
+        "rows": [
+          [
+            "1",
+            "$49 ($588/yr)",
+            "$65 ($780/yr)",
+            "$89 ($1,068/yr)",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250",
+            "$80"
+          ],
+          [
+            "3",
+            "$147 ($1,764/yr)",
+            "$195 ($2,340/yr)",
+            "$267 ($3,204/yr)",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250",
+            "$80"
+          ],
+          [
+            "5",
+            "$245 ($2,940/yr)",
+            "$325 ($3,900/yr)",
+            "$445 ($5,340/yr)",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250",
+            "$80"
+          ],
+          [
+            "10",
+            "$490 ($5,880/yr)",
+            "$650 ($7,800/yr)",
+            "$890 ($10,680/yr)",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250",
+            "$80"
+          ],
+          [
+            "15",
+            "$735 ($8,820/yr)",
+            "$975 ($11,700/yr)",
+            "$1,335 ($16,020/yr)",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250",
+            "$80"
+          ],
+          [
+            "30",
+            "$1,470 ($17,640/yr)",
+            "$1,950 ($23,400/yr)",
+            "$2,670 ($32,040/yr)",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250",
+            "$80"
+          ],
+          [
+            "60",
+            "$2,940 ($35,280/yr)",
+            "$3,900 ($46,800/yr)",
+            "$5,340 ($64,080/yr)",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250",
+            "$80"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Invoice Volume Ladders: 50 to 5,000 Invoices per Month",
+      "paragraphs": [
+        "Evaluating OCR APIs and flat-tier AP tools requires switching from a headcount axis to a monthly invoice-volume axis. Table 3 models 50, 250, 1,000, and 5,000 invoices per month using a transparent 1-page-per-invoice baseline so Nanonets' published $0.02–$0.30/page band and Veryfi's $0.08/receipt minimum compare directly against flat subscriptions.",
+        "Two crossovers stand out immediately for OCR buyers. First, Veryfi's $500/mo minimum equals 6,250 receipts/pages per month at $0.08 ($500 ÷ $0.08 = 6,250). Below 6,250 documents, every month carries unused minimum capacity, driving effective cost up sharply: $10.00/invoice at 50 invoices, $2.00/invoice at 250, $0.50/invoice at 1,000, and $0.10/invoice at 5,000. Second, comparing Nanonets at the $0.10/page baseline against Veryfi's $500 floor produces an exact tie at 5,000 single-page invoices ($500 each); above 5,000 pages, Veryfi's $0.08 unit rate beats Nanonets $0.10 ($800 vs $1,000 at 10,000 pages). If your documents trigger Nanonets' top $0.30/page rate, Veryfi's $500 minimum becomes cheaper starting at just 1,667 pages per month.",
+        "Also factor in Nanonets' $50 free starter credits during pilot testing: those credits cover 2,500 pages at $0.02/page, 500 pages at $0.10/page, or 166 full pages at $0.30/page—ideal for testing accuracy on real supplier PDFs before committing to a $500/mo minimum elsewhere."
+      ],
+      "table": {
+        "headers": [
+          "Invoices / Mo (1 pg ea.)",
+          "Nanonets $0.02",
+          "Nanonets $0.10",
+          "Nanonets $0.30",
+          "Veryfi ($500 min)",
+          "Hubdoc",
+          "Plooto Tiers",
+          "Melio Paid Tiers",
+          "Tipalti Tiers",
+          "Dokka Ann / Mo",
+          "Routable Growth"
+        ],
+        "rows": [
+          [
+            "50",
+            "$1",
+            "$5",
+            "$15",
+            "$500",
+            "$12",
+            "$9 / $32 / $99",
+            "$25 / $55 / $80",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250"
+          ],
+          [
+            "250",
+            "$5",
+            "$25",
+            "$75",
+            "$500",
+            "$12",
+            "$9 / $32 / $99",
+            "$25 / $55 / $80",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250"
+          ],
+          [
+            "1,000",
+            "$20",
+            "$100",
+            "$300",
+            "$500",
+            "$12",
+            "$9 / $32 / $99",
+            "$25 / $55 / $80",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250"
+          ],
+          [
+            "5,000",
+            "$100",
+            "$500",
+            "$1,500",
+            "$500",
+            "$12",
+            "$9 / $32 / $99",
+            "$25 / $55 / $80",
+            "$99 / $249",
+            "$400 / $800",
+            "$1,250"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Effective Cost per Invoice & Multi-Page OCR Sensitivity",
+      "paragraphs": [
+        "Headline per-page rates hide how quickly multi-page vendor invoices multiply OCR charges. Freight bills, construction draw requests, legal invoices, and itemized distributor statements routinely arrive as 2- to 5-page PDFs. On a flat subscription like Dokka Annual ($400/mo) or Tipalti Starter ($99/mo), extra pages inside an invoice typically do not double the base fee (confirm document-limit clauses in writing). On per-page OCR pricing, doubling or tripling page count immediately multiplies unit cost by 2× or 3×.",
+        "Table 4 translates every flat tier and OCR model into effective software cost per invoice across 50, 250, 1,000, and 5,000 monthly invoices—and adds 2-page and 3-page sensitivity rows for Nanonets at the $0.10/page baseline so finance teams can spot budget creep immediately."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Scenario",
+          "At 50 Inv/mo",
+          "At 250 Inv/mo",
+          "At 1,000 Inv/mo",
+          "At 5,000 Inv/mo",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Hubdoc Standard ($12/mo)",
+            "$0.24",
+            "$0.05",
+            "$0.01",
+            "$0.002",
+            "Flat $12/mo; receipt fetching only"
+          ],
+          [
+            "Plooto Starter ($9/mo)",
+            "$0.18",
+            "$0.04",
+            "$0.009",
+            "$0.002",
+            "Flat $9/mo; verify payment rail fees"
+          ],
+          [
+            "Melio Core ($25/mo)",
+            "$0.50",
+            "$0.10",
+            "$0.03",
+            "$0.005",
+            "Flat $25/mo; verify ACH/card rules"
+          ],
+          [
+            "Melio Unlimited ($80/mo)",
+            "$1.60",
+            "$0.32",
+            "$0.08",
+            "$0.02",
+            "Flat $80/mo; strong SMB bill-pay floor"
+          ],
+          [
+            "Tipalti Starter ($99/mo)",
+            "$1.98",
+            "$0.40",
+            "$0.10",
+            "$0.02",
+            "Unlimited users; starting tier"
+          ],
+          [
+            "Tipalti $249 Tier ($249/mo)",
+            "$4.98",
+            "$1.00",
+            "$0.25",
+            "$0.05",
+            "Unlimited users; expanded starting band"
+          ],
+          [
+            "Dokka Annual ($400/mo)",
+            "$8.00",
+            "$1.60",
+            "$0.40",
+            "$0.08",
+            "50% off $800/mo monthly list"
+          ],
+          [
+            "Dokka Monthly List ($800/mo)",
+            "$16.00",
+            "$3.20",
+            "$0.80",
+            "$0.16",
+            "No annual lock-in; $4,800/yr higher"
+          ],
+          [
+            "Routable Growth ($1,250/mo)",
+            "$25.00",
+            "$5.00",
+            "$1.25",
+            "$0.25",
+            "High-volume payout automation tier"
+          ],
+          [
+            "Veryfi OCR API ($500 min, $0.08)",
+            "$10.00",
+            "$2.00",
+            "$0.50",
+            "$0.10",
+            "Minimum covers 6,250 docs/mo at $0.08"
+          ],
+          [
+            "Nanonets ($0.10/page, 1 pg/inv)",
+            "$0.10",
+            "$0.10",
+            "$0.10",
+            "$0.10",
+            "500 free pages via $50 starter credit"
+          ],
+          [
+            "Nanonets ($0.10/page, 2 pgs/inv)",
+            "$0.20",
+            "$0.20",
+            "$0.20",
+            "$0.20",
+            "Multi-page PDFs double OCR spend"
+          ],
+          [
+            "Nanonets ($0.10/page, 3 pgs/inv)",
+            "$0.30",
+            "$0.30",
+            "$0.30",
+            "$0.30",
+            "3-page PDFs triple OCR spend"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Three Worked Numerical Cases (Small, Mid-Market & High-Volume AP)",
+      "paragraphs": [
+        "Worked Case 1 — Small Business Team (5 AP Seats, 50 Invoices/Month, 1 Page Each): A small firm with an owner, bookkeeper, and three approvers handles 50 single-page supplier bills per month. Melio Go ($0/mo) looks free on paper, but its verified free allowance covers only 1 user and 5 free ACH transfers—insufficient for a 5-seat approval team. Realistic options span Nanonets OCR alone at $5/mo ($60/yr, fully covered in Month 1 by $50 starter credits, though without payout rails), Plooto Starter at $9/mo ($108/yr; $0.18/inv), Hubdoc at $12/mo ($144/yr; capture only), Melio Core at $25/mo ($300/yr; $0.50/inv), Melio Boost at $55/mo ($660/yr; $1.10/inv), Melio Unlimited at $80/mo ($960/yr; $1.60/inv), and Tipalti Starter at $99/mo ($1,188/yr; $1.98/inv, unlimited users). Moving to seat-based BILL at 5 users jumps to $245/mo on Essentials ($2,940/yr), $325/mo on Team ($3,900/yr), or $445/mo on Corporate ($5,340/yr). Meanwhile Dokka Annual ($400/mo; $4,800/yr) and Veryfi ($500/mo minimum; $6,000/yr, $10.00/inv effective) sit far above small-team unit economics at only 50 invoices/mo.",
+        "Worked Case 2 — Growing AP Department (15 AP Seats, 250 Invoices/Month + 3-Page PDF Test): At 15 approvers and 250 invoices/month, seat inflation changes the ranking completely. Pairing Melio Unlimited ($80/mo) with Hubdoc ($12/mo) totals $92/mo ($1,104/yr; $0.37/inv) for capture plus bill pay. Tipalti Starter costs $99/mo ($1,188/yr; $0.40/inv) and its $249/mo tier totals $2,988/yr ($1.00/inv). Dokka Annual hits $400/mo ($4,800/yr; $1.60/inv)—saving exactly $4,800/yr (50%) versus Dokka's $800/mo monthly list ($9,600/yr). Veryfi sits at its $500/mo floor ($6,000/yr; $2.00/inv). By contrast, 15 seats on BILL cost $735/mo on Essentials ($8,820/yr; $2.94/inv), $975/mo on Team ($11,700/yr; $3.90/inv), and $1,335/mo on Corporate ($16,020/yr; $5.34/inv)—already exceeding Routable Growth ($1,250/mo; $15,000/yr). Now test 3-page PDFs (750 pages/mo) on Nanonets: $0.02/page equals $15/mo ($180/yr), $0.10/page equals $75/mo ($900/yr), and $0.30/page equals $225/mo ($2,700/yr)—illustrating why page count must be measured before picking an OCR tier.",
+        "Worked Case 3 — High-Volume AP Ops (30 Seats / 1,000 Invoices vs 60 Seats / 5,000 Invoices): At 30 seats and 1,000 single-page invoices/month, Tipalti Starter ($99/mo; $1,188/yr) and Tipalti $249 ($2,988/yr) lead on base flat subscription, followed by a hybrid stack combining Dokka Annual ($400/mo) with Melio Unlimited ($80/mo) at $480/mo ($5,760/yr). Veryfi sits at $500/mo ($6,000/yr; $0.50/inv), while Nanonets ($0.10 baseline) costs $100/mo for 1-page PDFs or $200/mo for 2-page PDFs. Routable Growth costs $1,250/mo ($15,000/yr; $1.25/inv). BILL at 30 users reaches $1,470/mo Essentials ($17,640/yr), $1,950/mo Team ($23,400/yr), and $2,670/mo Corporate ($32,040/yr)—a $14,652/yr gap between BILL Essentials and Tipalti $249, and a $17,040/yr gap between BILL Corporate and Routable Growth. Double that team to 60 seats and 5,000 invoices/month: Veryfi ($500/mo, $0.10/inv) and Nanonets $0.10 1-page ($500/mo) tie, while 2-page Nanonets doubles to $1,000/mo ($12,000/yr). BILL leaps to $2,940/mo Essentials ($35,280/yr), $3,900/mo Team ($46,800/yr), and $5,340/mo Corporate ($64,080/yr)—opening a $32,292/yr gap over Tipalti $249 and a $49,080/yr gap over Routable Growth before transaction fees.",
+        "Operational Trade-Off on Hybrid Two-Vendor Stacks: Combining a capture/coding tool such as Dokka Annual ($400/mo) or Hubdoc ($12/mo) with a separate bill-pay platform such as Melio Unlimited ($80/mo) can cut software subscriptions sharply versus high-seat all-in-one suites. However, finance teams must budget the non-software effort too: managing two separate logins, keeping vendor master records consistent across systems, maintaining two sets of ERP sync rules, and handling exceptions when an approved PDF fails to match a scheduled payout. Before choosing a hybrid pair solely to save subscription dollars, verify whether the annual license gap exceeds the staff hours spent reconciling between the two tools each month."
+      ],
+      "bullets": [
+        "Dokka billing discipline: choosing annual ($400/mo) over monthly list ($800/mo) cuts base cost in half, saving $400/mo or $4,800/yr.",
+        "Approver seat check: if most of your 30 or 60 employees only approve invoices occasionally, confirm whether read/approve roles require paid seats before sizing BILL.",
+        "Remember what these cases exclude: per-payment ACH, check, card-funding, international wire, and FX conversion fees can swing total cost by thousands per year at 1,000–5,000 invoices/mo."
+      ]
+    },
+    {
+      "heading": "6. FX, Check, ACH, Card & ERP Add-On Verification Checklist",
+      "paragraphs": [
+        "At 500 to 5,000 vendor payments a month, variable payment-rail charges quickly rival or overtake base subscription fees. Because the verified 2026 rate cards do not publish uniform dollar amounts for checks, expedited ACH, domestic/international wires, card-funded bill pay, FX spreads, or premium ERP modules (aside from Melio Go's 5 free ACH transfers), Table 5 acts as a mandatory written RFP checklist. Do not sign an AP contract until every row has an explicit number or written exclusion.",
+        "How to Run a Clean Apples-to-Apples Quote Request: Send every finalist the exact same one-page operating profile covering four real numbers from your prior 90 days—active AP preparers versus occasional approvers, monthly invoice count plus average page count per PDF, percentage split across domestic ACH, paper checks, card funding, and international wires, and your accounting package plus legal-entity count. Ask vendors to return a single annualized table separating base license fees, setup or implementation charges, transaction-rail fees, and FX spreads. Comparing completed quote sheets removes marketing headlines and exposes which platform is actually cheapest for your payment mix rather than merely cheapest on a pricing page."
+      ],
+      "table": {
+        "headers": [
+          "Hidden Fee / Contract Item",
+          "Where It Appears",
+          "Budget Risk If Left Unquoted",
+          "Exact Written Question for Vendor",
+          "Verified Public Rate Status"
+        ],
+        "rows": [
+          [
+            "Standard & expedited ACH fees",
+            "Domestic bank-to-bank payouts",
+            "At 1,000–5,000 payments/mo, even small per-ACH fees multiply rapidly.",
+            "How many ACH transfers are free per month, and what is the unit fee for standard vs same-day ACH?",
+            "Only Melio Go (5 free ACH) verified; quote all others."
+          ],
+          [
+            "Paper check printing & mailing",
+            "Legacy vendor payouts without bank info",
+            "Vendors refusing ACH generate recurring mail, check-stock, and stop-payment charges.",
+            "What is the fee per printed check, expedited delivery, and void/stop-payment request?",
+            "Not published in verified base card."
+          ],
+          [
+            "Credit-card bill-pay funding fee",
+            "Paying non-card vendors by corporate card",
+            "Percentage-based processing fees easily dwarf monthly AP SaaS fees on large invoices.",
+            "What exact percentage applies when funding ACH/check vendor bills via credit card?",
+            "Verify live vendor fee schedule."
+          ],
+          [
+            "Foreign-exchange (FX) spread & cross-border wires",
+            "International contractors and overseas suppliers",
+            "FX markups and SWIFT/intermediary wire fees silently add significant percentage drag.",
+            "Quote the FX spread above mid-market rate, local-rail fee, and SWIFT wire fee per corridor.",
+            "Not published in flat starter tiers."
+          ],
+          [
+            "ERP two-way sync & multi-entity charges",
+            "NetSuite, Sage, QuickBooks, Xero, multi-subsidiary setups",
+            "Connector modules or extra legal entities often trigger tier upgrades or add-on fees.",
+            "Is two-way ERP sync included for our accounting package and total entity count?",
+            "Tier-gated; verify exact bundle."
+          ],
+          [
+            "OCR page vs invoice definition & overage rate",
+            "Usage-based OCR & AI coding tools",
+            "Multi-page PDFs, attachments, or blank cover pages can double billed volume.",
+            "Do blank pages, remittance slips, and multi-page statements count individually toward quota?",
+            "Nanonets bills per page; Veryfi per receipt/doc."
+          ],
+          [
+            "Minimum commitment & rollover rules",
+            "Annual plans & minimum-spend OCR APIs",
+            "Unused monthly minimums (e.g. Veryfi $500/mo) expire if invoice volume dips seasonally.",
+            "Do unused minimum credits roll over monthly, and what notice period prevents auto-renewal?",
+            "Confirm $500/mo rollover policy in writing."
+          ],
+          [
+            "Tax-form collection & vendor onboarding fees",
+            "1099 / W-9 / W-8BEN & e-filing workflows",
+            "Year-end filings or TIN matching may carry separate per-form charges.",
+            "Are W-9/W-8 collection, TIN matching, and annual 1099 e-filing included or billed extra?",
+            "Verify before year-end close."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Verified Open-Source Invoicing, Accounting & Document Tools",
+      "paragraphs": [
+        "Teams with engineering capacity often ask whether open-source repositories can replace commercial AP suites. The seven verified repositories below solve adjacent pieces of finance operations—customer billing, accounting ledgers, document archiving, and raw PDF field extraction—rather than turnkey US/global vendor payout networks. Pair them realistically: Paperless-ngx or invoice2data can organize and parse supplier PDFs internally, while a regulated banking/payout provider still moves funds.",
+        "Pay close attention to software licenses before embedding or reselling any tool. Apache-2.0 and MIT projects impose minimal downstream obligations; GPL-3.0 and AGPL-3.0 carry copyleft rules (with AGPL-3.0 extending to network-accessible modified deployments); LGPL applies to linked libraries; and Elastic-2.0 (Invoice Ninja) is source-available rather than OSI-approved open source, restricting competing hosted SaaS offerings."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Primary Function",
+          "License",
+          "GitHub Stars",
+          "Overlap with Commercial AP",
+          "Key Trade-Offs"
+        ],
+        "rows": [
+          [
+            "Paperless-ngx",
+            "Scan, index, and archive business documents",
+            "GPL-3.0",
+            "49,657",
+            "Document archive & search — no payment rails or ERP posting",
+            "Strong internal archive; requires server upkeep, storage backups, and manual AP workflow glue."
+          ],
+          [
+            "Lago",
+            "Usage metering, pricing, billing & invoicing (AR)",
+            "AGPL-3.0",
+            "11,026",
+            "Accounts receivable / revenue billing — opposite side of ledger from AP",
+            "Strong for AI/SaaS usage billing; not a vendor bill-pay automation suite."
+          ],
+          [
+            "Invoice Ninja",
+            "Invoicing, quotes, projects & time tracking",
+            "Elastic-2.0",
+            "10,786",
+            "Mostly AR invoicing; source-available rather than pure OSS",
+            "Broad SMB invoicing features; Elastic-2.0 restricts offering it as a hosted service to others."
+          ],
+          [
+            "Kill Bill",
+            "Open-source subscription billing & payments",
+            "Apache-2.0",
+            "5,916",
+            "Subscription AR billing — not supplier AP approvals",
+            "Permissive license; steep engineering setup meant for software/subscription teams."
+          ],
+          [
+            "Bigcapital",
+            "Self-hosted financial accounting ledger",
+            "AGPL-3.0",
+            "4,352",
+            "Core accounting ledger alternative; lacks global AP payout network",
+            "Independent reporting stack; evaluate tax localization and AGPL-3.0 obligations."
+          ],
+          [
+            "invoice2data",
+            "Structured data extraction from PDF invoices",
+            "MIT",
+            "2,272",
+            "Lightweight template-based alternative to paid OCR APIs",
+            "Permissive MIT license; custom templates break when vendor layouts change."
+          ],
+          [
+            "Mayan EDMS",
+            "Document management & archival workflows",
+            "Apache-2.0",
+            "855",
+            "Enterprise document vault — no bank payout execution",
+            "Permissive license; higher configuration overhead than hosted AP tools."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Practical Selection Playbook by Volume and Team Structure",
+      "paragraphs": [
+        "Match your shortlist to the bottleneck driving cost—approver seats, invoice/page count, cross-border payouts, or OCR customization—before booking demos."
+      ],
+      "bullets": [
+        "Solo operator or 1-user business (≤50 bills/mo): Melio Go ($0/mo, 1 user, 5 free ACH) or Hubdoc ($12/mo) for document capture cover basics at minimal recurring cost.",
+        "Small team of 3–10 users (50–250 bills/mo): Compare Plooto ($9/$32/$99/mo), Melio Core/Boost/Unlimited ($25/$55/$80/mo), and Tipalti Starter ($99/mo, unlimited users) against BILL Essentials ($147–$490/mo) once payment-rail quotes are added.",
+        "Approver-heavy mid-market team (15–30 users, 250–1,000 bills/mo): Flat or unlimited-user tools (Tipalti $99/$249, Dokka Annual $400, hybrid Dokka + Melio Unlimited $480) create dramatic subscription gaps versus 15–30 BILL seats ($735–$2,670/mo). Always verify whether approvers require paid seats.",
+        "Custom-built finance pipelines needing OCR only: Start on Nanonets pay-as-you-go using $50 free starter credits (166–2,500 test pages). Re-benchmark Veryfi ($500/mo min, $0.08/receipt) once single-page volume approaches 5,000/mo (vs Nanonets $0.10) or 1,667/mo (vs Nanonets $0.30).",
+        "High-volume AP payouts (1,000–5,000+ bills/mo): Put Routable Growth ($1,250/mo) head-to-head against Tipalti and BILL on written ACH/check/wire/FX unit fees, because payment rails—not subscription rates—dominate total spend at scale.",
+        "Annual commitment negotiation: Whenever considering Dokka, lock the annual rate only after a successful pilot—annual billing ($400/mo) saves $4,800/yr compared to the $800/mo monthly list price."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many users does BILL cost more than Tipalti's $99 or $249 starting tiers?",
+      "a": "On BILL Essentials ($49/user/mo), 3 users ($147/mo) exceed Tipalti $99/mo and 6 users ($294/mo) exceed Tipalti $249/mo. On BILL Corporate ($89/user/mo), 2 users ($178/mo) exceed Tipalti $99/mo and 3 users ($267/mo) exceed Tipalti $249/mo. Remember to compare payment-rail and FX schedules alongside base tiers."
+    },
+    {
+      "q": "How does Nanonets' $50 free starter credit compare with Veryfi's $500/mo minimum?",
+      "a": "Nanonets lets teams test pay-as-you-go OCR without a monthly floor: $50 in free starter credits covers 2,500 pages at $0.02/page, 500 pages at $0.10/page, or 166 full pages at $0.30/page. Veryfi starts at $0.08/receipt but enforces a $500/mo platform minimum, meaning you pay $500 even if you process only 50 or 250 receipts."
+    },
+    {
+      "q": "At what monthly volume does Veryfi become cheaper than Nanonets?",
+      "a": "Assuming 1 page per invoice, Veryfi's $500/mo minimum ties Nanonets at the $0.10/page baseline at exactly 5,000 invoices ($500 each) and pulls ahead above 5,000 ($800 vs $1,000 at 10,000 invoices). Against Nanonets' upper $0.30/page rate, Veryfi's $500 minimum becomes cheaper starting at 1,667 pages per month."
+    },
+    {
+      "q": "Is Melio Go really $0/mo for a growing accounts payable team?",
+      "a": "No—Melio Go is verified at $0/mo for 1 user with 5 free ACH transfers. Teams needing multiple approvers or higher volume should budget Core ($25/mo), Boost ($55/mo), or Unlimited ($80/mo), plus verify exact payment-rail fees for checks, cards, and extra transfers."
+    },
+    {
+      "q": "How much does annual billing save on Dokka?",
+      "a": "Dokka's verified public pricing lists $400/mo billed annually ($4,800/yr) compared with an $800/mo monthly list rate ($9,600/yr). Committing annually cuts the published subscription fee in half, saving $400/mo or $4,800 per year."
+    },
+    {
+      "q": "Can Hubdoc ($12/mo) replace BILL, Melio, or Tipalti?",
+      "a": "No. Hubdoc ($12 USD/mo after a 30-day free trial) focuses on fetching and capturing receipts and supplier bills for accounting workflows. It does not replace full approval routing or domestic/global vendor payment execution—many small teams pair Hubdoc with a separate bill-pay tool such as Melio."
+    },
+    {
+      "q": "Why do multi-page invoices matter so much when budgeting OCR APIs?",
+      "a": "Because per-page OCR pricing scales linearly with total pages rather than invoice count. For example, 250 three-page invoices create 750 billed pages—costing $15/mo at $0.02/page, $75/mo at $0.10/page, or $225/mo at $0.30/page. Always sample real vendor PDF page counts before selecting an OCR provider."
+    },
+    {
+      "q": "Why aren't exact dollar amounts listed for check, wire, or FX fees in this guide?",
+      "a": "Aside from Melio Go's verified 5 free ACH transfers, vendors do not publish standardized flat check, wire, card-funding, and FX fees inside the verified 2026 base rate cards. Including guessed figures would distort budgets; Section 6 lists every exact fee question to confirm in writing before signing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "BILL Official Pricing",
+      "url": "https://www.bill.com/pricing"
+    },
+    {
+      "label": "Tipalti Official Pricing",
+      "url": "https://tipalti.com/pricing/"
+    },
+    {
+      "label": "Melio Official Pricing",
+      "url": "https://meliopayments.com/pricing"
+    },
+    {
+      "label": "Routable Official Pricing",
+      "url": "https://routable.com/pricing/"
+    },
+    {
+      "label": "Plooto Official Pricing",
+      "url": "https://www.plooto.com/pricing"
+    },
+    {
+      "label": "Dokka Official Pricing",
+      "url": "https://dokka.com/pricing/"
+    },
+    {
+      "label": "Hubdoc Official Pricing",
+      "url": "https://www.hubdoc.com/pricing"
+    },
+    {
+      "label": "Veryfi Official Pricing",
+      "url": "https://www.veryfi.com/pricing/"
+    },
+    {
+      "label": "Nanonets Official Pricing",
+      "url": "https://nanonets.com/pricing"
+    },
+    {
+      "label": "Invoice Ninja (GitHub, Elastic-2.0)",
+      "url": "https://github.com/invoiceninja/invoiceninja"
+    },
+    {
+      "label": "Bigcapital (GitHub, AGPL-3.0)",
+      "url": "https://github.com/bigcapitalhq/bigcapital"
+    },
+    {
+      "label": "Lago (GitHub, AGPL-3.0)",
+      "url": "https://github.com/getlago/lago"
+    },
+    {
+      "label": "Kill Bill (GitHub, Apache-2.0)",
+      "url": "https://github.com/killbill/killbill"
+    },
+    {
+      "label": "Paperless-ngx (GitHub, GPL-3.0)",
+      "url": "https://github.com/paperless-ngx/paperless-ngx"
+    },
+    {
+      "label": "invoice2data (GitHub, MIT)",
+      "url": "https://github.com/invoice-x/invoice2data"
+    },
+    {
+      "label": "Mayan EDMS (GitHub, Apache-2.0)",
+      "url": "https://github.com/mayan-edms/Mayan-EDMS"
+    }
+  ]
+}

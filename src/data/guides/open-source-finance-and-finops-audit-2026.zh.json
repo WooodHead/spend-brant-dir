@@ -1,0 +1,262 @@
+{
+  "slug": "open-source-finance-and-finops-audit-2026",
+  "title": "2026 开源自托管开票、财务与云成本软件许可审查",
+  "subtitle": "逐项核验 19 个已核实开源与源码可见的财务、开票、IT 资产及云 FinOps 仓库，含 SPDX 许可义务对比、自托管规划成本估算与迁移清单。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为公开软件信息整理与对比参考，不构成软件许可法律意见，也不构成财务、银行、税务、会计、审计或法律意见。文中 GitHub 星标数与 SPDX 许可标识取自核验时的仓库快照，后续可能随上游调整。文中自托管服务器、备份、安全与维护人工费用均明确标注为示例性规划估算，并非任何厂商正式报价。如计划修改代码、打包分发或对外提供托管收费服务，请事先咨询专业法律顾问。",
+  "sections": [
+    {
+      "heading": "核心结论：免软件席位费不等于零运营成本",
+      "paragraphs": [
+        "开源财务、开票、资产管理和云成本工具省去了按人头收费的商业订阅账单，对拥有工程团队、看重数据自主存放或希望压低长期费用的企业很有吸引力。但自托管同样带来两笔商业定价页上看不到的义务：修改代码或对外提供在线服务时的许可合规要求，以及服务器维护、加密备份、安全补丁、证书更新与税务规则调整的长期工程投入。",
+        "本报告完整审查 19 个已核验仓库，逐字保留确切仓库名、所属分类、SPDX 许可标识、GitHub 星标数与官方仓库地址。这 19 个仓库累计拥有 379,143 个星标，排在前五位的是 apache/superset（76,116）、odoo/odoo（56,670）、metabase/metabase（51,106）、paperless-ngx/paperless-ngx（49,657）与 actualbudget/actual（31,035）。更需要留意的是许可结构：19 个仓库中有 11 个带有强或弱著佐权或源码可见限制（7 个 AGPL-3.0、2 个 GPL-3.0、1 个 LGPL-3.0 与 1 个 Elastic-2.0），仅 8 个采用宽松的 MIT 或 Apache-2.0 许可。",
+        "开工部署前还有两个非常关键的核实发现。第一，不是所有财务仓库都适合公司多主体做账：actual（31,035 星）和 firefly-iii（25,575 星）在项目介绍中都明确写明是个人理财工具，不能直接替代 bigcapital、odoo 或 dolibarr 等企业级账务或 ERP 系统。第二，仓库维护渠道与许可文本同样重要：Mayan-EDMS 在简介中明确标注为镜像仓库且不开放合并请求和问题反馈，团队在选用前必须先核实真实上游地址与安全响应机制。"
+      ],
+      "bullets": [
+        "19 个仓库许可分布：Apache-2.0（6 个）、AGPL-3.0（7 个）、GPL-3.0（2 个）、MIT（2 个）、LGPL-3.0（1 个），以及源码可见但非 OSI 认证开源的 Elastic-2.0（1 个）。",
+        "所属分类分布：应付自动化 ap-automation（7 个）、SaaS 与云成本 saas-spend（7 个）、费用与记账 spend-expense（3 个）、采购订单 procurement-po（2 个）。",
+        "高星标宽松许可项目（MIT / Apache-2.0）：superset（76,116）、actual（31,035）、infracost（12,658）、opencost（6,868）、killbill（5,916）。",
+        "高星标著佐权许可项目：odoo（56,670，LGPL-3.0）、metabase（51,106，AGPL-3.0）、paperless-ngx（49,657，GPL-3.0）、firefly-iii（25,575，AGPL-3.0）、snipe-it（15,426，AGPL-3.0）。",
+        "成本现实提醒：按照示例性规划估算，一台基础自托管云主机加备份与监控每月直接支出往往要 $25–$95，再算入内部运维工时后，对于低价商业工具（如 Vantage Pro $30/月、Hubdoc $12/月、Plooto 入门 $9/月），小团队直接付费反而更省总成本。"
+      ]
+    },
+    {
+      "heading": "完整逐项审查表：全部 19 个已核验仓库清单",
+      "paragraphs": [
+        "下面这张总表逐字列出全部 19 个已核验仓库，按核验时的 GitHub 星标数从高到低排列，方便一眼看清社区关注度分布。表格中的仓库名、分类、SPDX 许可、星标数和官方仓库地址均与核验记录完全一致，未做任何删改。",
+        "阅读时请记住：GitHub 星标仅代表项目知名度，并不代表会计准则准确度、漏洞修复速度或企业级支持保障。一个由专职商业团队持续更新、星标数 4,000 多的企业会计工具，在实际业务中往往比星标数 25,000 多的个人理财应用更契合公司内控需求。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "所属分类",
+          "SPDX 许可",
+          "GitHub 星标",
+          "官方仓库地址",
+          "已核验用途说明"
+        ],
+        "rows": [
+          ["superset", "saas-spend", "Apache-2.0", "76,116", "https://github.com/apache/superset", "数据可视化与探索分析平台"],
+          ["odoo", "procurement-po", "LGPL-3.0", "56,670", "https://github.com/odoo/odoo", "综合开源企业应用与 ERP 套件"],
+          ["metabase", "saas-spend", "AGPL-3.0", "51,106", "https://github.com/metabase/metabase", "商业智能与嵌入式报表分析"],
+          ["paperless-ngx", "ap-automation", "GPL-3.0", "49,657", "https://github.com/paperless-ngx/paperless-ngx", "文档扫描、索引与归档管理系统"],
+          ["actual", "spend-expense", "MIT", "31,035", "https://github.com/actualbudget/actual", "本地优先的个人理财应用"],
+          ["firefly-iii", "spend-expense", "AGPL-3.0", "25,575", "https://github.com/firefly-iii/firefly-iii", "个人财务记账管理工具"],
+          ["snipe-it", "saas-spend", "AGPL-3.0", "15,426", "https://github.com/grokability/snipe-it", "IT 资产与软件许可管理系统"],
+          ["infracost", "saas-spend", "Apache-2.0", "12,658", "https://github.com/infracost/infracost", "面向工程师与 CI/CD 的云成本分析"],
+          ["lago", "ap-automation", "AGPL-3.0", "11,026", "https://github.com/getlago/lago", "实时计量、定价、计费与开票平台"],
+          ["invoiceninja", "ap-automation", "Elastic-2.0", "10,786", "https://github.com/invoiceninja/invoiceninja", "源码可见的 Laravel 开票、报价与工时应用"],
+          ["dolibarr", "procurement-po", "GPL-3.0", "8,011", "https://github.com/Dolibarr/dolibarr", "覆盖客户、供应商与发票的轻量 ERP/CRM"],
+          ["opencost", "saas-spend", "Apache-2.0", "6,868", "https://github.com/opencost/opencost", "Kubernetes 负载与云成本监控工具"],
+          ["killbill", "ap-automation", "Apache-2.0", "5,916", "https://github.com/killbill/killbill", "订阅计费与支付管理平台"],
+          ["kimai", "spend-expense", "AGPL-3.0", "5,230", "https://github.com/kimai/kimai", "面向企业与自由职业者的工时记录工具"],
+          ["bigcapital", "ap-automation", "AGPL-3.0", "4,352", "https://github.com/bigcapitalhq/bigcapital", "面向企业的独立财务会计系统"],
+          ["shelf.nu", "saas-spend", "AGPL-3.0", "3,076", "https://github.com/Shelf-nu/shelf.nu", "IT 资产、设备登记与预约管理系统"],
+          ["openmeter", "saas-spend", "Apache-2.0", "2,508", "https://github.com/openmeterio/openmeter", "面向 AI、API 与开发运维的用量计量计费"],
+          ["invoice2data", "ap-automation", "MIT", "2,272", "https://github.com/invoice-x/invoice2data", "从 PDF 发票中提取结构化字段"],
+          ["Mayan-EDMS", "ap-automation", "Apache-2.0", "855", "https://github.com/mayan-edms/Mayan-EDMS", "文档管理系统镜像仓库（镜像无 PR 与 Issues）"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可义务对比矩阵：6 类许可条款差异",
+      "paragraphs": [
+        "团队在选用开源项目时最常犯的错，是把「能在代码平台免费下载」等同于「可以随意修改并闭源收费」。如果公司仅在内部服务器原样自用，本审查覆盖的全部 6 类许可通常都允许免费运行；但只要工程师修改了源码、把它集成进自研商业产品，或面向外部付费客户通过网络开放访问，不同许可之间的义务差异就会急剧放大。",
+        "尤其需要注意 invoiceninja 使用的 Elastic-2.0：它属于「源码可见」许可，并不属于 OSI 认证的开源许可。企业通常可以查看源码并在内部部署自用，但它限制将软件作为托管服务对外转售给第三方形成直接竞争。需要再次强调：下表仅为高层次信息整理，不构成软件许可法律意见，正式商用或修改前请法务结合具体提交版本的完整许可原文复核。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可",
+          "本审查涉及仓库",
+          "公司内部自用",
+          "内部修改不对外公开",
+          "修改后作为在线 SaaS 提供",
+          "关键法律与实务注意点"
+        ],
+        "rows": [
+          ["MIT", "actual、invoice2data（2 个）", "允许", "允许", "保留声明后允许", "须保留版权与许可声明，不含明确专利授权"],
+          ["Apache-2.0", "superset、infracost、opencost、killbill、openmeter、Mayan-EDMS（6 个）", "允许", "允许", "保留声明后允许", "包含明确专利授权，并须保留 NOTICE 说明文件"],
+          ["LGPL-3.0", "odoo（1 个）", "允许", "内部使用通常允许", "通常须公开被修改的 LGPL 模块源码", "区分开源核心模块与商业闭源扩展模块的边界"],
+          ["GPL-3.0", "paperless-ngx、dolibarr（2 个）", "允许", "未分发时通常允许", "打包分发触发源码公开（在线服务须法务评估）", "向客户交付修改后的安装包或设备须提供对应源码"],
+          ["AGPL-3.0", "metabase、firefly-iii、snipe-it、lago、kimai、bigcapital、shelf.nu（7 个）", "允许", "仅限内部自用（须核实外部访客边界）", "通过网络向外部提供修改版本触发公开源码义务", "嵌入面向客户的商业产品或白标平台时风险最高"],
+          ["Elastic-2.0", "invoiceninja（1 个）", "允许（须遵守条款）", "须核对完整许可原文", "禁止以竞争性托管服务形式向第三方转售", "属源码可见许可，非 OSI 开源，留意商标与托管限制"]
+        ]
+      },
+      "bullets": [
+        "如果打算将某组件直接嵌入自研商业软件对外销售，优先选用 MIT 和 Apache-2.0 项目（actual、invoice2data、superset、infracost、opencost、killbill、openmeter，以及确认上游后的 Mayan-EDMS），避免传染性义务。",
+        "仅限公司内部员工使用的后台系统，自托管 snipe-it、metabase、bigcapital、kimai 等 AGPL-3.0 工具非常常见；但如果外部顾问、供应商或客户会登录经公司修改的版本，仍建议先由法务确认。",
+        "选用 invoiceninja（Elastic-2.0）前先明确边界：给自家公司开具客户账单属于常规内部使用，搭建多租户托管开票平台给他人付费使用则触及限制条款。"
+      ]
+    },
+    {
+      "heading": "按业务场景拆解：19 个仓库适合做什么、缺少什么",
+      "paragraphs": [
+        "按财务工作流归类后，开源生态的强弱分布非常明显。在商业智能报表、云成本监控、IT 资产登记、发票 PDF 归档和用量计费引擎这几块，开源仓库非常成熟；但涉及企业卡发行、银行自动划扣与跨境打款通道、各国法定税务合规与工资代缴时，仍然离不开商业软件或持牌金融机构。",
+        "启动容器部署前，请务必检查业务定位是否错配。在 spend-expense 分类中，actual（31,035 星，MIT）和 firefly-iii（25,575 星，AGPL-3.0）都是为个人记账设计的，适合自由职业者或小团队主记录现金收支，却缺少多级审批、企业卡风控与正规复式公司账套；kimai（5,230 星，AGPL-3.0）则主打工时记录与项目计费，而不是差旅报销。",
+        "在 procurement-po 分类中，odoo（56,670 星，LGPL-3.0）和 dolibarr（8,011 星，GPL-3.0）都是真正的综合企业套件，覆盖供应商、采购单、库存和开票。odoo 模块覆盖面最广，但部分高阶财务和企业版能力不在开源社区版内；dolibarr 架构更轻，适合规模较小的公司快速搭建基础 ERP 与 CRM。在 ap-automation 分类中，需要留意 Mayan-EDMS 标注为镜像且无问题反馈与合并请求，相比之下 paperless-ngx（49,657 星）社区活跃度更容易直接核查，只是要兼顾 GPL-3.0 条款。"
+      ],
+      "table": {
+        "headers": [
+          "业务场景",
+          "对应已核验仓库",
+          "最合适内部用途",
+          "相比商业 SaaS 的主要短板",
+          "已核验商业定价参考"
+        ],
+        "rows": [
+          ["个人记账与工时", "actual（MIT）、firefly-iii（AGPL-3.0）、kimai（AGPL-3.0）", "个人预算、本地私密记账、项目工时统计", "无企业卡发行、报销审批流与银行直连打款", "Zoho Expense 标准 $3/人/月；Expensify Collect $5/人/月；Ramp 免费 $0"],
+          ["ERP、供应商与采购单", "odoo（LGPL-3.0）、dolibarr（GPL-3.0）", "自建供应商名录、采购单、库存与开票", "实施较重，缺少现成外部电商采购目录", "Tradogram $79.20/月年付；ControlHub $249 促销/$549 常规；Precoro $499/月"],
+          ["企业账务与客户开票", "bigcapital（AGPL-3.0）、invoiceninja（Elastic-2.0）", "自托管复式账套、客户报价与开票", "须自行维护税率规则，银行流水连接较脆弱", "Melio Core $25/月；Plooto $9–$99/月；Tipalti $99/月起"],
+          ["用量与订阅计费", "lago（AGPL-3.0）、killbill（Apache-2.0）、openmeter（Apache-2.0）", "AI/API 用量计量、复杂订阅收费引擎", "工程投入大，支付合规仍需外部网关承接", "按业务体量定制，通常配合商业应付平台使用"],
+          ["发票归档与字段提取", "paperless-ngx（GPL-3.0）、invoice2data（MIT）、Mayan-EDMS（Apache-2.0 镜像）", "本地扫描归档、检索与模板化 PDF 解析", "版式杂乱时须手调模板，无自动付款执行", "Hubdoc $12/月；Nanonets $0.02–$0.30/页；Veryfi $0.08/张（最低 $500/月）"],
+          ["IT 资产与许可登记", "snipe-it（AGPL-3.0）、shelf.nu（AGPL-3.0）", "电脑设备发放、序列号管理与人工许可台账", "缺少自动扫描账单与单点登录发现影子软件", "Substly $105/月年付；Binadox $99/月；Setyl $300/月起"],
+          ["云 FinOps 与财务报表", "infracost（Apache-2.0）、opencost（Apache-2.0）、superset（Apache-2.0）、metabase（AGPL-3.0）", "代码变更成本预估、容器分摊、SQL 看板", "依赖规范云资源标签与数仓整理", "Vantage 免费（<= $2.5k 云支出）、Pro $30/月、Business $200/月"]
+        ]
+      }
+    },
+    {
+      "heading": "自托管成本示例：服务器、备份、安全与维护人工（规划估算）",
+      "paragraphs": [
+        "本节中所有自托管美元金额都明确属于「示例性规划估算」，绝不是已核验的厂商报价或公开费率。不同云厂商区域、预留实例折扣、出站流量、存储冗余以及各公司真实工程师薪资差异很大，做正式预算时请用自家云账单单价和内部人力时薪替换下表占位区间。",
+        "大多数企业部署会落在三种典型规模。规模 A（轻量单机）适合 5 至 25 人团队运行单个容器应用，例如 snipe-it、kimai、paperless-ngx 或 invoice2data，配定时加密异地快照。规模 B（加固中型环境）适合运行关键业务系统（如 odoo、dolibarr、bigcapital、metabase），增加托管数据库、独立测试环境、告警监控和事务邮件发信服务。规模 C（多服务高可用与 FinOps 集群）面向高频事件计量或数仓分析（如 lago、openmeter、killbill、opencost、superset），配置双机冗余、单点登录与定期补丁窗口。",
+        "几乎所有开源自托管项目最容易低估的支出，都不是那台 $40 的云主机，而是工程师的持续维护时间。哪怕每月只花 4 小时升级镜像、续签证书、排查 OCR 报错、做恢复演练和轮换密钥，按常见 $75–$150/小时综合成本估算，隐性人力开销就已经高达 $300–$600/月。如果不把人工计入总表，自托管在纸面上就会显得失真地便宜。"
+      ],
+      "table": {
+        "headers": [
+          "成本科目（示例性规划估算）",
+          "规模 A：轻量单机",
+          "规模 B：加固中型",
+          "规模 C：多服务高可用",
+          "主要用途说明"
+        ],
+        "rows": [
+          ["计算主机 VPS / 节点", "$15–$40/月", "$80–$180/月", "$350–$900/月", "应用容器、异步任务与反向代理"],
+          ["数据库与持久存储", "$0–$20/月（同机）", "$40–$120/月（托管库）", "$200–$600/月（主备）", "保障账目、采购单与计量事件可靠存储"],
+          ["异地加密备份与快照", "$5–$15/月", "$20–$60/月", "$80–$250/月", "每日导出并保留 30–90 天历史副本"],
+          ["安全、TLS、DNS、监控与邮件", "$5–$20/月", "$30–$90/月", "$100–$300/月", "告警、日志留存、防火墙与开票邮件投递"],
+          ["小计：基础设施直接现金", "$25–$95/月", "$170–$450/月", "$730–$2,050/月", "云平台直接账单（示例性估算）"],
+          ["内部维护工时", "2–4 小时/月", "6–12 小时/月", "20–40 小时/月", "漏洞修补、版本升级、恢复演练与权限管理"],
+          ["折合人工估算（按 $75–$150/小时）", "$150–$600/月", "$450–$1,800/月", "$1,500–$6,000/月", "示例机会成本，请替换为本团队真实时薪"],
+          ["月度总成本示例区间", "$175–$695/月", "$620–$2,250/月", "$2,230–$8,050/月", "与商业 SaaS 年度合同按相同标准对比前先复核"]
+        ]
+      }
+    },
+    {
+      "heading": "自托管估算与已核验商业软件价格的盈亏对比",
+      "paragraphs": [
+        "到底什么时候自托管比买商业软件更划算？核心看两个变量：一是团队人数（固定月费 SaaS 不怕加人，而按人计费 SaaS 在超过 50 人后会急剧变贵），二是自主可控要求（严格数据留存、内网隔离或核心计费逻辑需要独立掌握时，即使多花一点运维成本也值得自托管）。",
+        "下表把前文的示例性规划估算与已核验商业公开费率并列放在一起。一个非常清晰的结论立刻浮现：对于 Hubdoc（$12/月）、Plooto 入门版（$9/月）、Vantage Pro（$30/月）或 Tradogram 年付（$79.20/月）这类低月费商业服务，单为了省软件费而专门架设维护一套服务器，只要计入两三小时人工就很难回本。反过来，一旦要替代月费高达 $499–$830 以上的采购套件、百人规模的商业报表席位，或按营收比例抽成的计量计费平台，开源自托管就具备实实在在的长期成本优势。"
+      ],
+      "table": {
+        "headers": [
+          "功能需求",
+          "候选开源仓库",
+          "示例云费用/月",
+          "已核验商业定价参考",
+          "仅算云现金更省方案",
+          "计入人工后的综合建议"
+        ],
+        "rows": [
+          ["PDF 票据归档与识别", "paperless-ngx、invoice2data", "$25–$95（估算）", "Hubdoc $12/月；Nanonets $0.02–$0.30/页", "低量选商业 SaaS", "除非有强制本地私密存档要求，否则优先买商业工具"],
+          ["云成本分析与预警", "opencost、infracost", "$25–$95（估算）", "Vantage 免费（<= $2.5k）、Pro $30、Biz $200/月", "小规模打平；大账单开源省", "小团队选 Vantage Pro；CI/CD 集成 infracost 收益很高"],
+          ["IT 资产与软件台账", "snipe-it、shelf.nu", "$25–$95（估算）", "Substly $105/月；Binadox $99/月；Setyl $300/月起", "对比 Setyl 时开源更省", "百人以下选商业省心；百人以上自托管优势明显"],
+          ["采购单与基础 ERP", "dolibarr、odoo", "$170–$450（估算）", "Tradogram $79.20/月；Precoro $499–$999/月", "简单 PO 选 Tradogram；重度选开源", "一套 ERP 替代多款软件时 odoo/dolibarr 更划算"],
+          ["会计做账与客户开票", "bigcapital、invoiceninja", "$170–$450（估算）", "Melio Core $25/月；Dokka $400/月年付", "付款看商业；对比 Dokka 看开源", "切换前先核清税表维护和银行流水核对耗时"],
+          ["AI/API 用量计费引擎", "lago、killbill、openmeter", "$730–$2,050（估算）", "通常为高额定制或按量商业方案", "高事件量下开源更省", "有专职后端团队且计费量大时，开源优势显著"]
+        ]
+      }
+    },
+    {
+      "heading": "安全运维、备份与内控底线要求",
+      "paragraphs": [
+        "财务系统里存着银行账号、供应商税号、客户账单、合同明细和员工报销记录，是企业最具吸引力的攻击目标之一。把一个长期不打补丁的财务容器直接暴露在公网上，哪怕只为了省几百美元订阅费，一旦发生入侵或数据损毁，损失将远超任何商业软件年费。",
+        "在把任何一张真实发票或税号导入自托管环境之前，建议强制守住五条基础安全要求：通过企业内网或 VPN 结合多因素认证限制访问，拒绝裸露公网后台；每天自动加密备份并存入独立账户的异地存储；每季度做一次空白环境恢复演练，证实备份真实可用；固定容器镜像版本并设立月度补丁日；做好权限分离，确保管理服务器的工程师不会自动拥有无日志审批付款的权限。"
+      ],
+      "bullets": [
+        "镜像核查习惯：切勿盲目依赖停更镜像。像 Mayan-EDMS（855 星，Apache-2.0）明确注明镜像无 PR 与 Issues，必须先去上游确认最新提交与漏洞公告渠道。",
+        "职责分离与审计留痕：数据库密钥放入受控密钥工具并保留操作日志，每月把不可修改的 PDF 账表导出至独立归档目录供财务审核。",
+        "漏洞响应周期：针对暴露面大的系统（odoo、dolibarr、snipe-it、metabase、superset、invoiceninja、kimai）订阅安全公告，高危漏洞力争 48 小时内完成修补。",
+        "演练要求：没实际恢复过的备份只能算心理安慰。至少每季度在隔离测试节点演练一次完整还原，并记录实际恢复耗时。"
+      ]
+    },
+    {
+      "heading": "自托管迁移与评估执行清单（8 步核查表）",
+      "paragraphs": [
+        "从商业软件迁向开源系统，或者首次上线自托管财务工具，最稳妥的方式是按阶段推进小范围验证，而不是趁周末直接硬切。参照下面 8 个步骤，在退订任何商业软件前，把许可合规、真实人力投入、账目准确性与导出退路逐一核验清楚。"
+      ],
+      "table": {
+        "headers": [
+          "推进阶段",
+          "关键执行动作",
+          "验收标准",
+          "主要负责角色"
+        ],
+        "rows": [
+          ["1. 许可与法务审查", "确认固定提交版本的 SPDX 许可，核清内部自用与外部访问边界，重点审阅 Elastic-2.0/AGPL-3.0", "若涉及修改或对外提供服务，拿到法务书面确认", "法务 / 安全"],
+          ["2. 需求匹配核查", "核对仓库是否面向企业业务（避免拿 actual、firefly-iii 当多主体 ERP）", "输出税率、审批、银行流水与单点登录差异清单", "财务负责人"],
+          ["3. 上游维护状态核验", "查看近期提交、发版频率、漏洞通报及活跃问题区（注意 Mayan-EDMS 镜像提示）", "确认存在可用上游渠道及版本升级文档", "工程团队"],
+          ["4. 沙盒验证部署", "在隔离测试机用固定镜像版本启动，仅导入脱敏样本数据", "核心流程（采购单、开票、OCR 或报表）无报错完成", "运维 / IT"],
+          ["5. 备份与安全加固", "启用 VPN/SSO、多因素认证、HTTPS、最小权限数据库账号与异地加密快照", "在空白测试库成功完成一次备份恢复演练", "安全 / 运维"],
+          ["6. 30–60 天并行核对", "将真实发票、采购单或云账单同时在旧系统与新系统并行运行", "至少完成一次月结，核心汇总数字核对一致无偏差", "财务 / FinOps"],
+          ["7. 成本与人力复盘", "记录并行期间每周实际运维耗时、云账单与故障处理次数", "综合月成本仍优于或合理匹配已核验商业基准", "财务与技术负责人"],
+          ["8. 正式切换与退出准备", "编写日常运维手册，备份旧商业软件全量导出，验证 CSV/SQL 导出能力", "明确主备两名负责人，并保留可回滚快照", "财务 + IT"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "这 19 个已核验仓库里，哪些许可最适合嵌入自研商业软件？",
+      "a": "从许可结构看，8 个宽松许可项目最稳妥：MIT（actual、invoice2data）与 Apache-2.0（superset、infracost、opencost、killbill、openmeter、Mayan-EDMS）。它们通常允许修改并用于商业发布，前提是保留版权声明与 NOTICE 文件。对于 Mayan-EDMS 这类镜像仓库，须先核实真实上游地址，并由法务在发版前复核。"
+    },
+    {
+      "q": "Invoice Ninja 是严格意义上的 OSI 开源软件吗？",
+      "a": "不是。已核验的 invoiceninja 仓库采用 Elastic-2.0 许可，属于源码可见许可而非 OSI 认证开源许可。企业一般可以查看代码并自托管处理内部开票，但 Elastic-2.0 限制将其打包成与原厂竞争的托管服务对外销售。如涉及多租户托管，请务必先找法务核查完整许可文本。"
+    },
+    {
+      "q": "对财务应用来说，AGPL-3.0 和 GPL-3.0 最大的实际区别是什么？",
+      "a": "两者都属于强著佐权许可。GPL-3.0（paperless-ngx、dolibarr）通常在对外分发软件副本时触发公开修改后源码的义务；AGPL-3.0（metabase、firefly-iii、snipe-it、lago、kimai、bigcapital、shelf.nu）则更进一步，即便不分发安装包，只要修改后通过网络向用户提供服务，同样可能触发公开源码义务，嵌入对外产品时风险更高。"
+    },
+    {
+      "q": "公司能直接用 actual 或 firefly-iii 替代 QuickBooks 或 Xero 吗？",
+      "a": "不建议。两个仓库的已核验说明都明确指出 actual（31,035 星，MIT）和 firefly-iii（25,575 星，AGPL-3.0）是个人理财工具。需要企业复式记账、供应商发票和采购流程的公司，更应评估 bigcapital（AGPL-3.0）、dolibarr（GPL-3.0）或 odoo（LGPL-3.0），并配合专业财税顾问把关。"
+    },
+    {
+      "q": "为什么本报告专门提醒注意 Mayan-EDMS？",
+      "a": "因为已核验仓库描述里明确写明 Mayan-EDMS（855 星，Apache-2.0）只是镜像仓库，不接受合并请求也不开放问题区，因此无法单凭该页面判断作者活跃度或安全响应速度。paperless-ngx（49,657 星，GPL-3.0）的社区规模更直观，只需在选型时兼顾 GPL-3.0 义务。"
+    },
+    {
+      "q": "自托管财务软件每个月到底要花多少钱？",
+      "a": "软件本身许可费为 $0，但云资源与运维人力不是零。按示例性规划估算（非厂商报价），轻量单机直接云开销约 $25–$95/月，加固中型环境约 $170–$450/月，多服务高可用集群约 $730–$2,050/月；若再计入每月 2 到 40 小时的工程师维护工时，综合总成本往往会放大到云账单的 3 至 6 倍。"
+    },
+    {
+      "q": "什么时候直接买商业软件比折腾开源更划算？",
+      "a": "当商业软件公开月费低于一两小时工程师时薪时，比如 Hubdoc $12/月、Plooto 入门 $9/月、Vantage Pro $30/月、Tradogram 年付 $79.20/月，直接订阅通常更划算。另外，只要业务涉及持牌银行支付通道、企业卡发行和外部审计稳定性，且团队没有专职运维，也更适合使用商业服务。"
+    },
+    {
+      "q": "文中的星标数、许可表格或成本估算能否作为法律或审计依据？",
+      "a": "不能。星标只反映社区关注度，SPDX 标签反映快照时仓库声明，自托管金额仅为示例性规划估算。本文仅为公开软件信息整理对比，不构成软件许可法律意见，也不构成财务、银行、税务、会计、审计或法律意见。"
+    }
+  ],
+  "sources": [
+    { "label": "apache/superset（Apache-2.0）", "url": "https://github.com/apache/superset" },
+    { "label": "odoo/odoo（LGPL-3.0）", "url": "https://github.com/odoo/odoo" },
+    { "label": "metabase/metabase（AGPL-3.0）", "url": "https://github.com/metabase/metabase" },
+    { "label": "paperless-ngx/paperless-ngx（GPL-3.0）", "url": "https://github.com/paperless-ngx/paperless-ngx" },
+    { "label": "actualbudget/actual（MIT）", "url": "https://github.com/actualbudget/actual" },
+    { "label": "firefly-iii/firefly-iii（AGPL-3.0）", "url": "https://github.com/firefly-iii/firefly-iii" },
+    { "label": "grokability/snipe-it（AGPL-3.0）", "url": "https://github.com/grokability/snipe-it" },
+    { "label": "infracost/infracost（Apache-2.0）", "url": "https://github.com/infracost/infracost" },
+    { "label": "getlago/lago（AGPL-3.0）", "url": "https://github.com/getlago/lago" },
+    { "label": "invoiceninja/invoiceninja（Elastic-2.0）", "url": "https://github.com/invoiceninja/invoiceninja" },
+    { "label": "Dolibarr/dolibarr（GPL-3.0）", "url": "https://github.com/Dolibarr/dolibarr" },
+    { "label": "opencost/opencost（Apache-2.0）", "url": "https://github.com/opencost/opencost" },
+    { "label": "killbill/killbill（Apache-2.0）", "url": "https://github.com/killbill/killbill" },
+    { "label": "kimai/kimai（AGPL-3.0）", "url": "https://github.com/kimai/kimai" },
+    { "label": "bigcapitalhq/bigcapital（AGPL-3.0）", "url": "https://github.com/bigcapitalhq/bigcapital" },
+    { "label": "Shelf-nu/shelf.nu（AGPL-3.0）", "url": "https://github.com/Shelf-nu/shelf.nu" },
+    { "label": "openmeterio/openmeter（Apache-2.0）", "url": "https://github.com/openmeterio/openmeter" },
+    { "label": "invoice-x/invoice2data（MIT）", "url": "https://github.com/invoice-x/invoice2data" },
+    { "label": "mayan-edms/Mayan-EDMS（Apache-2.0）", "url": "https://github.com/mayan-edms/Mayan-EDMS" }
+  ]
+}

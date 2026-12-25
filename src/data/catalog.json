@@ -1,0 +1,2284 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "ramp",
+      "name": "Ramp",
+      "url": "https://ramp.com",
+      "pricingUrl": "https://ramp.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Make expense management easy with Ramp&#x27;s spend management platform. Combine global corporate cards, travel, expenses and accounts payable to automate finance operations and improve efficiency.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Plus",
+        "annualMonthly": 12,
+        "monthlyRate": 15,
+        "freeTier": true,
+        "note": "Screenshot verified: Free $0/user/mo, Plus $15/user/mo (20% annual discount = $12/user/mo).",
+        "sourceUrl": "https://ramp.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "brex",
+      "name": "Brex",
+      "url": "https://www.brex.com",
+      "pricingUrl": "https://www.brex.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Simplify expense management with Brex&#x27;s finance platform. From company cards to banking, Brex helps you drive growth, automate processes, &amp; earn more.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Premium",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Screenshot verified: Essentials $0/user/mo, Premium $12/user/mo.",
+        "sourceUrl": "https://www.brex.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "expensify",
+      "name": "Expensify",
+      "url": "https://www.expensify.com",
+      "pricingUrl": "https://www.expensify.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Expensify \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Collect / Control",
+        "annualMonthly": 5,
+        "monthlyRate": 5,
+        "freeTier": true,
+        "note": "Screenshot verified: Submit Free, Collect $5/member/mo, Control from $9/member/mo.",
+        "sourceUrl": "https://www.expensify.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zoho-expense",
+      "name": "Zoho Expense",
+      "url": "https://www.zoho.com/expense/",
+      "pricingUrl": "https://www.zoho.com/us/expense/pricing/",
+      "cat": "spend-expense",
+      "desc": "Take control of your entire T&amp;E program with Zoho Expense. Manage business travel, expenses, and corporate cards with complete spend visibility in one platform.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard / Premium",
+        "annualMonthly": 3,
+        "monthlyRate": 4,
+        "freeTier": true,
+        "note": "Screenshot verified: Free $0, Standard $3/user/mo annual, Premium $5/user/mo annual.",
+        "sourceUrl": "https://www.zoho.com/us/expense/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "payhawk",
+      "name": "Payhawk",
+      "url": "https://payhawk.com",
+      "pricingUrl": "https://payhawk.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Payhawk\u2019s AI Financial Controller chases receipts, codes expenses and reconciles transactions in Slack, Teams, ChatGPT and Claude. Get zero-touch finance.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core / Scale",
+        "annualMonthly": 299,
+        "monthlyRate": 299,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 299,
+            "monthlyRate": 299
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 449,
+            "monthlyRate": 449
+          }
+        ],
+        "note": "Verified published tiers starting from $299/mo and $449/mo.",
+        "sourceUrl": "https://payhawk.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mercury",
+      "name": "Mercury",
+      "url": "https://mercury.com",
+      "pricingUrl": "https://mercury.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Everything you do with money. All in one place. Apply in 10 minutes for business banking that transforms how you operate.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Plus",
+        "annualMonthly": 35,
+        "monthlyRate": 35,
+        "freeTier": true,
+        "note": "Verified $0/mo core business banking; Plus from $35/mo.",
+        "sourceUrl": "https://mercury.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "coast",
+      "name": "Coast",
+      "url": "https://coastpay.com",
+      "pricingUrl": "https://coastpay.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Control every dollar, from the field to the office. Coast brings fuel cards, corporate cards, expense management and bill pay into one platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Start",
+        "baseMonthly": 50,
+        "annualMonthly": 4,
+        "monthlyRate": 4,
+        "freeUpTo": 10,
+        "note": "Verified formula: $50/mo includes 10 active users + $4/additional user/mo.",
+        "sourceUrl": "https://coastpay.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "bill",
+      "name": "BILL",
+      "url": "https://www.bill.com",
+      "pricingUrl": "https://www.bill.com/pricing",
+      "cat": "ap-automation",
+      "desc": "The AP, AR, and spend &amp; expense solution that lets you create and pay bills, manage expenses, control budgets, and get the credit your business/firm needs to grow.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essentials AP/AR",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "note": "Screenshot verified: Essentials $49/user/mo, Team $65/user/mo, Corporate $89/user/mo.",
+        "sourceUrl": "https://www.bill.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tipalti",
+      "name": "Tipalti",
+      "url": "https://tipalti.com",
+      "pricingUrl": "https://tipalti.com/pricing/",
+      "cat": "ap-automation",
+      "desc": "Tipalti powers global finance operations for mid-market businesses with trusted AI that scales with their ambitions and keeps teams in control.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 99,
+        "monthlyRate": 99,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 99,
+            "monthlyRate": 99
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 249,
+            "monthlyRate": 249
+          }
+        ],
+        "note": "Verified plans starting at $99/mo and $249/mo (unlimited users).",
+        "sourceUrl": "https://tipalti.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "melio",
+      "name": "Melio",
+      "url": "https://meliopayments.com",
+      "pricingUrl": "https://meliopayments.com/pricing",
+      "cat": "ap-automation",
+      "desc": "AP, AR and expense management for small businesses. Pay and get paid, capture expenses in real-time, and sync to QuickBooks, Xero, or NetSuite.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core / Boost / Unlimited",
+        "annualMonthly": 25,
+        "monthlyRate": 25,
+        "bands": [
+          {
+            "upTo": 1,
+            "annualMonthly": 0,
+            "monthlyRate": 0
+          },
+          {
+            "upTo": 10,
+            "annualMonthly": 25,
+            "monthlyRate": 25
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 55,
+            "monthlyRate": 55
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 80,
+            "monthlyRate": 80
+          }
+        ],
+        "freeTier": true,
+        "note": "Verified Go $0/mo (1 user, 5 free ACH), Core $25/mo, Boost $55/mo, Unlimited $80/mo.",
+        "sourceUrl": "https://meliopayments.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "routable",
+      "name": "Routable",
+      "url": "https://routable.com",
+      "pricingUrl": "https://routable.com/pricing/",
+      "cat": "ap-automation",
+      "desc": "Automate and scale payouts, onboard vendors seamlessly, customize approval flows, and more \u2014 for 30% less.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Growth",
+        "annualMonthly": 1250,
+        "monthlyRate": 1250,
+        "note": "Verified Growth plan listed at $1,250/mo.",
+        "sourceUrl": "https://routable.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "plooto",
+      "name": "Plooto",
+      "url": "https://www.plooto.com",
+      "pricingUrl": "https://www.plooto.com/pricing",
+      "cat": "ap-automation",
+      "desc": "Plooto is an all-in-one accounts payable and accounts receivable platform trusted by 14k+ businesses across Canada and the United States.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard Tiers",
+        "annualMonthly": 9,
+        "monthlyRate": 9,
+        "bands": [
+          {
+            "upTo": 5,
+            "annualMonthly": 9,
+            "monthlyRate": 9
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 32,
+            "monthlyRate": 32
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 99,
+            "monthlyRate": 99
+          }
+        ],
+        "note": "Verified starter $9/mo, mid $32/mo, expanded $99/mo.",
+        "sourceUrl": "https://www.plooto.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hubdoc",
+      "name": "Hubdoc",
+      "url": "https://www.hubdoc.com",
+      "pricingUrl": "https://www.hubdoc.com/pricing",
+      "cat": "ap-automation",
+      "desc": "Easily get bills and receipts into your accounting software, without manual data entry. Store your documents online in one centralised place.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "note": "Verified $12 USD/mo after 30-day free trial.",
+        "sourceUrl": "https://www.hubdoc.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "nanonets",
+      "name": "Nanonets",
+      "url": "https://nanonets.com",
+      "pricingUrl": "https://nanonets.com/pricing",
+      "cat": "ap-automation",
+      "desc": "Nanonets automates messy manual processes including accounts payable, claims processing, order management, and more, and delivers clean data to systems of record like SAP, Salesforce, and more. Trusted by 10,000+ enterpr",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_invoice",
+        "planName": "Pay-as-you-go OCR",
+        "annualMonthly": 0.1,
+        "monthlyRate": 0.1,
+        "freeTier": true,
+        "note": "Verified usage pricing from $0.02\u2013$0.30/page with $50 free starter credits.",
+        "sourceUrl": "https://nanonets.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "veryfi",
+      "name": "Veryfi",
+      "url": "https://www.veryfi.com",
+      "pricingUrl": "https://www.veryfi.com/pricing/",
+      "cat": "ap-automation",
+      "desc": "Veryfi \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_invoice",
+        "planName": "OCR API",
+        "annualMonthly": 0.08,
+        "monthlyRate": 0.08,
+        "minMonthly": 500,
+        "note": "Verified OCR API from $0.08/receipt with $500/mo platform minimum.",
+        "sourceUrl": "https://www.veryfi.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "dokka",
+      "name": "Dokka",
+      "url": "https://dokka.com",
+      "pricingUrl": "https://dokka.com/pricing/",
+      "cat": "ap-automation",
+      "desc": "DOKKA is an accounting automation software that automates your accounts payable and financial close processes.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Annual Standard",
+        "annualMonthly": 400,
+        "monthlyRate": 800,
+        "note": "Verified $400/mo billed annually (list $800/mo).",
+        "sourceUrl": "https://dokka.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "precoro",
+      "name": "Precoro",
+      "url": "https://precoro.com",
+      "pricingUrl": "https://precoro.com/pricing",
+      "cat": "procurement-po",
+      "desc": "Procurement software that\u2019s fast to launch, easy to use, and built for centralized control and local flexibility.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core / Automation",
+        "annualMonthly": 499,
+        "monthlyRate": 499,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 499,
+            "monthlyRate": 499
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 999,
+            "monthlyRate": 999
+          }
+        ],
+        "note": "Verified Core starts at $499/mo; Automation starts at $999/mo.",
+        "sourceUrl": "https://precoro.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tradogram",
+      "name": "Tradogram",
+      "url": "https://www.tradogram.com",
+      "pricingUrl": "https://www.tradogram.com/pricing",
+      "cat": "procurement-po",
+      "desc": "Tradogram is procurement management software for growing teams, with sourcing, workflows, approvals, supplier management, spend visibility, and procure-to-pay.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core Purchasing",
+        "annualMonthly": 79.2,
+        "monthlyRate": 99,
+        "note": "Verified $99/mo monthly or $950.40/yr (~$79.20/mo annual).",
+        "sourceUrl": "https://www.tradogram.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "procuredesk",
+      "name": "ProcureDesk",
+      "url": "https://www.procuredesk.com",
+      "pricingUrl": "https://www.procuredesk.com/pricing/",
+      "cat": "procurement-po",
+      "desc": "No surprise invoices. Faster close. Audits that take minutes. Procurement and AP automation software for companies with 100 to 1,000 employees.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter (10 users)",
+        "annualMonthly": 830,
+        "monthlyRate": 830,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 830,
+            "monthlyRate": 830
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 1250,
+            "monthlyRate": 1250
+          }
+        ],
+        "note": "Verified $830/mo billed annually ($9,960/yr, 10 users) and $1,250/mo ($15,000/yr).",
+        "sourceUrl": "https://www.procuredesk.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "spendwise",
+      "name": "Spendwise",
+      "url": "https://www.spendwise.com",
+      "pricingUrl": "https://www.spendwise.com/pricing/",
+      "cat": "procurement-po",
+      "desc": "Spendwise \u2014 Purchase requisitions, PO matching, and supplier intake workflows.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 9,
+        "monthlyRate": 19,
+        "note": "Verified Basic $9/user/mo (up to 5 users); higher tier $19/user/mo.",
+        "sourceUrl": "https://www.spendwise.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "controlhub",
+      "name": "ControlHub",
+      "url": "https://www.controlhub.com",
+      "pricingUrl": "https://www.controlhub.com/pricing",
+      "cat": "procurement-po",
+      "desc": "ControlHub is the most intuitive procurement and purchasing software that lets hardware companies track, control, and analyze all business spending.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Full P2P",
+        "annualMonthly": 249,
+        "monthlyRate": 549,
+        "note": "Verified promo starting at $249/mo (regular list $549/mo).",
+        "sourceUrl": "https://www.controlhub.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zapro",
+      "name": "Zapro",
+      "url": "https://zapro.ai",
+      "pricingUrl": "https://zapro.ai/pricing/",
+      "cat": "procurement-po",
+      "desc": "Zapro is AI procurement software where agents run intake to pay: approvals, POs, vendor onboarding and 3-way invoice matching. Plans from $699/mo.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 699,
+        "monthlyRate": 699,
+        "note": "Verified plans starting from $699/mo.",
+        "sourceUrl": "https://zapro.ai/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "quartzy",
+      "name": "Quartzy",
+      "url": "https://www.quartzy.com",
+      "pricingUrl": "https://www.quartzy.com/pricing",
+      "cat": "procurement-po",
+      "desc": "Quartzy helps biotech and academic labs order supplies, track inventory, and manage procurement in one platform, from first lab bench to IPO.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard Lab Supply",
+        "annualMonthly": 50,
+        "monthlyRate": 50,
+        "freeTier": true,
+        "note": "Verified free up to 5 FTEs; paid tiers from $50/mo.",
+        "sourceUrl": "https://www.quartzy.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "navan",
+      "name": "Navan",
+      "url": "https://navan.com",
+      "pricingUrl": "https://navan.com/pricing",
+      "cat": "business-travel",
+      "desc": "Navan is an AI-powered platform for business travel, events, and expense management. Simplify booking, control company spend, and make travel easier for employees",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Expense",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "freeUpTo": 5,
+        "freeTier": true,
+        "note": "Verified free for first 5 monthly expensing users, then $15/user/mo.",
+        "sourceUrl": "https://navan.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "itilite",
+      "name": "ITILITE",
+      "url": "https://www.itilite.com",
+      "pricingUrl": "https://www.itilite.com/pricing/",
+      "cat": "business-travel",
+      "desc": "Manage corporate travel and expenses in one platform. ITILITE helps companies save costs, control travel, and manage expenses effortlessly with all-in-one software",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_trip",
+        "planName": "Corporate Travel",
+        "annualMonthly": 7,
+        "monthlyRate": 10,
+        "note": "Verified $7/trip with wallet or $10/trip standard, no platform fee.",
+        "sourceUrl": "https://www.itilite.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "trutrip",
+      "name": "TruTrip",
+      "url": "https://trutrip.co",
+      "pricingUrl": "https://trutrip.co/pricing/",
+      "cat": "business-travel",
+      "desc": "TruTrip gives companies technology-driven corporate travel management with integrations and automations for payments, expenses, HR, reporting and more. Sign up for a free trial or book a demo to experience it all.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Start",
+        "annualMonthly": 4,
+        "monthlyRate": 4,
+        "note": "Verified US$4/mo starting rate.",
+        "sourceUrl": "https://trutrip.co/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "vendr",
+      "name": "Vendr",
+      "url": "https://www.vendr.com",
+      "pricingUrl": "https://www.vendr.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Access free software pricing insights from billions of dollars in transactions. Validate quotes and make smarter purchases with Vendr&#x27;s free Price Checks.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Intake-to-Procure",
+        "annualMonthly": 2500,
+        "monthlyRate": 2500,
+        "note": "Verified Intake-to-Procure starting at $30,000/yr ($2,500/mo eq.).",
+        "sourceUrl": "https://www.vendr.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "substly",
+      "name": "Substly",
+      "url": "https://www.substly.com",
+      "pricingUrl": "https://www.substly.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Shadow IT detection, SaaS management and license optimization for companies that want to optimize SaaS usage without the hassle of an enterprise-level service.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 105,
+        "monthlyRate": 130,
+        "note": "Verified $105/mo billed yearly ($130/mo monthly).",
+        "sourceUrl": "https://www.substly.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "binadox",
+      "name": "Binadox",
+      "url": "https://www.binadox.com",
+      "pricingUrl": "https://www.binadox.com/pricing/",
+      "cat": "saas-spend",
+      "desc": "Manage cloud and SaaS costs with Binadox. Get real-time visibility, automate cost optimization, and control multi-cloud spending from one unified platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Pro",
+        "annualMonthly": 99,
+        "monthlyRate": 99,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 99,
+            "monthlyRate": 99
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 299,
+            "monthlyRate": 299
+          }
+        ],
+        "note": "Verified Starter $99/mo and Professional $299/mo.",
+        "sourceUrl": "https://www.binadox.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "setyl",
+      "name": "Setyl",
+      "url": "https://setyl.com",
+      "pricingUrl": "https://setyl.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Get the who, what, why, where, when of your IT assets and software licenses with the Setyl IT Asset Management Software (ITAM). Scale operations, cut spend and be audit-ready.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard IT/SaaS",
+        "annualMonthly": 300,
+        "monthlyRate": 300,
+        "note": "Verified starting from $300/mo.",
+        "sourceUrl": "https://setyl.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "vantage",
+      "name": "Vantage",
+      "url": "https://www.vantage.sh",
+      "pricingUrl": "https://www.vantage.sh/pricing",
+      "cat": "saas-spend",
+      "desc": "Vantage \u2014 SaaS license tracking, renewal negotiation, and cloud FinOps cost visibility.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro / Business",
+        "annualMonthly": 30,
+        "monthlyRate": 30,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 30,
+            "monthlyRate": 30
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 200,
+            "monthlyRate": 200
+          }
+        ],
+        "freeTier": true,
+        "note": "Verified Free up to $2.5k cloud spend, Pro $30/mo, Business $200/mo.",
+        "sourceUrl": "https://www.vantage.sh/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "invoiceninja",
+      "name": "invoiceninja",
+      "url": "https://invoiceninja.com",
+      "pricingUrl": "https://github.com/invoiceninja/invoiceninja",
+      "cat": "ap-automation",
+      "desc": "A source-available invoice, quote, project and time-tracking app built with Laravel",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Elastic-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Elastic-2.0 project verified on GitHub (10,786 stars).",
+        "sourceUrl": "https://github.com/invoiceninja/invoiceninja",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/invoiceninja/invoiceninja",
+      "stars": 10786,
+      "license": "Elastic-2.0"
+    },
+    {
+      "slug": "kimai",
+      "name": "kimai",
+      "url": "https://www.kimai.org",
+      "pricingUrl": "https://github.com/kimai/kimai",
+      "cat": "spend-expense",
+      "desc": "Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user applicat",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (5,230 stars).",
+        "sourceUrl": "https://github.com/kimai/kimai",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/kimai/kimai",
+      "stars": 5230,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "firefly-iii",
+      "name": "firefly-iii",
+      "url": "https://firefly-iii.org/",
+      "pricingUrl": "https://github.com/firefly-iii/firefly-iii",
+      "cat": "spend-expense",
+      "desc": "Firefly III: a personal finances manager",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (25,575 stars).",
+        "sourceUrl": "https://github.com/firefly-iii/firefly-iii",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/firefly-iii/firefly-iii",
+      "stars": 25575,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "actual-budget",
+      "name": "actual",
+      "url": "https://actualbudget.org",
+      "pricingUrl": "https://github.com/actualbudget/actual",
+      "cat": "spend-expense",
+      "desc": "A local-first personal finance app",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (31,035 stars).",
+        "sourceUrl": "https://github.com/actualbudget/actual",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/actualbudget/actual",
+      "stars": 31035,
+      "license": "MIT"
+    },
+    {
+      "slug": "bigcapital",
+      "name": "bigcapital",
+      "url": "https://bigcapital.app",
+      "pricingUrl": "https://github.com/bigcapitalhq/bigcapital",
+      "cat": "ap-automation",
+      "desc": "\ud83d\udcb5 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (4,352 stars).",
+        "sourceUrl": "https://github.com/bigcapitalhq/bigcapital",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/bigcapitalhq/bigcapital",
+      "stars": 4352,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "odoo",
+      "name": "odoo",
+      "url": "https://www.odoo.com",
+      "pricingUrl": "https://github.com/odoo/odoo",
+      "cat": "procurement-po",
+      "desc": "Odoo. Open Source Apps To Grow Your Business.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "LGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted LGPL-3.0 project verified on GitHub (56,670 stars).",
+        "sourceUrl": "https://github.com/odoo/odoo",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/odoo/odoo",
+      "stars": 56670,
+      "license": "LGPL-3.0"
+    },
+    {
+      "slug": "dolibarr",
+      "name": "dolibarr",
+      "url": "https://www.dolibarr.org",
+      "pricingUrl": "https://github.com/Dolibarr/dolibarr",
+      "cat": "procurement-po",
+      "desc": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP)",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 project verified on GitHub (8,011 stars).",
+        "sourceUrl": "https://github.com/Dolibarr/dolibarr",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/Dolibarr/dolibarr",
+      "stars": 8011,
+      "license": "GPL-3.0"
+    },
+    {
+      "slug": "snipe-it",
+      "name": "snipe-it",
+      "url": "https://snipeitapp.com",
+      "pricingUrl": "https://github.com/grokability/snipe-it",
+      "cat": "saas-spend",
+      "desc": "A free open source IT asset/license management system",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (15,426 stars).",
+        "sourceUrl": "https://github.com/grokability/snipe-it",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/grokability/snipe-it",
+      "stars": 15426,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "opencost",
+      "name": "opencost",
+      "url": "https://github.com/opencost/opencost",
+      "pricingUrl": "https://github.com/opencost/opencost",
+      "cat": "saas-spend",
+      "desc": "Cost monitoring for Kubernetes workloads and cloud costs",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (6,868 stars).",
+        "sourceUrl": "https://github.com/opencost/opencost",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/opencost/opencost",
+      "stars": 6868,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "infracost",
+      "name": "infracost",
+      "url": "https://infracost.io",
+      "pricingUrl": "https://github.com/infracost/infracost",
+      "cat": "saas-spend",
+      "desc": "Cloud cost intelligence for engineers, AI coding agents, and CI/CD \ud83d\udcb0\ud83d\udcc9 Shift FinOps Left!",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (12,658 stars).",
+        "sourceUrl": "https://github.com/infracost/infracost",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/infracost/infracost",
+      "stars": 12658,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "openmeter",
+      "name": "openmeter",
+      "url": "https://openmeter.io",
+      "pricingUrl": "https://github.com/openmeterio/openmeter",
+      "cat": "saas-spend",
+      "desc": "Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (2,508 stars).",
+        "sourceUrl": "https://github.com/openmeterio/openmeter",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/openmeterio/openmeter",
+      "stars": 2508,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "lago",
+      "name": "lago",
+      "url": "https://www.getlago.com",
+      "pricingUrl": "https://github.com/getlago/lago",
+      "cat": "ap-automation",
+      "desc": "Billing and monetization for AI and software companies. Real-time metering, pricing, billing and invoicing on Lago Cloud, for human and AI agent customers.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (11,026 stars).",
+        "sourceUrl": "https://github.com/getlago/lago",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/getlago/lago",
+      "stars": 11026,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "killbill",
+      "name": "killbill",
+      "url": "https://killbill.io",
+      "pricingUrl": "https://github.com/killbill/killbill",
+      "cat": "ap-automation",
+      "desc": "Open-Source Subscription Billing & Payments Platform",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (5,916 stars).",
+        "sourceUrl": "https://github.com/killbill/killbill",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/killbill/killbill",
+      "stars": 5916,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "paperless-ngx",
+      "name": "paperless-ngx",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "pricingUrl": "https://github.com/paperless-ngx/paperless-ngx",
+      "cat": "ap-automation",
+      "desc": "A community-supported supercharged document management system: scan, index and archive all your documents",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "GPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted GPL-3.0 project verified on GitHub (49,657 stars).",
+        "sourceUrl": "https://github.com/paperless-ngx/paperless-ngx",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/paperless-ngx/paperless-ngx",
+      "stars": 49657,
+      "license": "GPL-3.0"
+    },
+    {
+      "slug": "invoice2data",
+      "name": "invoice2data",
+      "url": "https://invoice2data.readthedocs.io/",
+      "pricingUrl": "https://github.com/invoice-x/invoice2data",
+      "cat": "ap-automation",
+      "desc": "Extract structured data from PDF invoices",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (2,272 stars).",
+        "sourceUrl": "https://github.com/invoice-x/invoice2data",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/invoice-x/invoice2data",
+      "stars": 2272,
+      "license": "MIT"
+    },
+    {
+      "slug": "mayan-edms",
+      "name": "Mayan-EDMS",
+      "url": "https://www.mayan-edms.com",
+      "pricingUrl": "https://github.com/mayan-edms/Mayan-EDMS",
+      "cat": "ap-automation",
+      "desc": "Free Open Source Document Management System (mirror, no pull request or issues)",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (855 stars).",
+        "sourceUrl": "https://github.com/mayan-edms/Mayan-EDMS",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/mayan-edms/Mayan-EDMS",
+      "stars": 855,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "shelf-nu",
+      "name": "shelf.nu",
+      "url": "https://www.shelf.nu",
+      "pricingUrl": "https://github.com/Shelf-nu/shelf.nu",
+      "cat": "saas-spend",
+      "desc": "A free open source IT asset / Equipment / management and scheduling system.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (3,076 stars).",
+        "sourceUrl": "https://github.com/Shelf-nu/shelf.nu",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/Shelf-nu/shelf.nu",
+      "stars": 3076,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "metabase",
+      "name": "metabase",
+      "url": "https://metabase.com",
+      "pricingUrl": "https://github.com/metabase/metabase",
+      "cat": "saas-spend",
+      "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (51,106 stars).",
+        "sourceUrl": "https://github.com/metabase/metabase",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/metabase/metabase",
+      "stars": 51106,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "superset",
+      "name": "superset",
+      "url": "https://superset.apache.org/",
+      "pricingUrl": "https://github.com/apache/superset",
+      "cat": "saas-spend",
+      "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (76,116 stars).",
+        "sourceUrl": "https://github.com/apache/superset",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/apache/superset",
+      "stars": 76116,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "spendesk",
+      "name": "Spendesk",
+      "url": "https://www.spendesk.com",
+      "pricingUrl": "https://www.spendesk.com/en/pricing/",
+      "cat": "spend-expense",
+      "desc": "Spendesk \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "airbase",
+      "name": "Airbase",
+      "url": "https://www.airbase.com",
+      "pricingUrl": "https://www.airbase.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Airbase \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "pleo",
+      "name": "Pleo",
+      "url": "https://www.pleo.io",
+      "pricingUrl": "https://www.pleo.io/en/pricing",
+      "cat": "spend-expense",
+      "desc": "The business expenses solution that empowers your people to do more. Join the thousands of companies that trust Pleo to make paying for stuff at work easier",
+      "model": "quote"
+    },
+    {
+      "slug": "soldo",
+      "name": "Soldo",
+      "url": "https://www.soldo.com",
+      "pricingUrl": "https://www.soldo.com/en-gb/pricing/",
+      "cat": "spend-expense",
+      "desc": "Unlock the full potential of your financial operations with Soldo&#039;s spend management solutions. Liberate finance with the tools to focus on more strategic goals and accomplish more.",
+      "model": "quote"
+    },
+    {
+      "slug": "moss",
+      "name": "Moss",
+      "url": "https://www.getmoss.com",
+      "pricingUrl": "https://www.getmoss.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Cards, invoices, and employee reimbursements in one platform. Automate accounting from document processing to reconciliation, with AI you control. Set budgets, automate approvals, and sync with your ERP.",
+      "model": "quote"
+    },
+    {
+      "slug": "mesh-payments",
+      "name": "Mesh Payments",
+      "url": "https://meshpayments.com",
+      "pricingUrl": "https://meshpayments.com",
+      "cat": "spend-expense",
+      "desc": "Mesh Payments \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "fyle",
+      "name": "Fyle",
+      "url": "https://www.fylehq.com",
+      "pricingUrl": "https://www.fylehq.com/pricing",
+      "cat": "spend-expense",
+      "desc": "The best expense tracker & credit card expense management software for small businesses and mid-market.",
+      "model": "quote"
+    },
+    {
+      "slug": "rydoo",
+      "name": "Rydoo",
+      "url": "https://www.rydoo.com",
+      "pricingUrl": "https://www.rydoo.com/pricing/",
+      "cat": "spend-expense",
+      "desc": "Rydoo automates expense management and accounts payable for multinational finance teams. Two specialised products keeping every expense and invoice in policy.",
+      "model": "quote"
+    },
+    {
+      "slug": "emburse",
+      "name": "Emburse",
+      "url": "https://www.emburse.com",
+      "pricingUrl": "https://www.emburse.com",
+      "cat": "spend-expense",
+      "desc": "Control spend your expense management and corporate travel management with Emburse. Choose the best expense management software for your business or organization!",
+      "model": "quote"
+    },
+    {
+      "slug": "sap-concur",
+      "name": "SAP Concur",
+      "url": "https://www.concur.com",
+      "pricingUrl": "https://www.concur.com",
+      "cat": "spend-expense",
+      "desc": "SAP Concur simplifies spend management for travel, expense and invoice for total visibility and greater control. Contact us today.",
+      "model": "quote"
+    },
+    {
+      "slug": "rho",
+      "name": "Rho",
+      "url": "https://www.rho.co",
+      "pricingUrl": "https://www.rho.co/pricing",
+      "cat": "spend-expense",
+      "desc": "Business banking that moves at startup speed and scales as you grow. Open accounts quickly, earn yield on idle cash, and manage spend in one place.",
+      "model": "quote"
+    },
+    {
+      "slug": "float-card",
+      "name": "Float",
+      "url": "https://floatfinancial.com",
+      "pricingUrl": "https://floatfinancial.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Float takes the manual work out of finance. Get corporate cards, payments and business accounts proudly made in Canada.",
+      "model": "quote"
+    },
+    {
+      "slug": "volopay",
+      "name": "Volopay",
+      "url": "https://www.volopay.com",
+      "pricingUrl": "https://www.volopay.com/pricing/",
+      "cat": "spend-expense",
+      "desc": "Volopay is the spend management platform for US businesses: corporate cards, bill pay, reimbursements and procurement in one place, synced to your books.",
+      "model": "quote"
+    },
+    {
+      "slug": "airwallex",
+      "name": "Airwallex",
+      "url": "https://www.airwallex.com",
+      "pricingUrl": "https://www.airwallex.com/us/pricing",
+      "cat": "spend-expense",
+      "desc": "Airwallex AI agents consolidate business accounts, transfers, cards, expenses, payments, and billing with $0 ACH and market-leading FX.",
+      "model": "quote"
+    },
+    {
+      "slug": "wallester",
+      "name": "Wallester",
+      "url": "https://wallester.com",
+      "pricingUrl": "https://wallester.com/business-pricing",
+      "cat": "spend-expense",
+      "desc": "Wallester \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "juni",
+      "name": "Juni",
+      "url": "https://www.juni.co",
+      "pricingUrl": "https://www.juni.co/pricing",
+      "cat": "spend-expense",
+      "desc": "Your financial operations in one place. Business banking, business accounts and cards, local and global payments, financing, and AI-driven accounting.",
+      "model": "quote"
+    },
+    {
+      "slug": "jenji",
+      "name": "Jenji",
+      "url": "https://www.jenji.io",
+      "pricingUrl": "https://www.jenji.io/pricing",
+      "cat": "spend-expense",
+      "desc": "Logiciel de notes de frais boost\u00e9 par l\u2019IA pour faire de vos d\u00e9penses une source de profit ! Automatisez, centralisez et analysez toutes vos d\u00e9penses.",
+      "model": "quote"
+    },
+    {
+      "slug": "yokoy",
+      "name": "Yokoy",
+      "url": "https://www.yokoy.io",
+      "pricingUrl": "https://www.yokoy.io",
+      "cat": "spend-expense",
+      "desc": "Yokoy \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "n2f",
+      "name": "N2F",
+      "url": "https://www.n2f.com",
+      "pricingUrl": "https://www.n2f.com/en/pricing/",
+      "cat": "spend-expense",
+      "desc": "N2F \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "expensya",
+      "name": "Expensya",
+      "url": "https://www.expensya.com",
+      "pricingUrl": "https://www.expensya.com",
+      "cat": "spend-expense",
+      "desc": "Expensya \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "expenseon-demand",
+      "name": "ExpenseOnDemand",
+      "url": "https://www.expenseondemand.com",
+      "pricingUrl": "https://www.expenseondemand.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Simplify &amp; automate expense management, track, report &amp; reimburse with ExpenseOnDemand&#x27;s award-winning expense management software tool.",
+      "model": "quote"
+    },
+    {
+      "slug": "suti-expense",
+      "name": "SutiExpense",
+      "url": "https://www.sutiexpense.com",
+      "pricingUrl": "https://www.sutiexpense.com/pricing.html",
+      "cat": "spend-expense",
+      "desc": "AI-powered expense management software - smart receipt capture, 100% data extraction, corporate card reconciliation, ERP integration, and global reimbursements.",
+      "model": "quote"
+    },
+    {
+      "slug": "webexpenses",
+      "name": "Webexpenses",
+      "url": "https://www.webexpenses.com",
+      "pricingUrl": "https://www.webexpenses.com/pricing/",
+      "cat": "spend-expense",
+      "desc": "Every finance workflow on one platform: orders, purchasing, invoices, expenses and budgets, synced to your ERP. Trusted by 2,000+ finance teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "expend",
+      "name": "Expend",
+      "url": "https://www.expend.com",
+      "pricingUrl": "https://www.expend.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Control employee spend with Expend\u2019s expense management software. Use expense cards, connect existing business cards, capture receipts, approve expenses and sync data into accounting.",
+      "model": "quote"
+    },
+    {
+      "slug": "jeeves",
+      "name": "Jeeves",
+      "url": "https://www.tryjeeves.com",
+      "pricingUrl": "https://www.tryjeeves.com",
+      "cat": "spend-expense",
+      "desc": "Manage spend, accounts payable, cross-border payments and corporate cards on one global platform. Built for companies operating across borders.",
+      "model": "quote"
+    },
+    {
+      "slug": "corpay",
+      "name": "Corpay",
+      "url": "https://www.corpay.com",
+      "pricingUrl": "https://www.corpay.com",
+      "cat": "spend-expense",
+      "desc": "A global leader in business payments and expense management",
+      "model": "quote"
+    },
+    {
+      "slug": "venn-finance",
+      "name": "Venn",
+      "url": "https://www.venn.ca",
+      "pricingUrl": "https://www.venn.ca/pricing",
+      "cat": "spend-expense",
+      "desc": "Venn provides 20,000+ Canadian businesses with local, CDIC-protected CAD + USD accounts , global corporate cards with cashback, free transfers, and low FX.",
+      "model": "quote"
+    },
+    {
+      "slug": "stampli",
+      "name": "Stampli",
+      "url": "https://www.stampli.com",
+      "pricingUrl": "https://www.stampli.com",
+      "cat": "ap-automation",
+      "desc": "Connect Procurement, Accounts Payable, Vendor Management, Expenses, and Payments in one ERP-integrated Procure-to-Pay platform with Billy.",
+      "model": "quote"
+    },
+    {
+      "slug": "mineraltree",
+      "name": "MineralTree",
+      "url": "https://www.mineraltree.com",
+      "pricingUrl": "https://www.mineraltree.com",
+      "cat": "ap-automation",
+      "desc": "MineralTree&#039;s accounts payable (AP) automation software integrates with your ERP to increase efficiency and reduce fraud risk. Learn more.",
+      "model": "quote"
+    },
+    {
+      "slug": "avidxchange",
+      "name": "AvidXchange",
+      "url": "https://www.avidxchange.com",
+      "pricingUrl": "https://www.avidxchange.com",
+      "cat": "ap-automation",
+      "desc": "Accounts payable automation software that helps mid-market businesses streamline invoices, reduce manual work, and improve accuracy.",
+      "model": "quote"
+    },
+    {
+      "slug": "vic-ai",
+      "name": "Vic.ai",
+      "url": "https://www.vic.ai",
+      "pricingUrl": "https://www.vic.ai",
+      "cat": "ap-automation",
+      "desc": "Revolutionize AP with Vic.ai, the AI-first AP automation software: 5x faster processing, up to 99% accuracy, and up to 85% no-touch invoices by month 6.",
+      "model": "quote"
+    },
+    {
+      "slug": "dext",
+      "name": "Dext",
+      "url": "https://dext.com",
+      "pricingUrl": "https://dext.com/us/pricing",
+      "cat": "ap-automation",
+      "desc": "Dext automates bookkeeping from invoice to payment, with AI at its core. Capture, process and pay in one platform, with 99%+ accuracy. Try free for 14 days.",
+      "model": "quote"
+    },
+    {
+      "slug": "autoentry",
+      "name": "AutoEntry",
+      "url": "https://www.autoentry.com",
+      "pricingUrl": "https://www.autoentry.com/pricing",
+      "cat": "ap-automation",
+      "desc": "Capture invoice and receipt data automatically and publish it to your accounting software. Try AutoEntry, a solution powered by AI, ideal for Accountants and SMEs!",
+      "model": "quote"
+    },
+    {
+      "slug": "docyt",
+      "name": "Docyt",
+      "url": "https://docyt.com",
+      "pricingUrl": "https://docyt.com/pricing/",
+      "cat": "ap-automation",
+      "desc": "Docyt is the AI-native ERP for hotels, restaurants, retail and franchises: payments, accounting and business intelligence in one system.",
+      "model": "quote"
+    },
+    {
+      "slug": "approvalmax",
+      "name": "ApprovalMax",
+      "url": "https://www.approvalmax.com",
+      "pricingUrl": "https://www.approvalmax.com/pricing/",
+      "cat": "ap-automation",
+      "desc": "Capture invoices, automate approval workflows and control supplier payments with ApprovalMax. Accounts payable software for Xero and QuickBooks Online.",
+      "model": "quote"
+    },
+    {
+      "slug": "klippa",
+      "name": "Klippa",
+      "url": "https://www.klippa.com",
+      "pricingUrl": "https://www.klippa.com/en/pricing/",
+      "cat": "ap-automation",
+      "desc": "Klippa \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "yooz",
+      "name": "Yooz",
+      "url": "https://www.getyooz.com",
+      "pricingUrl": "https://www.getyooz.com",
+      "cat": "ap-automation",
+      "desc": "Our accounts payable automation platform combines technology with simplicity &amp; affordability. Save time and money, and automate your ap workflows with Yooz.",
+      "model": "quote"
+    },
+    {
+      "slug": "quadient-ap",
+      "name": "Quadient AP",
+      "url": "https://www.quadient.com",
+      "pricingUrl": "https://www.quadient.com",
+      "cat": "ap-automation",
+      "desc": "Reduce friction across customer communications, finance, mail and delivery so teams can move faster and make room for what matters most.",
+      "model": "quote"
+    },
+    {
+      "slug": "basware",
+      "name": "Basware",
+      "url": "https://www.basware.com",
+      "pricingUrl": "https://www.basware.com",
+      "cat": "ap-automation",
+      "desc": "AI-driven Invoice Lifecycle Management from Basware. Finance teams orchestrate every invoice, keep compliance continuous, and control spend globally.&nbsp;",
+      "model": "quote"
+    },
+    {
+      "slug": "medius",
+      "name": "Medius",
+      "url": "https://www.medius.com",
+      "pricingUrl": "https://www.medius.com",
+      "cat": "ap-automation",
+      "desc": "Medius provides an AP automation software suite that helps midsize and enterprise finance teams control invoice and payment processing and reduce fraud risk.",
+      "model": "quote"
+    },
+    {
+      "slug": "esker",
+      "name": "Esker",
+      "url": "https://www.esker.com",
+      "pricingUrl": "https://www.esker.com",
+      "cat": "ap-automation",
+      "desc": "Esker&#039;s document automation &amp; order management software solutions help your business cut costs and increase efficiencies. Learn more today!",
+      "model": "quote"
+    },
+    {
+      "slug": "bottomline",
+      "name": "Bottomline",
+      "url": "https://www.bottomline.com",
+      "pricingUrl": "https://www.bottomline.com",
+      "cat": "ap-automation",
+      "desc": "Business payments made better. Customer engagement made excellent.",
+      "model": "quote"
+    },
+    {
+      "slug": "paystand",
+      "name": "Paystand",
+      "url": "https://www.paystand.com",
+      "pricingUrl": "https://www.paystand.com",
+      "cat": "ap-automation",
+      "desc": "AR, expense management, and international payments on one agentic B2B payment network. Zero transaction fees. Native to NetSuite and Sage Intacct.",
+      "model": "quote"
+    },
+    {
+      "slug": "wise-business",
+      "name": "Wise Business",
+      "url": "https://wise.com/us/business/",
+      "pricingUrl": "https://wise.com/us/pricing/business",
+      "cat": "ap-automation",
+      "desc": "The international business account from Wise is everything you need for doing business in other currencies. Pay invoices, get paid and manage expenses.",
+      "model": "quote"
+    },
+    {
+      "slug": "nium",
+      "name": "Nium",
+      "url": "https://www.nium.com",
+      "pricingUrl": "https://www.nium.com",
+      "cat": "ap-automation",
+      "desc": "Nium is global payments infrastructure for real-time cross-border payouts to 190+ countries, card issuance, stablecoin-backed cards, and FX through one API.",
+      "model": "quote"
+    },
+    {
+      "slug": "highradius",
+      "name": "HighRadius",
+      "url": "https://www.highradius.com",
+      "pricingUrl": "https://www.highradius.com",
+      "cat": "ap-automation",
+      "desc": "World&#039;s #1 Autonomous Finance Platform to lower DSO, optimize working capital, fast-track financial close and improve productivity.",
+      "model": "quote"
+    },
+    {
+      "slug": "billtrust",
+      "name": "Billtrust",
+      "url": "https://www.billtrust.com",
+      "pricingUrl": "https://www.billtrust.com",
+      "cat": "ap-automation",
+      "desc": "The B2B Cash Generation Platform moves beyond accounts receivable automation. One platform, built on the largest buyer network, releases trapped cash.",
+      "model": "quote"
+    },
+    {
+      "slug": "libeo",
+      "name": "Libeo",
+      "url": "https://libeo.io",
+      "pricingUrl": "https://libeo.io/en/pricing/",
+      "cat": "ap-automation",
+      "desc": "Boostez vos marges en automatisant vos r\u00e8glements fournisseurs et vos d\u00e9penses d",
+      "model": "quote"
+    },
+    {
+      "slug": "kefron",
+      "name": "Kefron",
+      "url": "https://www.kefron.com",
+      "pricingUrl": "https://www.kefron.com",
+      "cat": "ap-automation",
+      "desc": "Information management and finance automation solutions by Kefron. Secure, compliant services that simplify operations and support business growth.",
+      "model": "quote"
+    },
+    {
+      "slug": "zip",
+      "name": "Zip",
+      "url": "https://ziphq.com",
+      "pricingUrl": "https://ziphq.com",
+      "cat": "procurement-po",
+      "desc": "Orchestrate the entire intake-to-pay process with the leading AI procurement platform. Zip uses purpose-built AI agents to automate global sourcing, compliance, and spend.",
+      "model": "quote"
+    },
+    {
+      "slug": "procurify",
+      "name": "Procurify",
+      "url": "https://www.procurify.com",
+      "pricingUrl": "https://www.procurify.com/pricing/",
+      "cat": "procurement-po",
+      "desc": "See what your company is spending before the money moves. Procurement software that runs intake, approvals, POs and payment on one agentic platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "order-co",
+      "name": "Order.co",
+      "url": "https://www.order.co",
+      "pricingUrl": "https://www.order.co/pricing",
+      "cat": "procurement-po",
+      "desc": "Modernize your procure-to-pay process with Order.co. Automate purchasing &amp; payments to help your business save time, save money, and gain clarity.",
+      "model": "quote"
+    },
+    {
+      "slug": "gep",
+      "name": "GEP",
+      "url": "https://www.gep.com",
+      "pricingUrl": "https://www.gep.com",
+      "cat": "procurement-po",
+      "desc": "GEP is a top global leader empowering businesses worldwide with AI-powered software, strategy (consulting), and managed services (outsourcing) solutions for procurement and supply chain.",
+      "model": "quote"
+    },
+    {
+      "slug": "kissflow-proc",
+      "name": "Kissflow Procurement",
+      "url": "https://kissflow.com/procurement/",
+      "pricingUrl": "https://kissflow.com/procurement/pricing/",
+      "cat": "procurement-po",
+      "desc": "Automate and speed up your procurement processes end-to-end with the only source-to-pay platform that is customizable to your business needs.",
+      "model": "quote"
+    },
+    {
+      "slug": "fraxion",
+      "name": "Fraxion",
+      "url": "https://www.fraxion.biz",
+      "pricingUrl": "https://www.fraxion.biz/pricing",
+      "cat": "procurement-po",
+      "desc": "Procure-to-pay software for proactive spend management. Fraxion unifies purchasing, AP automation, expenses, &amp; spend analysis for mid-market finance teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "purchasecontrol",
+      "name": "PurchaseControl",
+      "url": "https://www.purchasecontrol.com",
+      "pricingUrl": "https://www.purchasecontrol.com/pricing/",
+      "cat": "procurement-po",
+      "desc": "PurchaseControl \u2014 Purchase requisitions, PO matching, and supplier intake workflows.",
+      "model": "quote"
+    },
+    {
+      "slug": "bellwether",
+      "name": "Bellwether",
+      "url": "https://www.bellwethercorp.com",
+      "pricingUrl": "https://www.bellwethercorp.com",
+      "cat": "procurement-po",
+      "desc": "Bellwether is a purchasing software for small &amp; mid-size businesses. Make Procurement efficient &amp; cost-effective with our procure-to-pay solution.",
+      "model": "quote"
+    },
+    {
+      "slug": "workday",
+      "name": "Workday",
+      "url": "https://www.workday.com",
+      "pricingUrl": "https://www.workday.com",
+      "cat": "procurement-po",
+      "desc": "Experience a new way to work with Sana and agentic AI from Workday.",
+      "model": "quote"
+    },
+    {
+      "slug": "fairmarkit",
+      "name": "Fairmarkit",
+      "url": "https://www.fairmarkit.com",
+      "pricingUrl": "https://www.fairmarkit.com",
+      "cat": "procurement-po",
+      "desc": "Fairmarkit is the leading autonomous sourcing platform that uses AI agents to automate the full sourcing lifecycle. Up to 86% faster cycle times. 11% average savings. Built for enterprise procurement.",
+      "model": "quote"
+    },
+    {
+      "slug": "oro-labs",
+      "name": "Oro Labs",
+      "url": "https://www.orolabs.ai",
+      "pricingUrl": "https://www.orolabs.ai",
+      "cat": "procurement-po",
+      "desc": "Transform procurement with agentic orchestration. Connect people, processes, systems, and AI to slash cycle times, manage risk, drive efficiency, and multiply savings.",
+      "model": "quote"
+    },
+    {
+      "slug": "focal-point",
+      "name": "Focal Point",
+      "url": "https://www.getfocalpoint.com",
+      "pricingUrl": "https://www.getfocalpoint.com",
+      "cat": "procurement-po",
+      "desc": "Focalpoint is a new way to orchestrate strategic and transactional procurement. It integrates existing systems and data into a unified workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "tonkean",
+      "name": "Tonkean",
+      "url": "https://www.tonkean.com",
+      "pricingUrl": "https://www.tonkean.com",
+      "cat": "procurement-po",
+      "desc": "The only way for a company to become AI-native is with AI-native processes. Tonkean enables ops teams to architect org-wide processes that operationalize agents. This means transforming agent usage from personal producti",
+      "model": "quote"
+    },
+    {
+      "slug": "vendorful",
+      "name": "Vendorful",
+      "url": "https://www.vendorful.com",
+      "pricingUrl": "https://www.vendorful.com",
+      "cat": "procurement-po",
+      "desc": "Vendorful is an AI-powered SRM and e-sourcing platform that helps procurement teams run RFx events, manage suppliers, track contracts, and reduce costs faster.",
+      "model": "quote"
+    },
+    {
+      "slug": "bonfire",
+      "name": "Bonfire",
+      "url": "https://gobonfire.com",
+      "pricingUrl": "https://gobonfire.com",
+      "cat": "procurement-po",
+      "desc": "Euna Procurement Software is the government eProcurement platform for sourcing, contract management, purchasing, and invoicing.",
+      "model": "quote"
+    },
+    {
+      "slug": "planergy",
+      "name": "Planergy",
+      "url": "https://planergy.com",
+      "pricingUrl": "https://planergy.com/pricing/",
+      "cat": "procurement-po",
+      "desc": "Planergy \u2014 Purchase requisitions, PO matching, and supplier intake workflows.",
+      "model": "quote"
+    },
+    {
+      "slug": "paramount-wp",
+      "name": "Paramount WorkPlace",
+      "url": "https://www.paramountworkplace.com",
+      "pricingUrl": "https://www.paramountworkplace.com",
+      "cat": "procurement-po",
+      "desc": "Pairsoft&#039;s AP automation, procurement, and document management solutions unlock the full potential of your ERP. Learn how our software can help your organization.",
+      "model": "quote"
+    },
+    {
+      "slug": "opstream",
+      "name": "Opstream",
+      "url": "https://www.opstream.ai",
+      "pricingUrl": "https://www.opstream.ai",
+      "cat": "procurement-po",
+      "desc": "Opstream\u2019s AI Data Synthesizer unifies your tech stack to power autonomous workflows for vendor onboarding, renewals, spend control, and more.",
+      "model": "quote"
+    },
+    {
+      "slug": "travelperk",
+      "name": "TravelPerk",
+      "url": "https://www.travelperk.com",
+      "pricingUrl": "https://www.travelperk.com/pricing/",
+      "cat": "business-travel",
+      "desc": "TravelPerk \u2014 Corporate flight and hotel booking, travel policies, and trip approvals.",
+      "model": "quote"
+    },
+    {
+      "slug": "spotnana",
+      "name": "Spotnana",
+      "url": "https://www.spotnana.com",
+      "pricingUrl": "https://www.spotnana.com",
+      "cat": "business-travel",
+      "desc": "Spotnana is an AI-powered platform for managing, selling, and servicing corporate and leisure travel, built on modern travel infrastructure. Request a demo.",
+      "model": "quote"
+    },
+    {
+      "slug": "engine",
+      "name": "Engine",
+      "url": "https://engine.com",
+      "pricingUrl": "https://engine.com/pricing",
+      "cat": "business-travel",
+      "desc": "Engine is the travel management software trusted by 40,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to use.",
+      "model": "quote"
+    },
+    {
+      "slug": "travelbank",
+      "name": "TravelBank",
+      "url": "https://travelbank.com",
+      "pricingUrl": "https://travelbank.com/pricing/",
+      "cat": "business-travel",
+      "desc": "TravelBank is the top all-in-one solution for everything your business needs to manage travel and expenses seamlessly from agent support to tracking.",
+      "model": "quote"
+    },
+    {
+      "slug": "routespring",
+      "name": "Routespring",
+      "url": "https://routespring.com",
+      "pricingUrl": "https://routespring.com/pricing",
+      "cat": "business-travel",
+      "desc": "AI-powered crew and corporate travel for airlines. Connect lodging, disruptions, payments, reconciliation, and 24/7 support in one platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "direct-travel",
+      "name": "Direct Travel",
+      "url": "https://www.dt.com",
+      "pricingUrl": "https://www.dt.com",
+      "cat": "business-travel",
+      "desc": "As a leading travel management company, DT creates personalized solutions through an agile approach to corporate travel, meetings &amp; events and leisure services.",
+      "model": "quote"
+    },
+    {
+      "slug": "fcm-travel",
+      "name": "FCM Travel",
+      "url": "https://www.fcmtravel.com",
+      "pricingUrl": "https://www.fcmtravel.com",
+      "cat": "business-travel",
+      "desc": "Manage corporate travel worldwide with FCM Travel. Innovative solutions, expert guidance, and technology to streamline your business trips.",
+      "model": "quote"
+    },
+    {
+      "slug": "cwt-travel",
+      "name": "CWT",
+      "url": "https://www.mycwt.com",
+      "pricingUrl": "https://www.mycwt.com",
+      "cat": "business-travel",
+      "desc": "We are CWT. Your business travel, meetings and events partner.",
+      "model": "quote"
+    },
+    {
+      "slug": "bcd-travel",
+      "name": "BCD Travel",
+      "url": "https://www.bcdtravel.com",
+      "pricingUrl": "https://www.bcdtravel.com",
+      "cat": "business-travel",
+      "desc": "BCD Travel offers a range of solutions for all types of business travel programs. You can explore these solutions to find the one that fits your needs.",
+      "model": "quote"
+    },
+    {
+      "slug": "corporatetraveller",
+      "name": "Corporate Traveller",
+      "url": "https://www.corptraveller.com",
+      "pricingUrl": "https://www.corptraveller.com",
+      "cat": "business-travel",
+      "desc": "Corporate Traveller is taking corporate travel to the next level. We combine modern tech with leading travel experts to get you where you need to go.",
+      "model": "quote"
+    },
+    {
+      "slug": "lanes-planes",
+      "name": "Lanes & Planes",
+      "url": "https://www.lanes-planes.com",
+      "pricingUrl": "https://www.lanes-planes.com/en/pricing",
+      "cat": "business-travel",
+      "desc": "Lanes &amp; Planes ist Ihre All-in-One Travel Management Software: Suchen, buchen &amp; abrechnen von Gesch\u00e4ftsreisen kombiniert in einer digitalen Komplettl\u00f6sung.",
+      "model": "quote"
+    },
+    {
+      "slug": "bizaway",
+      "name": "BizAway",
+      "url": "https://bizaway.com",
+      "pricingUrl": "https://bizaway.com/pricing/",
+      "cat": "business-travel",
+      "desc": "BizAway is the corporate travel management platform trusted by 2,500+ companies worldwide. Simplify business travel booking, policy compliance, and expense management with smart technology and 24/7 real human support.",
+      "model": "quote"
+    },
+    {
+      "slug": "goodwings",
+      "name": "Goodwings",
+      "url": "https://www.goodwings.com",
+      "pricingUrl": "https://www.goodwings.com/pricing",
+      "cat": "business-travel",
+      "desc": "Transform your business travel with Goodwings",
+      "model": "quote"
+    },
+    {
+      "slug": "tripstax",
+      "name": "TripStax",
+      "url": "https://www.tripstax.com",
+      "pricingUrl": "https://www.tripstax.com",
+      "cat": "business-travel",
+      "desc": "TripStax \u2014 Corporate flight and hotel booking, travel policies, and trip approvals.",
+      "model": "quote"
+    },
+    {
+      "slug": "amadeus-cytric",
+      "name": "Amadeus Cytric",
+      "url": "https://amadeus.com",
+      "pricingUrl": "https://amadeus.com",
+      "cat": "business-travel",
+      "desc": "Discover how Amadeus&#39; platform and technology help airlines, travel agencies, hotels and others connect, do business, and deliver better travel experiences.",
+      "model": "quote"
+    },
+    {
+      "slug": "deem",
+      "name": "Deem",
+      "url": "https://www.deem.com",
+      "pricingUrl": "https://www.deem.com",
+      "cat": "business-travel",
+      "desc": "Say hello to Etta. The world&#x27;s most advanced travel management platform designed to make your employees and your budgets happy. Learn more.",
+      "model": "quote"
+    },
+    {
+      "slug": "tropic",
+      "name": "Tropic",
+      "url": "https://www.tropicapp.io",
+      "pricingUrl": "https://www.tropicapp.io/pricing",
+      "cat": "saas-spend",
+      "desc": "Tropic is intelligent procurement software that gives finance and procurement teams control of AI and SaaS spend \u2014 cut costs and automate every purchase.",
+      "model": "quote"
+    },
+    {
+      "slug": "sastrify",
+      "name": "Sastrify",
+      "url": "https://www.sastrify.com",
+      "pricingUrl": "https://www.sastrify.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Sastrify \u2014 SaaS license tracking, renewal negotiation, and cloud FinOps cost visibility.",
+      "model": "quote"
+    },
+    {
+      "slug": "torii",
+      "name": "Torii",
+      "url": "https://www.toriihq.com",
+      "pricingUrl": "https://www.toriihq.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Torii \u2014 SaaS license tracking, renewal negotiation, and cloud FinOps cost visibility.",
+      "model": "quote"
+    },
+    {
+      "slug": "zylo",
+      "name": "Zylo",
+      "url": "https://zylo.com",
+      "pricingUrl": "https://zylo.com",
+      "cat": "saas-spend",
+      "desc": "Zylo is the enterprise SaaS spend management platform trusted by leading companies to deliver visibility, cost control, and AI-powered optimization.",
+      "model": "quote"
+    },
+    {
+      "slug": "productiv",
+      "name": "Productiv",
+      "url": "https://productiv.com",
+      "pricingUrl": "https://productiv.com",
+      "cat": "saas-spend",
+      "desc": "Omnichannel 3PL for DTC, wholesale and major retail, with high-volume kitting: 30M+ kits a year and 100+ retailers, from Dallas and Charlotte.",
+      "model": "quote"
+    },
+    {
+      "slug": "vertice",
+      "name": "Vertice",
+      "url": "https://www.vertice.one",
+      "pricingUrl": "https://www.vertice.one",
+      "cat": "saas-spend",
+      "desc": "Vertice is the AI procurement platform built for the modern enterprise. Our agentic workflows, AI insights and expert buyers empower finance and procurement teams across 30+ countries to buy smarter and scale faster.",
+      "model": "quote"
+    },
+    {
+      "slug": "cledara",
+      "name": "Cledara",
+      "url": "https://www.cledara.com",
+      "pricingUrl": "https://www.cledara.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Cledara manages every software subscription and does the admin for you: invoices, renewals, new starters and leavers. You approve, Cledara does the rest.",
+      "model": "quote"
+    },
+    {
+      "slug": "spendflo",
+      "name": "Spendflo",
+      "url": "https://www.spendflo.com",
+      "pricingUrl": "https://www.spendflo.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Requests. Approvals. Contracts. Accounts Payable. Flo AI runs the full cycle . You pay only for what Flo closes. Not per seat. Not per user.",
+      "model": "quote"
+    },
+    {
+      "slug": "zluri",
+      "name": "Zluri",
+      "url": "https://www.zluri.com",
+      "pricingUrl": "https://www.zluri.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Zluri helps enterprise security and IT teams govern identities, automate access reviews, and enforce least privilege. Get a demo.",
+      "model": "quote"
+    },
+    {
+      "slug": "bettercloud",
+      "name": "BetterCloud",
+      "url": "https://www.bettercloud.com",
+      "pricingUrl": "https://www.bettercloud.com/pricing/",
+      "cat": "saas-spend",
+      "desc": "BetterCloud unifies AI governance and SaaS management in one platform\u2014discover AI entities, automate user and agent lifecycles, and control AI costs.",
+      "model": "quote"
+    },
+    {
+      "slug": "lumos",
+      "name": "Lumos",
+      "url": "https://www.lumos.com",
+      "pricingUrl": "https://www.lumos.com",
+      "cat": "saas-spend",
+      "desc": "Lumos rebuilt identity for the agentic era, giving you agents that continuously govern access for every human, NHI, and AI in your business, so you stay safe and move fast.",
+      "model": "quote"
+    },
+    {
+      "slug": "josys",
+      "name": "Josys",
+      "url": "https://www.josys.com",
+      "pricingUrl": "https://www.josys.com",
+      "cat": "saas-spend",
+      "desc": "Govern every identity - human, machine, and AI agent - with an AI-native platform that enforces autonomous policies and eliminates access risks in real time.",
+      "model": "quote"
+    },
+    {
+      "slug": "corma",
+      "name": "Corma",
+      "url": "https://www.corma.io",
+      "pricingUrl": "https://www.corma.io/pricing",
+      "cat": "saas-spend",
+      "desc": "Corma is the European platform to manage every software app, automate access reviews and provisioning, and cut software costs from one place.",
+      "model": "quote"
+    },
+    {
+      "slug": "saasgrid",
+      "name": "SaaSGrid",
+      "url": "https://www.saasgrid.com",
+      "pricingUrl": "https://www.saasgrid.com",
+      "cat": "saas-spend",
+      "desc": "Grid helps CFOs, finance teams, and RevOps connect pipeline, billing, and reporting so they can forecast better, move faster, and trust the numbers.",
+      "model": "quote"
+    },
+    {
+      "slug": "cloudeagle",
+      "name": "CloudEagle",
+      "url": "https://www.cloudeagle.ai",
+      "pricingUrl": "https://www.cloudeagle.ai/pricing",
+      "cat": "saas-spend",
+      "desc": "Enterprise AI Governance and SaaS Management Platform for managing AI, SaaS, and Non-Human Identities with automated discovery, governance, and security.",
+      "model": "quote"
+    },
+    {
+      "slug": "asset-sonar",
+      "name": "AssetSonar",
+      "url": "https://www.assetsonar.com",
+      "pricingUrl": "https://www.assetsonar.com/pricing/",
+      "cat": "saas-spend",
+      "desc": "AssetSonar \u2014 SaaS license tracking, renewal negotiation, and cloud FinOps cost visibility.",
+      "model": "quote"
+    },
+    {
+      "slug": "siit",
+      "name": "Siit",
+      "url": "https://www.siit.io",
+      "pricingUrl": "https://www.siit.io/pricing",
+      "cat": "saas-spend",
+      "desc": "Siit is the AI Service Desk for IT and internal operations that unifies data to automate business processes.",
+      "model": "quote"
+    },
+    {
+      "slug": "trelica",
+      "name": "Trelica",
+      "url": "https://www.trelica.com",
+      "pricingUrl": "https://www.trelica.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Discover every app your business uses, manage access and spend, and eliminate shadow IT. 1Password SaaS Manager gives IT full visibility and control.",
+      "model": "quote"
+    },
+    {
+      "slug": "stitchflow",
+      "name": "Stitchflow",
+      "url": "https://www.stitchflow.com",
+      "pricingUrl": "https://www.stitchflow.com",
+      "cat": "saas-spend",
+      "desc": "Offboarding, license cleanup, access reviews, SaaS spend \u2014 across every app in your stack, including the ones without APIs. Built for how you work. Maintained by us.",
+      "model": "quote"
+    },
+    {
+      "slug": "kubecost",
+      "name": "Kubecost",
+      "url": "https://www.kubecost.com",
+      "pricingUrl": "https://www.kubecost.com/pricing",
+      "cat": "saas-spend",
+      "desc": "Kubecost brings Kubernetes cost and usage data into one consistent, scalable view so you can run fast and spend smart",
+      "model": "quote"
+    },
+    {
+      "slug": "finout",
+      "name": "Finout",
+      "url": "https://www.finout.io",
+      "pricingUrl": "https://www.finout.io/pricing",
+      "cat": "saas-spend",
+      "desc": "Finout unifies cloud, AI, and SaaS spend in one FinOps platform: prove ROI, optimize costs down to the token level, and eliminate waste automatically",
+      "model": "quote"
+    },
+    {
+      "slug": "cloudzero",
+      "name": "CloudZero",
+      "url": "https://www.cloudzero.com",
+      "pricingUrl": "https://www.cloudzero.com/pricing",
+      "cat": "saas-spend",
+      "desc": "CloudZero is the AI ROI Company. AI Signals &amp; multi-dimensional allocation tie every AI dollar to the customer, product &amp; outcome it drives.",
+      "model": "quote"
+    },
+    {
+      "slug": "expensepoint",
+      "name": "ExpensePoint",
+      "url": "https://www.expensepoint.com",
+      "pricingUrl": "https://www.expensepoint.com/pricing/",
+      "cat": "spend-expense",
+      "desc": "ExpensePoint \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "expenzing",
+      "name": "Expenzing",
+      "url": "https://www.expenzing.com",
+      "pricingUrl": "https://www.expenzing.com",
+      "cat": "spend-expense",
+      "desc": "Expenzing \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "divvy-bill",
+      "name": "BILL Spend & Expense",
+      "url": "https://www.bill.com/product/spend-and-expense",
+      "pricingUrl": "https://www.bill.com/pricing",
+      "cat": "spend-expense",
+      "desc": "BILL Spend & Expense \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "center-card",
+      "name": "Center",
+      "url": "https://getcenter.com",
+      "pricingUrl": "https://getcenter.com",
+      "cat": "spend-expense",
+      "desc": "Center \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "teampay",
+      "name": "Teampay",
+      "url": "https://www.teampay.co",
+      "pricingUrl": "https://www.teampay.co",
+      "cat": "spend-expense",
+      "desc": "Teampay \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "torq-card",
+      "name": "Torq Pay",
+      "url": "https://www.torq.io",
+      "pricingUrl": "https://www.torq.io",
+      "cat": "spend-expense",
+      "desc": "Torq Pay \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "hap-pay",
+      "name": "Airwallex Expenses",
+      "url": "https://www.airwallex.com/us/spend-management",
+      "pricingUrl": "https://www.airwallex.com/us/spend-management",
+      "cat": "spend-expense",
+      "desc": "Airwallex Expenses \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "budget-bakers",
+      "name": "Buxfer",
+      "url": "https://www.buxfer.com",
+      "pricingUrl": "https://www.buxfer.com/pricing",
+      "cat": "spend-expense",
+      "desc": "Buxfer \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "nexonia",
+      "name": "Nexonia",
+      "url": "https://www.nexonia.com",
+      "pricingUrl": "https://www.nexonia.com",
+      "cat": "spend-expense",
+      "desc": "Nexonia \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "chromeriver",
+      "name": "Chrome River",
+      "url": "https://www.chromeriver.com",
+      "pricingUrl": "https://www.chromeriver.com",
+      "cat": "spend-expense",
+      "desc": "Chrome River \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "tallie-app",
+      "name": "Emburse Tallie",
+      "url": "https://www.tallie.com",
+      "pricingUrl": "https://www.tallie.com",
+      "cat": "spend-expense",
+      "desc": "Emburse Tallie \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "tripactions-exp",
+      "name": "Paylocity Expense",
+      "url": "https://www.paylocity.com",
+      "pricingUrl": "https://www.paylocity.com",
+      "cat": "spend-expense",
+      "desc": "Paylocity Expense \u2014 Corporate cards, employee expense reports, and receipt policy controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "stampli-card",
+      "name": "Ottimate",
+      "url": "https://www.ottimate.com",
+      "pricingUrl": "https://www.ottimate.com",
+      "cat": "ap-automation",
+      "desc": "Ottimate \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "beanworks",
+      "name": "Quadient Beanworks",
+      "url": "https://www.beanworks.com",
+      "pricingUrl": "https://www.beanworks.com",
+      "cat": "ap-automation",
+      "desc": "Quadient Beanworks \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "airbase-ap",
+      "name": "Paychex Expense",
+      "url": "https://www.paychex.com",
+      "pricingUrl": "https://www.paychex.com",
+      "cat": "ap-automation",
+      "desc": "Paychex Expense \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "fidesic",
+      "name": "Fidesic",
+      "url": "https://www.fidesic.com",
+      "pricingUrl": "https://www.fidesic.com/pricing/",
+      "cat": "ap-automation",
+      "desc": "Fidesic \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "acuity-ap",
+      "name": "DocuPhase",
+      "url": "https://www.docuphase.com",
+      "pricingUrl": "https://www.docuphase.com",
+      "cat": "ap-automation",
+      "desc": "DocuPhase \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "nexprocess",
+      "name": "PairSoft",
+      "url": "https://www.pairsoft.com",
+      "pricingUrl": "https://www.pairsoft.com",
+      "cat": "ap-automation",
+      "desc": "PairSoft \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "plate-iq",
+      "name": "Finexio",
+      "url": "https://finexio.com",
+      "pricingUrl": "https://finexio.com",
+      "cat": "ap-automation",
+      "desc": "Finexio \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "payables-com",
+      "name": "Checkbook",
+      "url": "https://www.checkbook.io",
+      "pricingUrl": "https://www.checkbook.io/pricing",
+      "cat": "ap-automation",
+      "desc": "Checkbook \u2014 Accounts payable invoice capture, approval routing, and vendor payouts.",
+      "model": "quote"
+    },
+    {
+      "slug": "promena",
+      "name": "Promena",
+      "url": "https://www.promena.net",
+      "pricingUrl": "https://www.promena.net",
+      "cat": "procurement-po",
+      "desc": "Promena \u2014 Purchase requisitions, PO matching, and supplier intake workflows.",
+      "model": "quote"
+    },
+    {
+      "slug": "symfact",
+      "name": "Gatekeeper",
+      "url": "https://www.gatekeeperhq.com",
+      "pricingUrl": "https://www.gatekeeperhq.com/pricing",
+      "cat": "procurement-po",
+      "desc": "Gatekeeper \u2014 Purchase requisitions, PO matching, and supplier intake workflows.",
+      "model": "quote"
+    },
+    {
+      "slug": "levelpath",
+      "name": "Levelpath",
+      "url": "https://www.levelpath.com",
+      "pricingUrl": "https://www.levelpath.com",
+      "cat": "procurement-po",
+      "desc": "Levelpath \u2014 Purchase requisitions, PO matching, and supplier intake workflows.",
+      "model": "quote"
+    },
+    {
+      "slug": "tripkicks",
+      "name": "Tripkicks",
+      "url": "https://www.tripkicks.com",
+      "pricingUrl": "https://www.tripkicks.com",
+      "cat": "business-travel",
+      "desc": "Tripkicks \u2014 Corporate flight and hotel booking, travel policies, and trip approvals.",
+      "model": "quote"
+    },
+    {
+      "slug": "claras-travel",
+      "name": "Gant Travel",
+      "url": "https://www.ganttravel.com",
+      "pricingUrl": "https://www.ganttravel.com",
+      "cat": "business-travel",
+      "desc": "Gant Travel \u2014 Corporate flight and hotel booking, travel policies, and trip approvals.",
+      "model": "quote"
+    },
+    {
+      "slug": "christopherson",
+      "name": "Christopherson",
+      "url": "https://www.cbtravel.com",
+      "pricingUrl": "https://www.cbtravel.com",
+      "cat": "business-travel",
+      "desc": "Christopherson \u2014 Corporate flight and hotel booking, travel policies, and trip approvals.",
+      "model": "quote"
+    },
+    {
+      "slug": "fairfly",
+      "name": "Fairfly",
+      "url": "https://www.fairfly.com",
+      "pricingUrl": "https://www.fairfly.com",
+      "cat": "business-travel",
+      "desc": "Fairfly \u2014 Corporate flight and hotel booking, travel policies, and trip approvals.",
+      "model": "quote"
+    },
+    {
+      "slug": "troop-travel",
+      "name": "TROOP",
+      "url": "https://www.trooptravel.com",
+      "pricingUrl": "https://www.trooptravel.com",
+      "cat": "business-travel",
+      "desc": "TROOP \u2014 Corporate flight and hotel booking, travel policies, and trip approvals.",
+      "model": "quote"
+    }
+  ]
+}

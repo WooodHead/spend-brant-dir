@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "spend-brant-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "spend-brant-dir-dev",
+      "routes": [{ "pattern": "spendbrant-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "9f19b496a0f16eea332a724966dcb735"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "spend-brant-dir-db-dev",
+          "database_id": "ef9d332f-89ad-4532-9bd9-21ab7488a8c8"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "spend-brant-dir",
+      "routes": [{ "pattern": "spendbrant.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["53 8 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "9f19b496a0f16eea332a724966dcb735"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "spend-brant-dir-db",
+          "database_id": "c4b95985-e5ee-4324-864b-cae2696e0364"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

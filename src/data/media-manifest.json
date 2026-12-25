@@ -1,0 +1,980 @@
+{
+  "airbase": {
+    "logo": "/media/items/logos/airbase.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/airbase.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spendesk": {
+    "logo": "/media/items/logos/spendesk.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/spendesk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-expense": {
+    "logo": "/media/items/logos/zoho-expense.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-expense.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pleo": {
+    "logo": "/media/items/logos/pleo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pleo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "payhawk": {
+    "logo": "/media/items/logos/payhawk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/payhawk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ramp": {
+    "logo": "/media/items/logos/ramp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ramp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "soldo": {
+    "logo": "/media/items/logos/soldo.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/soldo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expensify": {
+    "logo": "/media/items/logos/expensify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/expensify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mesh-payments": {
+    "logo": "/media/items/logos/mesh-payments.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mesh-payments.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brex": {
+    "logo": "/media/items/logos/brex.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/brex.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "moss": {
+    "logo": "/media/items/logos/moss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/moss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rydoo": {
+    "logo": "/media/items/logos/rydoo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rydoo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emburse": {
+    "logo": "/media/items/logos/emburse.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/emburse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fyle": {
+    "logo": "/media/items/logos/fyle.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fyle.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sap-concur": {
+    "logo": "/media/items/logos/sap-concur.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sap-concur.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rho": {
+    "logo": "/media/items/logos/rho.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rho.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mercury": {
+    "logo": "/media/items/logos/mercury.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mercury.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "juni": {
+    "logo": "/media/items/logos/juni.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/juni.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wallester": {
+    "logo": "/media/items/logos/wallester.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wallester.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jenji": {
+    "logo": "/media/items/logos/jenji.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jenji.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "float-card": {
+    "logo": "/media/items/logos/float-card.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/float-card.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "volopay": {
+    "logo": "/media/items/logos/volopay.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/volopay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "airwallex": {
+    "logo": "/media/items/logos/airwallex.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/airwallex.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yokoy": {
+    "logo": "/media/items/logos/yokoy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yokoy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clara": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "n2f": {
+    "logo": "/media/items/logos/n2f.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/n2f.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expensya": {
+    "logo": "/media/items/logos/expensya.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/expensya.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expend": {
+    "logo": "/media/items/logos/expend.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/expend.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "coast": {
+    "logo": "/media/items/logos/coast.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/coast.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expenseon-demand": {
+    "logo": "/media/items/logos/expenseon-demand.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/expenseon-demand.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "suti-expense": {
+    "logo": "/media/items/logos/suti-expense.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/suti-expense.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "webexpenses": {
+    "logo": "/media/items/logos/webexpenses.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/webexpenses.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "corpay": {
+    "logo": "/media/items/logos/corpay.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/corpay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jeeves": {
+    "logo": "/media/items/logos/jeeves.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jeeves.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "venn-finance": {
+    "logo": "/media/items/logos/venn-finance.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/venn-finance.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "melio": {
+    "logo": "/media/items/logos/melio.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/melio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tipalti": {
+    "logo": "/media/items/logos/tipalti.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tipalti.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "routable": {
+    "logo": "/media/items/logos/routable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/routable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stampli": {
+    "logo": "/media/items/logos/stampli.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stampli.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bill": {
+    "logo": "/media/items/logos/bill.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bill.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dext": {
+    "logo": "/media/items/logos/dext.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dext.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plooto": {
+    "logo": "/media/items/logos/plooto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plooto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mineraltree": {
+    "logo": "/media/items/logos/mineraltree.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mineraltree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autoentry": {
+    "logo": "/media/items/logos/autoentry.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autoentry.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vic-ai": {
+    "logo": "/media/items/logos/vic-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vic-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hubdoc": {
+    "logo": "/media/items/logos/hubdoc.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hubdoc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docyt": {
+    "logo": "/media/items/logos/docyt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docyt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "klippa": {
+    "logo": "/media/items/logos/klippa.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/klippa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "approvalmax": {
+    "logo": "/media/items/logos/approvalmax.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/approvalmax.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "avidxchange": {
+    "logo": "/media/items/logos/avidxchange.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/avidxchange.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nanonets": {
+    "logo": "/media/items/logos/nanonets.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nanonets.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quadient-ap": {
+    "logo": "/media/items/logos/quadient-ap.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quadient-ap.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yooz": {
+    "logo": "/media/items/logos/yooz.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/yooz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "veryfi": {
+    "logo": "/media/items/logos/veryfi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/veryfi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "medius": {
+    "logo": "/media/items/logos/medius.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/medius.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "basware": {
+    "logo": "/media/items/logos/basware.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/basware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "esker": {
+    "logo": "/media/items/logos/esker.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/esker.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nium": {
+    "logo": "/media/items/logos/nium.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nium.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paystand": {
+    "logo": "/media/items/logos/paystand.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paystand.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lightyear": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/lightyear.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "billtrust": {
+    "logo": "/media/items/logos/billtrust.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/billtrust.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bottomline": {
+    "logo": "/media/items/logos/bottomline.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bottomline.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "highradius": {
+    "logo": "/media/items/logos/highradius.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/highradius.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kefron": {
+    "logo": "/media/items/logos/kefron.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kefron.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "libeo": {
+    "logo": "/media/items/logos/libeo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/libeo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ivalua": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "dokka": {
+    "logo": "/media/items/logos/dokka.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dokka.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jaggaer": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "wise-business": {
+    "logo": "/media/items/logos/wise-business.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wise-business.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "precoro": {
+    "logo": "/media/items/logos/precoro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/precoro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "procurify": {
+    "logo": "/media/items/logos/procurify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/procurify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zip": {
+    "logo": "/media/items/logos/zip.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zip.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "order-co": {
+    "logo": "/media/items/logos/order-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/order-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "procuredesk": {
+    "logo": "/media/items/logos/procuredesk.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/procuredesk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fraxion": {
+    "logo": "/media/items/logos/fraxion.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fraxion.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "purchasecontrol": {
+    "logo": "/media/items/logos/purchasecontrol.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/purchasecontrol.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vroozi": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "kissflow-proc": {
+    "logo": "/media/items/logos/kissflow-proc.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kissflow-proc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spendwise": {
+    "logo": "/media/items/logos/spendwise.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spendwise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gep": {
+    "logo": "/media/items/logos/gep.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gep.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bellwether": {
+    "logo": "/media/items/logos/bellwether.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bellwether.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tradogram": {
+    "logo": "/media/items/logos/tradogram.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tradogram.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "controlhub": {
+    "logo": "/media/items/logos/controlhub.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/controlhub.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "oro-labs": {
+    "logo": "/media/items/logos/oro-labs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/oro-labs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vendorful": {
+    "logo": "/media/items/logos/vendorful.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/vendorful.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "focal-point": {
+    "logo": "/media/items/logos/focal-point.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/focal-point.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fairmarkit": {
+    "logo": "/media/items/logos/fairmarkit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fairmarkit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zapro": {
+    "logo": "/media/items/logos/zapro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zapro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "planergy": {
+    "logo": "/media/items/logos/planergy.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/planergy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bonfire": {
+    "logo": "/media/items/logos/bonfire.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bonfire.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quartzy": {
+    "logo": "/media/items/logos/quartzy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quartzy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "requis": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/requis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paramount-wp": {
+    "logo": "/media/items/logos/paramount-wp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paramount-wp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opstream": {
+    "logo": "/media/items/logos/opstream.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opstream.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tonkean": {
+    "logo": "/media/items/logos/tonkean.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tonkean.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "navan": {
+    "logo": "/media/items/logos/navan.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/navan.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "travelperk": {
+    "logo": "/media/items/logos/travelperk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/travelperk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spotnana": {
+    "logo": "/media/items/logos/spotnana.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spotnana.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "routespring": {
+    "logo": "/media/items/logos/routespring.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/routespring.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "itilite": {
+    "logo": "/media/items/logos/itilite.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/itilite.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "travelbank": {
+    "logo": "/media/items/logos/travelbank.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/travelbank.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cwt-travel": {
+    "logo": "/media/items/logos/cwt-travel.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/cwt-travel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bcd-travel": {
+    "logo": "/media/items/logos/bcd-travel.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bcd-travel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "direct-travel": {
+    "logo": "/media/items/logos/direct-travel.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/direct-travel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "corporatetraveller": {
+    "logo": "/media/items/logos/corporatetraveller.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/corporatetraveller.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fcm-travel": {
+    "logo": "/media/items/logos/fcm-travel.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fcm-travel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "engine": {
+    "logo": "/media/items/logos/engine.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/engine.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "travel-stop": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "lanes-planes": {
+    "logo": "/media/items/logos/lanes-planes.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lanes-planes.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bizaway": {
+    "logo": "/media/items/logos/bizaway.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bizaway.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vendr": {
+    "logo": "/media/items/logos/vendr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vendr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deem": {
+    "logo": "/media/items/logos/deem.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/deem.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trutrip": {
+    "logo": "/media/items/logos/trutrip.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trutrip.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tripstax": {
+    "logo": "/media/items/logos/tripstax.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tripstax.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "goodwings": {
+    "logo": "/media/items/logos/goodwings.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/goodwings.jpg",
+    "previewSource": "og-image"
+  },
+  "torii": {
+    "logo": "/media/items/logos/torii.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/torii.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tropic": {
+    "logo": "/media/items/logos/tropic.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tropic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sastrify": {
+    "logo": "/media/items/logos/sastrify.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sastrify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "workday": {
+    "logo": "/media/items/logos/workday.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/workday.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "productiv": {
+    "logo": "/media/items/logos/productiv.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/productiv.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "amadeus-cytric": {
+    "logo": "/media/items/logos/amadeus-cytric.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/amadeus-cytric.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zylo": {
+    "logo": "/media/items/logos/zylo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zylo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spendflo": {
+    "logo": "/media/items/logos/spendflo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spendflo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bettercloud": {
+    "logo": "/media/items/logos/bettercloud.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bettercloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cledara": {
+    "logo": "/media/items/logos/cledara.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cledara.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "corma": {
+    "logo": "/media/items/logos/corma.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/corma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "josys": {
+    "logo": "/media/items/logos/josys.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/josys.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lumos": {
+    "logo": "/media/items/logos/lumos.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lumos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zluri": {
+    "logo": "/media/items/logos/zluri.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zluri.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "saasgrid": {
+    "logo": "/media/items/logos/saasgrid.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/saasgrid.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "binadox": {
+    "logo": "/media/items/logos/binadox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/binadox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "substly": {
+    "logo": "/media/items/logos/substly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/substly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "asset-sonar": {
+    "logo": "/media/items/logos/asset-sonar.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/asset-sonar.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "setyl": {
+    "logo": "/media/items/logos/setyl.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/setyl.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stitchflow": {
+    "logo": "/media/items/logos/stitchflow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stitchflow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cloudeagle": {
+    "logo": "/media/items/logos/cloudeagle.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cloudeagle.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trelica": {
+    "logo": "/media/items/logos/trelica.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trelica.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "siit": {
+    "logo": "/media/items/logos/siit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/siit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vantage": {
+    "logo": "/media/items/logos/vantage.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/vantage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "finout": {
+    "logo": "/media/items/logos/finout.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/finout.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invoiceninja": {
+    "logo": "/media/items/logos/invoiceninja.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/invoiceninja.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "erpnext": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "firefly-iii": {
+    "logo": "/media/items/logos/firefly-iii.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/firefly-iii.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cloudzero": {
+    "logo": "/media/items/logos/cloudzero.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cloudzero.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "actual-budget": {
+    "logo": "/media/items/logos/actual-budget.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/actual-budget.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kimai": {
+    "logo": "/media/items/logos/kimai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kimai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opencost": {
+    "logo": "/media/items/logos/opencost.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/opencost.jpg",
+    "previewSource": "github-og"
+  },
+  "bigcapital": {
+    "logo": "/media/items/logos/bigcapital.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bigcapital.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dolibarr": {
+    "logo": "/media/items/logos/dolibarr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dolibarr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "odoo": {
+    "logo": "/media/items/logos/odoo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/odoo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paperless-ngx": {
+    "logo": "/media/items/logos/paperless-ngx.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/paperless-ngx.jpg",
+    "previewSource": "github-og"
+  },
+  "vertice": {
+    "logo": "/media/items/logos/vertice.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vertice.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "infracost": {
+    "logo": "/media/items/logos/infracost.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/infracost.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snipe-it": {
+    "logo": "/media/items/logos/snipe-it.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snipe-it.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lago": {
+    "logo": "/media/items/logos/lago.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lago.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "openmeter": {
+    "logo": "/media/items/logos/openmeter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/openmeter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "killbill": {
+    "logo": "/media/items/logos/killbill.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/killbill.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kubecost": {
+    "logo": "/media/items/logos/kubecost.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kubecost.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shelf-nu": {
+    "logo": "/media/items/logos/shelf-nu.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shelf-nu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "invoice2data": {
+    "logo": "/media/items/logos/invoice2data.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/invoice2data.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "superset": {
+    "logo": "/media/items/logos/superset.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/superset.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "metabase": {
+    "logo": "/media/items/logos/metabase.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/metabase.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mayan-edms": {
+    "logo": "/media/items/logos/mayan-edms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mayan-edms.jpg",
+    "previewSource": "live-screenshot"
+  }
+}
